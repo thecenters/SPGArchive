@@ -1,0 +1,21 @@
+.lb {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	text-transform: uppercase;
+	color: #CCFFCC;
+	background-color: #999999;
+	letter-spacing: normal;
+	text-align: center;
+	vertical-align: baseline;
+	word-spacing: normal;
+	white-space: nowrap;
+	display: compact;
+	font-variant: small-caps;
+	cursor: text;
+	filter: Shadow(Color=#FFFFFF, Direction=down);
+
+
+
+}

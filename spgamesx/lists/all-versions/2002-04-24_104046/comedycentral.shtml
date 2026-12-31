@@ -1,0 +1,594 @@
+<HTML><HEAD><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../../archive-page.js"></script><TITLE>SPGamesX.Com - Comedy Central Games</TITLE>
+<META http-equiv=Content-Type content="text/html; charset=utf-8">
+<STYLE type=text/css>BODY {
+FONT-SIZE: 8pt; FONT-FAMILY: verdana
+}
+TD {
+FONT-SIZE: 8pt; FONT-FAMILY: verdana
+}
+A:link {
+FONT-WEIGHT: bold; COLOR: #ffffff; TEXT-DECORATION: none
+}
+A:visited {
+FONT-WEIGHT: bold; COLOR: #ffffff; TEXT-DECORATION: none
+}
+A:hover {
+FONT-WEIGHT: bold; COLOR: #a4aeb5; TEXT-DECORATION: underline
+}
+BODY {
+SCROLLBAR-FACE-COLOR: #40474f; SCROLLBAR-HIGHLIGHT-COLOR: #40474f; SCROLLBAR-SHADOW-COLOR: #40474f; SCROLLBAR-3DLIGHT-COLOR: #000000; SCROLLBAR-ARROW-COLOR: #c0c0c0; SCROLLBAR-TRACK-COLOR: #000000; SCROLLBAR-DARKSHADOW-COLOR: #000000
+}
+</STYLE>
+<META content="Microsoft FrontPage 4.0" name=GENERATOR></HEAD>
+<BODY text=#ffffff bgColor=#000000 leftMargin=0 topMargin=0 rightMargin=0
+marginheight="0" marginwidth="0">
+<div id="spg-archive-notice">Archived copy of spgamesx.com, 2002. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<SCRIPT>
+// (c) copyright South Park X 2001, www.southparkx.net
+// Expanding menus:
+if (document.images) {
+	var expand = new Image();
+	expand.src="../../../../_assets/missing-image.gif" data-original-src="images/nav_expand.gif";
+	var collapse = new Image();
+	collapse.src="../../../../_assets/missing-image.gif" data-original-src="images/nav_collapse.gif";
+}
+var content = new Array();
+var tOpen, tClose, tTab;
+tOpen = "<table cellpadding=0 cellspacing=0 border=0 bgcolor=\"#444c4f\" width=\"100%\">";
+tOpen = tOpen + "<tr><td colspan=0></td></tr>"
+tTab = "<td align=\"right\"></td>";
+tClose = "<tr><td colspan=2></td></tr>"
+tClose = tClose + "</table>";
+// Fan Games
+content[1] = tOpen;
+content[1] = content[1] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-downloads-shtml" data-original-href="#broken-quot-downloads-shtml-quot" data-original-href="\&quot;/downloads.shtml\&quot;" class=\"dhtml\">downloads</a></td>" + tTab + "</tr>";
+content[1] = content[1] + "<tr><td>&nbsp;&nbsp;<a href="../../../2002/reviews.shtml" data-original-href="#broken-quot-reviews-shtml-quot" data-original-href="\&quot;/reviews.shtml\&quot;" class=\"dhtml\" data-spg-linked="">reviews</a></td>" + tTab + "</tr>";
+content[1] = content[1] + "<tr><td>&nbsp;&nbsp;<a href="../../../2002/previews.shtml" data-original-href="#broken-quot-previews-shtml-quot" data-original-href="\&quot;/previews.shtml\&quot;" class=\"dhtml\" data-spg-linked="">previews</a></td>" + tTab + "</tr>";
+content[1] = content[1] + "<tr><td>&nbsp;&nbsp;<a href="../../../2002/cheats.shtml" data-original-href="#broken-quot-cheats-shtml-quot" data-original-href="\&quot;/cheats.shtml\&quot;" class=\"dhtml\" data-spg-linked="">cheats</a></td>" + tTab + "</tr>";
+content[1] = content[1] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-guides-shtml" data-original-href="#broken-quot-guides-shtml-quot" data-original-href="\&quot;/guides.shtml\&quot;" class=\"dhtml\">strategy guides</a></td>" + tTab + "</tr>";
+content[1] = content[1] + tClose;
+// Game Creation
+content[2] = tOpen;
+content[2] = content[2] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-tools-shtml" data-original-href="#broken-quot-tools-shtml-quot" data-original-href="\&quot;/tools.shtml\&quot;" class=\"dhtml\">tools</a></td>" + tTab + "</tr>";
+content[2] = content[2] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-tutorials-shtml" data-original-href="#broken-quot-tutorials-shtml-quot" data-original-href="\&quot;/tutorials.shtml\&quot;" class=\"dhtml\">tutorials</a></td>" + tTab + "</tr>";
+content[2] = content[2] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-sprites-shtml" data-original-href="#broken-quot-sprites-shtml-quot" data-original-href="\&quot;/sprites.shtml\&quot;" class=\"dhtml\">sprites</a></td>" + tTab + "</tr>";
+content[2] = content[2] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-music-shtml" data-original-href="#broken-quot-music-shtml-quot" data-original-href="\&quot;/music.shtml\&quot;" class=\"dhtml\">music</a></td>" + tTab + "</tr>";
+content[2] = content[2] + tClose;
+// Game Extras
+content[3] = tOpen;
+content[3] = content[3] + "<tr><td>&nbsp;&nbsp;<a href="../../../2002/spgtv.shtml" data-original-href="#broken-quot-spgtv-shtml-quot" data-original-href="\&quot;/spgtv.shtml\&quot;" class=\"dhtml\" data-spg-linked="">spgtv</a></td>" + tTab + "</tr>";
+content[3] = content[3] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-magazines-shtml" data-original-href="#broken-quot-magazines-shtml-quot" data-original-href="\&quot;/magazines.shtml\&quot;" class=\"dhtml\">magazines</a></td>" + tTab + "</tr>";
+content[3] = content[3] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-apps-shtml" data-original-href="#broken-quot-apps-shtml-quot" data-original-href="\&quot;/apps.shtml\&quot;" class=\"dhtml\">applications</a></td>" + tTab + "</tr>";
+content[3] = content[3] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-screensavers-shtml" data-original-href="#broken-quot-screensavers-shtml-quot" data-original-href="\&quot;screensavers.shtml\&quot;" class=\"dhtml\">screen savers</a></td>" + tTab + "</tr>";
+content[3] = content[3] + tClose;
+// Web Based Games
+content[4] = tOpen;
+content[4] = content[4] + "<tr><td>&nbsp;&nbsp;<a href="../../../2002/comedycentral.shtml" data-original-href="#broken-quot-comedycentral-shtml-quot" data-original-href="\&quot;/comedycentral.shtml\&quot;" class=\"dhtml\" data-spg-linked="">comedy central's</a></td>" + tTab + "</tr>";
+content[4] = content[4] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-java-shtml" data-original-href="#broken-quot-java-shtml-quot" data-original-href="\&quot;/java.shtml\&quot;" class=\"dhtml\">java</a></td>" + tTab + "</tr>";
+content[4] = content[4] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-other-shtml" data-original-href="#broken-quot-other-shtml-quot" data-original-href="\&quot;/other.shtml\&quot;" class=\"dhtml\">other</a></td>" + tTab + "</tr>";
+content[4] = content[4] + tClose;
+// Official Games
+content[5] = tOpen;
+content[5] = content[5] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-sp-shtml" data-original-href="#broken-quot-sp-shtml-quot" data-original-href="\&quot;/sp.shtml\&quot;" class=\"dhtml\">south park</a></td>" + tTab + "</tr>";
+content[5] = content[5] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-luvshack-shtml" data-original-href="#broken-quot-luvshack-shtml-quot" data-original-href="\&quot;/luvshack.shtml\&quot;" class=\"dhtml\">chef's luv shack</a></td>" + tTab + "</tr>";
+content[5] = content[5] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-rally-shtml" data-original-href="#broken-quot-rally-shtml-quot" data-original-href="\&quot;/rally.shtml\&quot;" class=\"dhtml\">south park rally</a></td>" + tTab + "</tr>";
+content[5] = content[5] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-sp2-shtml" data-original-href="#broken-quot-sp2-shtml-quot" data-original-href="\&quot;/sp2.shtml\&quot;" class=\"dhtml\">south park 2</a></td>" + tTab + "</tr>";
+content[5] = content[5] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-spgbc-shtml" data-original-href="#broken-quot-spgbc-shtml-quot" data-original-href="\&quot;/spgbc.shtml\&quot;" class=\"dhtml\">south park gbc</a></td>" + tTab + "</tr>";
+content[5] = content[5] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-pinball-shtml" data-original-href="#broken-quot-pinball-shtml-quot" data-original-href="\&quot;/pinball.shtml\&quot;" class=\"dhtml\">south park pinball</a></td>" + tTab + "</tr>";
+content[5] = content[5] + tClose;
+// Site Stuff
+content[6] = tOpen;
+content[6] = content[6] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-index-shtml" data-original-href="#broken-quot-index-shtml-quot" data-original-href="\&quot;/index.shtml\&quot;" class=\"dhtml\">news/home</a></td>" + tTab + "</tr>";
+content[6] = content[6] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-http-spgmb-cjb-net" data-original-href="#broken-quot-http-spgmb-cjb-net-quot" data-original-href="\&quot;http://spgmb.cjb.net\&quot;" class=\"dhtml\" target=\"_blank\">message board</a></td>" + tTab + "</tr>";
+content[6] = content[6] + "<tr><td>&nbsp;&nbsp;<a href="#broken-spgamesx-writing-shtml" data-original-href="#broken-quot-writing-shtml-quot" data-original-href="\&quot;/writing.shtml\&quot;" class=\"dhtml\">writing</a></td>" + tTab + "</tr>";
+content[6] = content[6] + "<tr><td>&nbsp;&nbsp;<a href="../../../2002/links.shtml" data-original-href="#broken-quot-links-shtml-quot" data-original-href="\&quot;/links.shtml\&quot;" class=\"dhtml\" data-spg-linked="">links</a></td>" + tTab + "</tr>";
+content[6] = content[6] + "<tr><td>&nbsp;&nbsp;<a href="../../../2002/contact.shtml" data-original-href="#broken-quot-contact-shtml-quot" data-original-href="\&quot;/contact.shtml\&quot;" class=\"dhtml\" data-spg-linked="">contact</a></td>" + tTab + "</tr>";
+content[6] = content[6] + tClose;
+function toggle(name, number) {
+	var lyr = document.getElementById(name);
+	if (lyr.innerHTML == "&nbsp;" || lyr.innerHTML == "") {
+		show(name, number);
+	} else {
+		hide(name, number);
+	}
+}
+function show(obj, num) {
+	document.getElementById(obj).innerHTML = content[num];
+	document.getElementById(obj + "_tab").src="../../../../_assets/missing-image.gif" data-original-src="collapse.src;"
+	document.cookie = obj + "=1";
+}
+function hide(obj, num) {
+	document.getElementById(obj).innerHTML = "";
+	document.getElementById(obj + "_tab").src="../../../../_assets/missing-image.gif" data-original-src="expand.src;"
+	document.cookie = obj + "=0";
+}
+function init(name, number) {
+	var str = document.cookie;
+	if (str.indexOf(name + "=1") > -1) {
+		show(name, number);
+	}
+}
+function start() {
+	init('Fan Games', 1);
+	init('Game Creation', 2);
+	init('Game Extras', 3);
+	init('Web Based Games', 4);
+	init('Official Games', 5);
+	init('Site Stuff', 6);
+}
+// End menus.
+</SCRIPT>
+<TABLE cellSpacing=0 cellPadding=0 width=668 border=0>
+<TBODY>
+<TR>
+<TD width=150 bgColor=#565e61>&nbsp;<IMG height=60
+src="../../../../_assets/missing-image.gif" data-original-src="/images/topleft.gif" width=150 border=0></TD>
+<TD width=468 bgcolor="#595D61">
+<p align="center"><font size="7" face="OCR A Extended">SPGAMESX.COM</font></p>
+</TD>
+<TD width=50></TD></TR>
+<TR>
+<TD width=668 colSpan=3>
+<TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+<TBODY>
+<TR>
+<TD width=150 background="" data-original-src="#broken-images-logolbg-jpg" data-original-href="images/logolbg.jpg"><IMG height=80
+src="../../../../_assets/missing-image.gif" data-original-src="/images/logol.gif" width=150 border=0></TD>
+<TD width=518><IMG
+src="../../../../_assets/missing-image.gif" data-original-src="/images/logor.gif"
+border=0></TD></TR></TBODY></TABLE></TD></TR>
+<TR>
+<TD vAlign=top width=668 colSpan=3>
+<TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+<TBODY>
+<TR>
+<TD vAlign=top width=150 bgColor=#444c4f><IMG id=today_tab height=30
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_expand.gif" width=13 border=0><A
+href="javascript:toggle('today',%201);"><IMG height=25 alt='Fan Games'
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_1.gif" width=133
+border=0></A><BR><SPAN id=today></SPAN>
+<HR color=#444c4f noShade SIZE=1>
+<IMG id=future_tab height=30
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_expand.gif" width=13 border=0><A
+href="javascript:toggle('future',%202);"><IMG height=25 alt='Game Creation'
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_2.gif" width=133
+border=0></A><BR><SPAN id=future></SPAN>
+<HR color=#444c4f noShade SIZE=1>
+<IMG id=originals_tab height=30
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_expand.gif" width=13 border=0><A
+href="javascript:toggle('originals',%203);"><IMG height=25
+alt='Game Extras' src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_3.gif"
+width=133 border=0></A><BR><SPAN id=originals></SPAN>
+<HR color=#444c4f noShade SIZE=1>
+<IMG id=downloads_tab height=30
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_expand.gif" width=13 border=0><A
+href="javascript:toggle('downloads',%204);"><IMG height=25
+alt='Web Based Games' src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_4.gif"
+width=133 border=0></A><BR><SPAN id=downloads></SPAN>
+<HR color=#444c4f noShade SIZE=1>
+<IMG id=information_tab height=30
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_expand.gif" width=13 border=0><A
+href="javascript:toggle('information',%205);"><IMG height=25
+alt='Official Games' src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_5.gif"
+width=133 border=0></A><BR><SPAN id=information></SPAN>
+<HR color=#444c4f noShade SIZE=1>
+<IMG id=links_tab height=30
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_expand.gif" width=13 border=0><A
+href="javascript:toggle('links',%206);"><IMG height=25 alt='Site Stuff'
+src="../../../../_assets/missing-image.gif" data-original-src="/images/nav_6.gif" width=133
+border=0></A><BR><SPAN id=links></SPAN>
+<HR color=#444c4f noShade SIZE=1>
+<SCRIPT>
+start();
+</SCRIPT>
+<CENTER>
+<TABLE height=140 cellSpacing=0 cellPadding=0 width=140 border=0>
+<TBODY>
+<TR>
+<TD width="100%" valign="top">
+<P align=center><b><font size="3" face="OCR A Extended">Buttons:</font></b></P>
+<P align=center><a href="#external-www-smoovenet-com" data-original-href="#external-www.smoovenet.com" data-original-href="http://www.smoovenet.com" target="_blank"><img border="0" src="../../../shared/smoovenet.gif" alt="They host us"></a></P>
+<P align=center><a href="../../../shared/refreshed/favicon.ico" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net" target="_blank"><img border="0" src="../../../shared/spx.gif" alt="Free beer?"></a></P>
+<P align=center><a href="#external-www-harbucks-com" data-original-href="#external-www.harbucks.com" data-original-href="http://www.harbucks.com" target="_blank"><img border="0" src="../../../shared/st.gif" alt="Pants?"></a></P></TD></TR></TBODY></TABLE></CENTER></TD>
+<TD vAlign=top width=518 bgcolor="#565E61">
+<HR width="10%" color=#565e61 noShade SIZE=1>
+<CENTER>
+<TABLE cellSpacing=0 cellPadding=0 width=500 border=0>
+<TBODY>
+<TR>
+<TD bgColor=#000000 width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#000000 width="493"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#000000 width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1
+border=0></TD></TR>
+<TR>
+<TD bgColor=#000000 width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images" width=1
+border=0></TD></CENTER>
+<TD width=493>
+<TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+<TBODY>
+<TR>
+<TD width="100%">
+<div align="right">
+<table style="FILTER: glow(color=#000000, strength=4)">
+<tr>
+<td align="right"><font color="#FFFFFF" face="Small Fonts" size="3">comedy
+central games</font>
+</table>
+</div>
+</TD></TR>
+<TR>
+<TD width="100%">
+<CENTER>
+<TABLE cellSpacing=0 cellPadding=0 width="97%"
+border=0><TBODY>
+<TR>
+<TD width="100%">
+<P align=left><u>Note:</u><br>
+Some of these games require Shockwave, Flash,
+and/or Java Enabled Browsers.<br>
+<img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/icon_flash.gif" align="middle" width="55" height="45">&nbsp;&nbsp;
+<b><a target="_blank" href="#external-www-macromedia-com-shockwave-download-index-cgi-p1-prod-version-shockwaveflash" data-original-href="#external-www.macromedia.com" data-original-href="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash">Macromedia
+Flash Player</a></b><br>
+&nbsp; <img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/icon_shock.gif" align="middle" width="44" height="45">&nbsp;&nbsp;
+<b><a target="_blank" href="#external-www-macromedia-com-shockwave-download" data-original-href="#external-www.macromedia.com" data-original-href="http://www.macromedia.com/shockwave/download/">Macromedia
+Shockwave Player</a></b><a target="_blank" href="#external-www-macromedia-com-shockwave-download" data-original-href="#external-www.macromedia.com" data-original-href="http://www.macromedia.com/shockwave/download/"><b><font face="Verdana" size="1"><br>
+</font></b></a></P>
+<table width="463" border="0" cellspacing="0" cellpadding="0" height="80">
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="28" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-askchef.gif"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">Ask
+Chef<br>
+</font></u><font color="#000000"><b>How to
+Play:</b><br>
+Ask chef yes or no questions by clicking in
+the box below him. He’ll respond with the
+perfect answer!</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-askchef" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/askchef" class="Link"><b><font size="2">Click
+here to play the Ask Chef Game<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="28" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-cartmangame.gif"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">The
+Cartman Game</font></u><font color="#000000"><b><br>
+How to Play:</b><br>
+You must eat all the ''Cheesy Poofs'' you
+can, while running from a pack of
+anal-probing aliens. Luckily for you, there
+are ample supplies of ''Weight Gain 4000''
+for you to eat so you can kick ass! Use the <b>A
+W S Z</b> or the <b>K O L</b> , keys to
+move.<br>
+Note - This game is written in <b>Java</b>,
+a programming language that lets downloaded
+programs called applets play within your web
+browser. <b>Java</b> is built into Netscape
+or Internet Explorer 3.01 or higher. These
+browsers are called java enabled.<br>
+<br>
+</font><a target="_blank" href="#external-www-comedycentral-com-southparkgames-cartman-cartman-jhtml" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/cartman/cartman.jhtml" class="Link"><b>Click
+Here to play the Cartman game.<br>
+<br>
+</b></a></font></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="34" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-evilcartman.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">Cartman
+Vs. Evil Cartman<br>
+</font></u><font color="#000000"><b>How to
+Play:</b><br>
+Move forward: Right Arrow<br>
+Punch: z<br>
+Kick: x<br>
+Jump: Up Arrow<br>
+Duck: Down Arrow</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-evil" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/evil" class="Link"><b><font size="2">Click
+here to play the Cartman Vs. Cartman game.<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="31" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-cheesypoof.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">The
+Cheesy Poof Game<br>
+</font></u><font color="#000000"><b>How to
+Play:</b><br>
+1. Click on Cartman to start the game<br>
+2. Move Cartman with your mouse in the path
+of the flying food.<br>
+</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-cheesypoofs" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/cheesypoofs/" class="Link"><b><font size="2">Click
+here to play the Cheesy Poofs Game<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="45" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-dodgeball.gif" width="150" height="138"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">Dodge
+Ball</font></u><font color="#000000"><b><br>
+How To play:</b><br>
+<b>1.</b>Choose the four members of your
+South Park dodgeball team from the six
+possible players.<br>
+<b>2.</b> Choose one of the two opposing
+teams: the Denver Cougars or Team China.<br>
+<b>3.</b> When the game starts, click on a
+South Park team member with your mouse to
+activate.<br>
+Line up your shot by moving him around, then
+THROW! The longer you hold the mouse button,
+the more power you get. Unleash you secret
+throw by filling your power bar.<br>
+<b>4.</b> Remember four hits and you're
+FINISHED!</font></font>
+<p><b><a target="_blank" href="#external-www-comedycentral-com-southparkgames-dodgeball" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/dodgeball" class="Link"><font size="2">Click
+Here to play Dodgeball<br>
+<br>
+</font></a></b></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="39" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-shooting.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><u><font color="#000000" size="2">Jimbos
+Shooting Gallery</font></u><b><font color="#000000" size="2"><br>
+How to Play:</font></b><font color="#000000" size="2"><br>
+Defend the fearsome foursome against the
+rest of the town with your trusty shotgun.
+Be sure not to splatter any of the boys (No,
+not even Kenny) or you'll lose points and a
+shell.<br>
+Don't let any of the other creatures run to
+safety or you'll also lose a shell.<br>
+If you don't see the game on this page, you
+probably need to click here to get <a target="_blank" href="#external-www-macromedia-com-shockwave" data-original-href="#external-www.macromedia.com" data-original-href="http://www.macromedia.com/shockwave" class="navLink">Shockwave.</a><br>
+<br>
+</font><a target="_blank" href="#external-www-comedycentral-com-southparkgames-shootup" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/shootup/" class="Link"><b><font size="2">Click
+Here to play Jimbos Shooting Gallery.<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="47" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-mechasmash.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><u><font color="#000000" size="2">Mecha-Smash</font></u><b><font color="#000000" size="2"><br>
+How to Play:</font></b><font color="#000000" size="2"><br>
+1.Choose one or two players.<br>
+2.Choose one of the four monsters<br>
+3.Build up your monsters health shooting
+tanks and hellicopters.<br>
+4.When in hand to hand combat use these
+commands:<br>
+Press[S] For special attack<br>
+Press [x] For attack<br>
+Press [C] To defend or block<br>
+Press [-&gt;] To move to the right<br>
+Press [&lt;-] To move to the left</font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-mecha" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/mecha" class="Link"><b><font size="2">Click
+here to play Mecha-Smash<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="40" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-mrhankey.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">Mr.
+Hankey Construction Set</font></u><font color="#000000"><b><br>
+How to Play:</b><br>
+<b>1.</b> Use the special fecal fishing net
+to select your Mr. Hankey.<br>
+<b>2.</b> Build your own Mr. Hankey!</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-playset" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/playset" class="Link"><b><font size="2">Click
+Here to play Mr. Hankey Construction Set.<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="43" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-pinball.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">Pinball<br>
+</font></u><font color="#000000"><b>How to
+Play:</b><br>
+1.Click on PLAY to turn machine on.<br>
+2.Press 1 or 2 for one or two player game.<br>
+3.Hold space bar to pull plunger, release to
+shoot ball.<br>
+4.Use [CONTROL] key for left flipper;
+[SHIFT] key for right flipper.</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-pinball" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/pinball" class="Link"><b><font size="2">Click
+here to play the Pinball Game<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="48" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-rainforestrescue.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">Rainforest
+Rescue</font></u><font color="#000000"><b><br>
+How to Play:</b><br>
+The Getting Gay with Kids Choir needs your
+help to make the concert and avoid becoming
+Yanagapa stew! Guide Cartman and his
+Hell-a-cool Bulldozer through the depleted
+Costa Rican rainforest and across the river.
+Avoid the spears trying to make Cartman-Kabobs
+while you pick up the kids and drive them to
+the concert.<br>
+Use the arrows to move in those sort of
+directions.<br>
+Bring the kids from the village at the top,
+to the concert stage below.<br>
+Due to weight limits, the bulldozer can only
+carry Cartman''s fat ass and one other kid
+at a time.<br>
+Earn bonus points for trampling endangered
+exotic species Cartman thinks fires suck, so
+he ain''t driving over it.<br>
+Everything is worth more in the later
+rounds, but the spears pick up the pace as
+well.<br>
+<br>
+</font><a target="_blank" href="#external-www-comedycentral-com-southparkgames-rescue" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/rescue" class="Link"><b>Click
+Here to play the Rainforest Rescue<br>
+<br>
+</b></a></font></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="34" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-somethingswrong.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">Somethings
+Wrong In South Park<br>
+</font></u><font color="#000000"><b>How to
+Play:</b><br>
+How big of a South Park fan are you? You
+will be shown eight scenes from the South
+Park introduction. As soon as the scene ends
+you must find two wrong items by clicking on
+them, but hurry up! The longer you take, the
+less points you get!</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-whatswrong" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/whatswrong" class="Link"><b><font size="2">Click
+here to play Somethings Wrong in South Park<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="41" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-sliders.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">South
+Park Sliders<br>
+</font></u><font color="#000000"><b>How to
+Play:</b><br>
+Click on your favorite South Park Character
+and put him back together again!</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-slider" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/slider" class="Link"><b><font size="2">Click
+here to play the Sliders game.<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" height="34" align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-thumbjam.gif" width="150" height="130"></font></td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><font size="2"><u><font color="#000000">South
+Park Wild Animal Thumb Jam</font></u><font color="#000000"><b><br>
+How to Play:</b><br>
+Use your mouse to find the animals, and
+click it to jam your thumb up their butt. Do
+it quick, or else they’ll charge and
+really piss you off! Good luck, mate!</font></font>
+<p><a target="_blank" href="#external-www-comedycentral-com-southparkgames-animal" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/southparkgames/animal" class="Link"><b><font size="2">Click
+here to play the Thumb Jam Game<br>
+<br>
+</font></b></a></td>
+</tr>
+<tr>
+<td valign="middle" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="158" align="center">
+<p align="center"><font color="#000000"><img border="0" src="../../../../_assets/missing-image.gif" data-original-src="/pics/cc-timmygame.gif" width="150" height="150"></font></p>
+</td>
+<td valign="top" style="border-left-style: none; border-left-width: 0; border-right: 1px solid #000000; border-top-style: none; border-top-width: 0; border-bottom-style: none; border-bottom-width: 0" width="305"><u><font color="#000000" size="2">The
+Timmy Game</font></u><font color="#000000" size="2"><br>
+<b>How to Play:</b><br>
+Maneuver Timmy around obstacles and collect
+items for bonus points.<br>
+<br>
+Arrow Keys: press the arrow key in the
+direction you want to move Timmy. Spacebar
+Key/Action Button: Press space bar once to
+start the action meter, and again to
+activate Timmy's special moves for each game
+level. Mouse: move your cursor over Timmy's
+wheelchair controller in the direction that
+you want Timmy to move. Rolling off the
+controller and hitting into obstacles
+returns Timmy to neutral.<br>
+<br>
+KEEP IN MIND: When Mr. Garrison, Mr. Mackey,
+or Principal Victoria appear on the screen,
+Timmy gets nervous, causing his controls to
+be the OPPOSITE of what they should be.
+Collect clues along the way and try to
+figure out who took Gobbles!</font>
+<p><a target="_blank" href="#external-www-comedycentral-com-tv-shows-southpark-timmay-rules-jhtml" data-original-href="#external-www.comedycentral.com" data-original-href="http://www.comedycentral.com/tv_shows/southpark/timmay/rules.jhtml" class="Link"><b><font size="2">Click
+here to play the Timmy Game</font></b></a></td>
+</tr>
+</table>
+<P align=left>&nbsp;</P></TD></TR></TBODY></TABLE></CENTER></TD></TR></TBODY></TABLE></TD>
+<CENTER>
+<TD bgColor=#ffffff width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1
+border=0></TD></TR>
+<TR>
+<TD bgColor=#ffffff width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#ffffff width="493"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#ffffff width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1
+border=0></TD></TR></TBODY></TABLE></CENTER>
+<HR width="10%" color=#565e61 noShade SIZE=1>
+<CENTER>
+<TABLE cellSpacing=0 cellPadding=0 width=500 border=0>
+<TBODY>
+<TR>
+<TD bgColor=#000000 width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#000000 width="497"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#000000 width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1
+border=0></TD></TR>
+<TR>
+<TD bgColor=#000000 width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1
+border=0></TD></CENTER>
+<TD width=497>
+<TABLE cellSpacing=0 cellPadding=0 width="100%" border=0>
+<TBODY>
+<tr>
+<TD width="100%">
+<div align="right">
+<table style="FILTER: glow(color=#000000, strength=4)">
+<tr>
+<td align="right"><font color="#FFFFFF" face="Small Fonts" size="3">comedy
+central games</font>
+</table>
+</div>
+</TD>
+</tr>
+<TR>
+<TD width="100%">
+<CENTER>
+<TABLE cellSpacing=0 cellPadding=0 width="96%"
+border=0><TBODY>
+<TR>
+<TD
+width="100%"></TD></TR></TBODY></TABLE></CENTER></TD></TR></TBODY></TABLE></TD>
+<CENTER>
+<TD bgColor=#ffffff width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1
+border=0></TD></TR>
+<TR>
+<TD bgColor=#ffffff width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#ffffff width="497"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1 border=0></TD>
+<TD bgColor=#ffffff width="1"><IMG height=1
+src="../../../../_assets/missing-image.gif" data-original-src="/images/blank.gif" width=1
+border=0></TD></TR></TBODY></TABLE></CENTER>
+<HR width="10%" color=#565e61 noShade SIZE=1>
+<p align="center"><html>
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>bottom shared</title>
+</head>
+<body>
+<p align="center"><a href="#external-www-goldenwebawards-com-officialawardwinner-shtml" data-original-href="#external-www.goldenwebawards.com" data-original-href="http://www.goldenwebawards.com/officialawardwinner.shtml" target="_blank"><img src="../../../../_assets/missing-image.gif" data-original-src="http://www.goldenwebawards.com/images/webaward2002c.gif" width="175" height="31" border="0"></a>
+<p align="center"><font size="1" face="Verdana">Everything here is © 2001-2002
+SPGamesX.Com<br>
+Our Privacy Policy and Disclaimer:<br>
+If we borrowed material from you, and you weren't credited, contact <a href="mailto:d***@spgamesx.com">Dave</a>.<br>
+If you want to borrow some content, contact <a href="mailto:d***@spgamesx.com">Dave</a>.<br>
+If you want to bitch and moan about our content or have any questions, contact <a href="mailto:d***@spgamesx.com">Dave</a>.<br>
+That is all.</font></p>
+</body>
+</html>
+</TD>
+</TR></TBODY></TABLE></FORM></FORM></TR></TBODY></TABLE></BODY></HTML>

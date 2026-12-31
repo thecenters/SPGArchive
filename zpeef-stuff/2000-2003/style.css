@@ -1,0 +1,68 @@
+		a:link { text-decoration: none; font-family:  tahoma; color:2D3B4A; font-size: 12;}
+		a:active { text-decoration: none; font-family:  tahoma; color:2D3B4A; font-size: 12;}
+		a:visited { text-decoration: none; font-family:  tahoma; color:2D3B4A; font-size: 12;}
+		a:hover { color: 526D88; text-decoration: none; font-family:  tahoma; font-size: 12;}
+
+		a.1:link { text-decoration: none; font-family:  tahoma; font-weight: bold; color:ffffff; font-size: 12;}
+		a.1:active { text-decoration: none; font-family:  tahoma; font-weight: bold; color:ffffff; font-size: 12;}
+		a.1:visited { text-decoration: none; font-family:  tahoma; font-weight: bold; color:ffffff; font-size: 12;}
+		a.1:hover { text-decoration: none; font-family: tahoma; font-weight: bold; color: red; font-size: 12;}
+
+body {
+  background-color: #95A2B1;
+  scrollbar-face-color: #CCCCCC; 
+  scrollbar-shadow-color: #95A2B1;
+  scrollbar-highlight-color: white; 
+  scrollbar-3dlight-color: #666666;
+  scrollbar-darkshadow-color: #666666; 
+  scrollbar-track-color: #95A2B1;
+  scrollbar-arrow-color: #666666
+	}
+#main {
+	background-color: #FFFFFF;
+
+	border-left-color: #000000;
+	border-left-style: solid;
+	border-left-width: 1px;
+
+	border-right-color: #000000;
+	border-right-style: solid;
+	border-right-width: 1px;
+	}
+#title {
+	font-family: system;
+	color: #C0C0C0;
+	font-size: 36pt;
+}
+#shout {
+	background-color: FFFFFF;
+	border-style: solid;
+	border-width: 1px;
+	border-color: 000000;
+}
+#shout2 {
+	font-family: tahoma, arial, verdana;
+	font-size: 10pt;
+}
+#input {
+	border-style: solid;
+	border-width: 1px;
+	border-color: FFFFFF;
+	background-color: D0D9E2;
+	font-size: 8pt;
+	color: 777777;
+}
+#text {
+	font-family: tahoma, arial, verdana;
+	font-size: 10pt;
+	color: 000000;
+}
+
+#news
+{
+	border: dashed 95A2B1 1px; 
+	background-color: D0D9E2;
+	font-family: tahoma, arial, verdana;
+	font-size: 10pt;
+	color: 000000;
+}
