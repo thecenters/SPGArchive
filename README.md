@@ -129,6 +129,8 @@ If a page shows something about you that you want hidden or taken down, [open an
 
 ## You can help
 
+**Join us on [Discord](https://discord.gg/7CwxyThpJ6)** to talk about the old games and sites, or to share what you have.
+
 Do you have old files, screenshots, backups or memories from the SPG days? [Open an issue](https://github.com/thecenters/SPGArchive/issues) and say what you have. It also helps to report a wrong picture, a wrong date, or a link that should work.
 
 ## Where it came from
