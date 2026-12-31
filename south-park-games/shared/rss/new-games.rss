@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<rss version="2.0">
+  <channel>
+    <title>South Park Games New Games</title>
+    <description>South Park Games New Games</description>
+    <link>http://www.south-park-games.com</link>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Dec 2009 12:39:42 PST</lastBuildDate>
+    <managingEditor>t***@south-park-games.com</managingEditor>
+    <pubDate>Wed, 23 Dec 2009 12:39:42 PST</pubDate>
+    <webMaster>w***@south-park-games.com</webMaster>
+<b>[phpBB Debug] PHP Notice</b>: in file <b>/home/.fender/parkerad/south-park-games.com/includes/settings.inc.php</b> on line <b>17</b>: <b>session_start() [<a href='function.session-start'>function.session-start</a>]: Cannot send session cache limiter - headers already sent (output started at /home/.fender/parkerad/south-park-games.com/rss/new-games.php:1)</b><br />
+	<item>
+							<title>Hankey Pankey!</title>
+							<link>http://www.south-park-games.com/games/648/Hankey-Pankey.html</link>
+							<pubDate>Mon, 22 Dec 2008 06:27:03 PST</pubDate>
+						 </item>
+	<item>
+							<title>Trapper Keeper Revolutions</title>
+							<link>http://www.south-park-games.com/games/647/Trapper-Keeper-Revolutions.html</link>
+							<pubDate>Tue, 16 Dec 2008 18:02:45 PST</pubDate>
+						 </item>
+	<item>
+							<title>A Night in Mephisto&#39;s Lab</title>
+							<link>http://www.south-park-games.com/games/625/A-Night-in-Mephistos-Lab.html</link>
+							<pubDate>Sun, 29 Jun 2008 03:12:58 PDT</pubDate>
+						 </item>
+	<item>
+							<title>A Night in Mephisto&#39;s Lab</title>
+							<link>http://www.south-park-games.com/games/625/A-Night-in-Mephistos-Lab.html</link>
+							<pubDate>Sun, 29 Jun 2008 03:12:15 PDT</pubDate>
+						 </item>
+	<item>
+							<title>Kenny Puzzler II: Vertical Dimension</title>
+							<link>http://www.south-park-games.com/games/620/Kenny-Puzzler-II-Vertical-Dimension.html</link>
+							<pubDate>Sun, 22 Jun 2008 00:14:18 PDT</pubDate>
+						 </item>
+	<item>
+							<title>Cartman Armaggedon</title>
+							<link>http://www.south-park-games.com/games/106/Cartman-Armaggedon.html</link>
+							<pubDate>Sat, 21 Jun 2008 23:18:35 PDT</pubDate>
+						 </item>
+  </channel>
+</rss>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<rss version="2.0">
+  <channel>
+    <title>South Park Games News &amp; Announcements</title>
+    <description>South Park Games News &amp; Announcements</description>
+    <link>http://www.south-park-games.com</link>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Dec 2009 12:39:47 PST</lastBuildDate>
+    <managingEditor>t***@south-park-games.com</managingEditor>
+    <pubDate>Wed, 23 Dec 2009 12:39:47 PST</pubDate>
+    <webMaster>w***@south-park-games.com</webMaster>
+	<b>[phpBB Debug] PHP Notice</b>: in file <b>/home/.fender/parkerad/south-park-games.com/includes/settings.inc.php</b> on line <b>17</b>: <b>session_start() [<a href='function.session-start'>function.session-start</a>]: Cannot send session cache limiter - headers already sent (output started at /home/.fender/parkerad/south-park-games.com/rss/spg-news.php:1)</b><br />
+	<item>
+                                <title>Christmas Time in South Park</title>
+                                <link>http://www.south-park-games.com/news/40/Christmas-Time-in-South-Park.html</link>
+                                <pubDate>Wed, 25 Nov 2009 18:58:17 PST</pubDate>
+                             </item>
+	<item>
+                                <title>1313: Dances With Smurfs</title>
+                                <link>http://www.south-park-games.com/news/37/1313-Dances-With-Smurfs.html</link>
+                                <pubDate>Tue, 10 Nov 2009 19:49:34 PST</pubDate>
+                             </item>
+	<item>
+                                <title>1312: &quot;The F Word&quot;</title>
+                                <link>http://www.south-park-games.com/news/36/1312-The-F-Word.html</link>
+                                <pubDate>Wed, 04 Nov 2009 18:19:44 PST</pubDate>
+                             </item>
+	<item>
+                                <title>Whale Whores</title>
+                                <link>http://www.south-park-games.com/news/35/Whale-Whores.html</link>
+                                <pubDate>Wed, 28 Oct 2009 17:29:56 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>W.T.F.</title>
+                                <link>http://www.south-park-games.com/news/34/W.T.F..html</link>
+                                <pubDate>Wed, 21 Oct 2009 20:05:36 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>1309: Butters&#39; Bottom Bitch</title>
+                                <link>http://www.south-park-games.com/news/33/1309-Butters-Bottom-Bitch.html</link>
+                                <pubDate>Wed, 14 Oct 2009 03:36:50 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>New episodes begin again!</title>
+                                <link>http://www.south-park-games.com/news/32/New-episodes-begin-again.html</link>
+                                <pubDate>Wed, 07 Oct 2009 17:52:07 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>Attention all show-makers!</title>
+                                <link>http://www.south-park-games.com/news/31/Attention-all-show-makers.html</link>
+                                <pubDate>Wed, 05 Aug 2009 20:16:22 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>This Week: Fatbeard!</title>
+                                <link>http://www.south-park-games.com/news/30/This-Week-Fatbeard.html</link>
+                                <pubDate>Sun, 19 Apr 2009 20:53:41 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>Pinewood Derby Airs Tonight!</title>
+                                <link>http://www.south-park-games.com/news/29/Pinewood-Derby-Airs-Tonight.html</link>
+                                <pubDate>Wed, 15 Apr 2009 17:46:20 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>Queefed</title>
+                                <link>http://www.south-park-games.com/news/28/Queefed.html</link>
+                                <pubDate>Sat, 04 Apr 2009 07:38:36 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>This week on the &#39;Park</title>
+                                <link>http://www.south-park-games.com/news/27/This-week-on-the-Park.html</link>
+                                <pubDate>Wed, 01 Apr 2009 04:34:46 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>New Episodes, New Update, Same Ol&#39; Nothing</title>
+                                <link>http://www.south-park-games.com/news/26/New-Episodes-New-Update-Same-Ol-Nothing.html</link>
+                                <pubDate>Mon, 16 Mar 2009 17:06:38 PDT</pubDate>
+                             </item>
+	<item>
+                                <title>Hankey Pankey v2.0</title>
+                                <link>http://www.south-park-games.com/news/25/Hankey-Pankey-v2.0.html</link>
+                                <pubDate>Mon, 22 Dec 2008 19:03:06 PST</pubDate>
+                             </item>
+	<item>
+                                <title>Another new Beamer game? Whaaa!?!</title>
+                                <link>http://www.south-park-games.com/news/24/Another-new-Beamer-game-Whaaa.html</link>
+                                <pubDate>Mon, 22 Dec 2008 06:48:27 PST</pubDate>
+                             </item>
+  </channel>
+</rss>

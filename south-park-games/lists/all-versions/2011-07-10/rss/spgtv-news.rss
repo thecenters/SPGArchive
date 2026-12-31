@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<rss version="2.0">
+  <channel>
+    <title>SPGtv News &amp; Announcements</title>
+    <description>SPGtv News &amp; Announcements</description>
+    <link>http://www.spgtv.org</link>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 10 Jul 2011 01:37:04 PDT</lastBuildDate>
+    <managingEditor>t***@south-park-games.com</managingEditor>
+    <pubDate>Sun, 10 Jul 2011 01:37:04 PDT</pubDate>
+    <webMaster>w***@south-park-games.com</webMaster>
+		<item>
+                                <title>SPGtv 501: Pre-Show Discussion</title>
+                                <link>http://www.south-park-games.com/news/38/SPGtv-501-Pre-Show-Discussion.html</link>
+                                <pubDate>Thu, 19 Nov 2009 19:54:41 PST</pubDate>
+                             </item>
+	<item>
+                                <title>New SPGtv Portal is Live!</title>
+                                <link>http://www.south-park-games.com/news/39/New-SPGtv-Portal-is-Live.html</link>
+                                <pubDate>Thu, 19 Nov 2009 18:09:29 PST</pubDate>
+                             </item>
+  </channel>
+</rss>

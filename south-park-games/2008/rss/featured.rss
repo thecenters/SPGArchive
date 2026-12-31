@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<rss version="2.0">
+  <channel>
+    <title>South Park Games Featured Games</title>
+    <description>South Park Games Featured Games</description>
+    <link>http://www.south-park-games.com</link>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Dec 2009 12:39:31 PST</lastBuildDate>
+    <managingEditor>t***@south-park-games.com</managingEditor>
+    <pubDate>Wed, 23 Dec 2009 12:39:31 PST</pubDate>
+    <webMaster>w***@south-park-games.com</webMaster>
+<b>[phpBB Debug] PHP Notice</b>: in file <b>/home/.fender/parkerad/south-park-games.com/includes/settings.inc.php</b> on line <b>17</b>: <b>session_start() [<a href='function.session-start'>function.session-start</a>]: Cannot send session cache limiter - headers already sent (output started at /home/.fender/parkerad/south-park-games.com/rss/featured.php:1)</b><br />
+	<item>
+							<title>South Park Soldiers: Snow Commando</title>
+							<link>http://www.south-park-games.com/games/576/South-Park-Soldiers-Snow-Commando.html</link>
+							<pubDate>Fri, 04 Dec 2009 08:30:42 PST</pubDate>
+						 </item>
+	<item>
+							<title>ButtersBallz</title>
+							<link>http://www.south-park-games.com/games/8/ButtersBallz.html</link>
+							<pubDate>Thu, 05 Nov 2009 00:36:27 PST</pubDate>
+						 </item>
+	<item>
+							<title>South Park Ninja</title>
+							<link>http://www.south-park-games.com/games/556/South-Park-Ninja.html</link>
+							<pubDate>Wed, 02 Sep 2009 05:50:00 PDT</pubDate>
+						 </item>
+	<item>
+							<title>South Park: Trigger Happy</title>
+							<link>http://www.south-park-games.com/games/583/South-Park-Trigger-Happy.html</link>
+							<pubDate>Tue, 30 Jun 2009 22:11:06 PDT</pubDate>
+						 </item>
+	<item>
+							<title>Alien Hunt</title>
+							<link>http://www.south-park-games.com/games/92/Alien-Hunt.html</link>
+							<pubDate>Thu, 04 Jun 2009 02:00:46 PDT</pubDate>
+						 </item>
+	<item>
+							<title>Cartman&#39;s Adventure 3: Artificial Legacy</title>
+							<link>http://www.south-park-games.com/games/12/Cartmans-Adventure-3-Artificial-Legacy.html</link>
+							<pubDate>Thu, 30 Apr 2009 18:41:16 PDT</pubDate>
+						 </item>
+	<item>
+							<title>Planet of Cartmans</title>
+							<link>http://www.south-park-games.com/games/216/Planet-of-Cartmans.html</link>
+							<pubDate>Sat, 04 Apr 2009 07:25:19 PDT</pubDate>
+						 </item>
+	<item>
+							<title>South Park Poleice Patroll</title>
+							<link>http://www.south-park-games.com/games/245/South-Park-Poleice-Patroll.html</link>
+							<pubDate>Wed, 01 Apr 2009 04:25:11 PDT</pubDate>
+						 </item>
+	<item>
+							<title>Awesomo Saves the World</title>
+							<link>http://www.south-park-games.com/games/99/Awesomo-Saves-the-World.html</link>
+							<pubDate>Mon, 16 Mar 2009 16:46:46 PDT</pubDate>
+						 </item>
+	<item>
+							<title>Dance, Kenny, Dance</title>
+							<link>http://www.south-park-games.com/games/134/Dance-Kenny-Dance.html</link>
+							<pubDate>Sun, 08 Mar 2009 05:49:22 PDT</pubDate>
+						 </item>
+  </channel>
+</rss>

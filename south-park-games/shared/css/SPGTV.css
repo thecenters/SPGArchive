@@ -1,0 +1,488 @@
+﻿a:link,
+a:visited,
+a:active,
+input {
+	outline-style:none;	
+}
+
+.listhead h1 {
+	font: bold 13px 'Trebuchet MS', Helvetica, sans-serif; 
+	color: #1b487b; 
+}
+.list {
+	border:1px solid #3d308d;
+	clear:both;
+}
+.listhead, .listhead a:link, .listhead a:visited, .listhead a:hover {
+	background:#3d308d;
+	font-weight:bold;
+	color:#fff;
+}
+.listhead a {
+	text-decoration:underline;
+}
+.list td {
+	border-bottom:1px solid #bbf2ba;	
+}
+.highlight {
+	background:#fffdc5;
+	border:solid 1px #d3ce48;
+	padding:3px;
+	margin:10px 0;
+	text-align:center;
+}
+
+form {
+	padding:0;
+	margin:0;
+}
+
+.clear {
+	font:0;
+	line-height:0;
+	height:0;
+	clear:both;
+}
+
+img {
+	border:0;
+}
+
+.notify {
+	background:#ffd792;
+	border:1px solid #dc9924;
+	width:557px;
+	padding:4px;
+	color:#000;
+}
+
+body {
+	background:url('../images/spgtv/background.jpg') repeat-x #120e29;
+	font:normal 9pt Arial, Helvetica, sans-serf;
+	color:#515151;
+	margin:0;
+}
+
+a:link, a:visited {
+	color:#3a71af;
+}
+
+a:hover {
+	color:#81aee0;
+}
+
+.page-container {
+	background:url('../images/spgtv/page-background.jpg') repeat-y;
+	width:998px;
+	margin:0 auto;
+}
+
+.page-container h1 {
+	margin:0;
+	padding:0;
+}
+
+.page-container h1 .logo:link, .page-container h1 .logo:visited {
+	background:url('../../2008/images/spgtv/top-header.jpg') no-repeat;
+	display:block;
+	text-indent:-999em;
+	width:998px;
+	height:187px;
+}
+
+.navigation {
+	list-style:none;
+	padding:0;
+	margin:0;
+	height:39px;
+}
+
+.navigation li {
+	float:left;
+}
+
+.navigation li a:link, .navigation li a:visited {
+	background:url('../../2008/images/spgtv/top-menu.jpg') no-repeat;
+	text-indent:-999em;
+	display:block;
+	height:39px;
+}
+
+.navigation li .home:link, .navigation li .home:visited {
+	background-position:0 0;
+	width:100px;
+}
+
+.navigation li .home:hover {
+	background-position:0 -39px;
+	width:100px;
+}
+
+.navigation li .browse:link, .navigation li .browse:visited {
+	background-position:-100px 0;
+	width:150px;
+}
+
+.navigation li .browse:hover {
+	background-position:-100px -39px;
+	width:150px;
+}
+
+.navigation li .spgtv:link, .navigation li .spgtv:visited {
+	background-position:-250px 0;
+	width:100px;
+}
+
+.navigation li .spgtv:hover {
+	background-position:-250px -39px;
+	width:100px;
+}
+
+.navigation li .forum:link, .navigation li .forum:visited {
+	background-position:-350px 0;
+	width:90px;
+}
+
+.navigation li .forum:hover {
+	background-position:-350px -39px;
+	width:90px;
+}
+
+.navigation li .create:link, .navigation li .create:visited {
+	background-position:-440px 0;
+	width:160px;
+}
+
+.navigation li .create:hover {
+	background-position:-440px -39px;
+	width:160px;
+}
+
+.navigation li .time:link, .navigation li .time:visited {
+	background-position:-600px 0;
+	width:140px;
+}
+
+.navigation li .time:hover {
+	background-position:-600px -39px;
+	width:140px;
+}
+
+.navigation li .hosting:link, .navigation li .hosting:visited {
+	background-position:-740px 0;
+	width:140px;
+}
+
+.navigation li .hosting:hover {
+	background-position:-740px -39px;
+	width:140px;
+}
+
+.navigation li .contact:link, .navigation li .contact:visited {
+	background-position:-880px 0;
+	width:118px;
+}
+
+.navigation li .contact:hover {
+	background-position:-880px -39px;
+	width:118px;
+}
+
+.navigation-sub {
+	background:url('../images/sub-menu.jpg') no-repeat;
+	width:998px;
+	height:28px;
+}
+
+.navigation-sub-margin {
+	padding:6px 0 0 37px;
+	color:#fff;
+}
+
+.navigation-sub-margin a:link, .navigation-sub-margin a:visited {
+	font:bold 8.5pt Arial, Helvetica, sans-serf;
+	letter-spacing:0.5px;
+	text-decoration:underline !important;
+	text-transform:uppercase;
+	color:#fff;
+}
+
+.navigation-sub-margin a:hover {
+	font:bold 8.5pt Arial, Helvetica, sans-serf;
+	letter-spacing:0.5px;
+	text-decoration:underline !important;
+	text-transform:uppercase;
+	color:#dfefff;
+}
+
+.content-container {
+	width:998px;
+}
+
+.content-container-forum {
+	padding:20px;
+	width:958px;
+}
+
+.content-container .content {
+	margin:24px 0 0 0;
+	width:660px;
+	float:left;
+}
+
+.content-container .content .content-margin {
+	padding:0 24px;
+}
+
+.content-container .content .half_float {
+	width:50%;
+	float:left;
+}
+
+.content-container .content .featured-flash {
+	background:#000;
+	color:#fff;
+	width:557px;
+	height:176px;
+	padding:5px;
+}
+
+.content-container .content .featured-flash-text {
+	background:#000;
+	color:#fff;
+	width:567px;
+	padding:5px;
+}
+
+.content-container .content .featured-flash-text a:link, .content-container .content .featured-flash-text a:visited {
+	font:bold 9pt Arial, Helvetica, sans-serf;
+	text-decoration:none;
+	display:block;
+	color:#fff;
+}
+
+.content-container .content .featured-flash-text a:hover {
+	font:bold 9pt Arial, Helvetica, sans-serf;
+	text-decoration:none;
+	display:block;
+	color:#c6d2e3;
+}
+
+.post-title {
+	font:bold 12.5pt Arial, Helvetica, sans-serf;
+	color:#3a71af;
+	padding:0;
+	margin:10px 0 0 0;
+}
+
+.content-container .content .post-details {
+	font:italic 9pt Arial, Helvetica, sans-serf;
+	padding:0;
+	margin:0;
+}
+
+.content-container .content .sharebar {
+	color:#fff;
+	padding:3px 8px;
+	background:#3A71AF;
+}
+
+.content-container .content .sharebar-left {
+	width:50%;
+	float:left;
+}
+
+.content-container .content .sharebar-right {
+	text-align:right;
+	width:50%;
+	float:left;
+}
+
+.content-container .content .sharebar a:link, .content-container .content .sharebar a:visited {
+	color:#fff;
+}
+
+.content-container .content .community {
+	padding:20px 0 0 0
+}
+
+.content-container .content .community ul {
+	padding:0;
+	margin:0;
+	list-style:none;
+}
+
+.content-container .content .community li {
+	font:normal 9pt Arial, Helvetica, sans-serf;
+	padding:0 0 10px 0;
+}
+
+.content-container .sidebar {
+	background:url('../images/dotted-line.jpg') repeat-y;
+	margin:24px 0 0 0;
+	width:338px;
+	float:left;
+}
+
+.content-container .sidebar .sidebar-margin {
+	margin:0 0 0 20px;
+}
+
+.content-container .sidebar .box-game-details {
+	background:url('../images/dotted-line.jpg') center bottom repeat-x;
+	padding:0 0 20px 0;
+	margin:20px 30px 0 0;
+}
+
+.content-container .sidebar .box-flash, .content-container .sidebar .box-top-games {
+	margin:20px 0 0 0;
+}
+
+.content-container .small-text {
+	font:italic 8.5pt Arial, Helvetica, sans-serf;
+}
+
+.content-container .sidebar .box-title {
+	font:bold 10.5pt Arial, Helvetica, sans-serf;
+}
+
+.content-container .sidebar .box-login {
+	background:url('../images/dotted-line.jpg') center bottom repeat-x;
+	padding:0 0 20px 0;
+	margin:0 30px 0 0;
+}
+
+.content-container .sidebar .box-login h3 {
+	font:bold 10pt Arial, Helvetica, sans-serif;
+	padding:0;
+	margin:0;
+	color:#515151;
+}
+
+.content-container .sidebar .box-login .user-nav {
+	padding:10px 0;
+	text-align:center;
+}
+
+.content-container .sidebar .box-login p {
+	font:italic 8.5pt Arial, Helvetica, sans-serf;
+	clear:both;
+	padding:0;
+	margin:0;
+}
+
+.content-container .sidebar .box-login form {
+	padding:10px 0 0 0;
+	margin:0;
+}
+
+.content-container .sidebar .box-login .text {
+	background:url('../images/text-box.jpg');
+	font:italic 8.5pt Arial, Helvetica, sans-serf;
+	float:left;
+	padding:3px 0 0 6px;
+	margin:0 5px 0 0;
+	border:0;
+	width:104px;
+	height:18px;
+}
+
+.content-container .sidebar .box-login .login {
+	background:url('../images/button-login.jpg');
+	color:#fff;
+	cursor:pointer;
+	float:left;
+	text-indent:-999em;
+	border:0;
+	width:58px;
+	height:21px;
+}
+
+.content-container .sidebar table td {
+	padding:0 3px 5px 0;
+}
+
+.content-container .sidebar table {
+	padding:10px 0;
+}
+
+.content468x60 {
+	padding:10px 0;
+	text-align:center;
+}
+
+.content728x90 {
+	padding:10px 0;
+	text-align:center;
+}
+
+.side300x250 {
+	padding:20px 0;
+}
+
+.side300x350ab {
+	background:#ff0000;
+	border:5px solid #ff9c00;
+	font:normal 10pt Arial, Helvetica, sans-serf;
+	color:#fff;
+	text-align:center;
+	margin:10px 0;
+	padding:3px;
+	width:300px;
+	height:250px;
+}
+
+.content468x60ab {
+	background:#ff0000;
+	border:5px solid #ff9c00;
+	font:normal 10pt Arial, Helvetica, sans-serf;
+	color:#fff;
+	text-align:center;
+	margin:10px auto;
+	padding:3px;
+	width:468px;
+	height:100px;
+}
+
+.content728x90ab {
+	background:#ff0000;
+	border:5px solid #ff9c00;
+	font:normal 8pt Arial, Helvetica, sans-serf;
+	color:#fff !important;
+	text-align:center;
+	margin:10px auto;
+	padding:3px;
+	width:728px;
+	height:100px;
+}
+
+.game_detail {
+	font:bold 9pt Arial, Helvetica, sans-serf;
+	width:100%;
+	margin:10px 0;
+	background:#3970ae;
+	color:#fff;
+}
+
+.game_detail td {
+	padding:2px;
+}
+
+.game_detail a:link, .game_detail a:visited {
+	font:normal 8pt Arial, Helvetica, sans-serf;
+	color:#fff;
+	text-decoration:underline;
+}
+
+.comment {
+	border:1px solid #828282;
+	margin:0 0 10px 0;
+	padding:5px;
+}
+ 
+.footer {
+	background:url('/images/spgtv/footer.jpg') no-repeat;
+	width:998px;
+	height:184px;
+	margin:0 auto 10px auto;
+}

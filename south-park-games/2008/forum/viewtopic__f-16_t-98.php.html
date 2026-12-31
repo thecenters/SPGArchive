@@ -1,0 +1,345 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-gb" xml:lang="en-gb">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../archive-page.js"></script>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-language" content="en-gb" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="copyright" content="2002-2006 phpBB Group" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<title>South Park Gaming Message Board (SPGMB.com) &bull; View topic - SPG Hosting Frequently Asked Questions</title>
+<link href="#broken-www-south-park-games-com-style-css" data-original-data-removed-href="http://www.south-park-games.com/style.css" type="text/css" rel="stylesheet">
+<!--[if lt IE 8]>
+<style type="text/css">
+.navigation li a {display:inline-block;}
+.navigation li a {display:block;}
+.genre li a {display:inline-block;}
+.genre li a {display:block;}
+</style>
+<![endif]-->
+<link rel="stylesheet" href="#broken-south-park-games-styles-subsilver2-theme-stylesheet-css" data-original-data-missing-href="./styles/subsilver2/theme/stylesheet.css" type="text/css" />
+<script type="text/javascript">
+// <![CDATA[
+
+function popup(url, width, height, name)
+{
+	if (!name)
+	{
+		name = '_popup';
+	}
+
+	window.open(url.replace(/&amp;/g, '&'), name, 'height=' + height + ',resizable=yes,scrollbars=yes,width=' + width);
+	return false;
+}
+
+function jumpto()
+{
+	var page = prompt('Enter the page number you wish to go to.:', '1');
+	var perpage = '';
+	var base_url = '';
+
+	if (page !== null && !isNaN(page) && page > 0)
+	{
+		document.location.href="#broken-south-park-games-base-url-replace-g" data-original-href="base_url.replace(/&amp;/g," '&') + '&start=' + ((page - 1) * perpage);
+	}
+}
+
+/**
+* Find a member
+*/
+function find_username(url)
+{
+	popup(url, 760, 570, '_usersearch');
+	return false;
+}
+
+/**
+* Mark/unmark checklist
+* id = ID of parent container, name = name prefix, state = state [true/false]
+*/
+function marklist(id, name, state)
+{
+	var parent = document.getElementById(id);
+	if (!parent)
+	{
+		eval('parent = document.' + id);
+	}
+
+	if (!parent)
+	{
+		return;
+	}
+
+	var rb = parent.getElementsByTagName('input');
+	
+	for (var r = 0; r < rb.length; r++)
+	{
+		if (rb[r].name.substr(0, name.length) == name)
+		{
+			rb[r].checked = state;
+		}
+	}
+}
+
+
+// ]]>
+</script>
+</head>
+<body class="ltr">
+<div id="spg-archive-notice">Archived copy of south-park-games.com, 2008. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<a name="top"></a>
+<div id="wrapheader">
+<br/><br/>
+<table width="971" height="100%" border="0" align="center" cellpadding="0" cellspacing="0" style="border: 3px slid #3b6ba1;">
+<tr>
+<td valign="top" bgcolor="#1b487b" style="border: 3px slid #3b6ba1;">
+<table width="100%" height="100%" border="0" cellpadding="0" cellspacing="6">
+<tr>
+<td align="left" valign="top">
+<table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td width="959" height="191" colspan="2" style="background: url('../../../_assets/missing-image.gif') #0C1D31 no-repeat;" height="191" valign="bottom" class="newGame">
+<a href="../games/625/A-Night-in-Mephisto39s-Lab.html">Newest Game Release: <strong>A Night in Mephisto&#39;s Lab</strong> by JVM</a>                                </td>
+</tr>
+<tr>
+<td valign="top">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#dfdbce">
+<tr>
+<td valign="top" width="200" style="border-right: 2px solid #1b487b;">
+<br/>
+<ul class="navigation">
+<li class="title">Navigation</li>
+<li><a href="../index.php.html" class="menu" title="South Park Games">Home</a></li>
+<li><a href="../games.php.html" class="menu" title="South Park Games">Browse Games</a></li>
+<li><a href="index.html" class="menu" title="South Park Games">Forums</a></li>
+<li><a href="../spgtv.php.html" class="menu" title="South Park Games">SPGtv</a></li>
+<li><a href="../creation.php.html" class="menu" title="South Park Games">Game Creation</a></li>
+<li><a href="../timemachine.php.html" class="menu" title="South Park Games">Time Machine</a></li>
+<li><a href="../hosting.php.html" class="menu" title="South Park Games">SPG Hosting</a></li>
+<li><a href="../support.php.html" class="menu" title="South Park Games">Support Us</a></li>
+<li><a href="../contact.php.html" class="menu" title="South Park Games">Contact</a></li>
+<li class="title">Forum Pages</li>
+<li><a href="faq.php.html" class="menu" title="South Park Games">FAQ</a></li>
+</ul>
+<p>&nbsp;</p>
+<ul class="genre">
+<li class="title">Browse Games by Genre</li>
+<li class="item"><a href="../genre/Action.html" class="menu" title="Action Games">Action</a></li><li class="item"><a href="../genre/Action-Platformer.html" class="menu" title="Action Platformer Games">Action Platformer</a></li><li class="item"><a href="../genre/Adventure.html" class="menu" title="Adventure Games">Adventure</a></li><li class="item"><a href="../genre/Arcade.html" class="menu" title="Arcade Games">Arcade</a></li><li class="item"><a href="../genre/Beat-em-Up.html" class="menu" title="Beat em Up Games">Beat em Up</a></li><li class="item"><a href="../genre/Card.html" class="menu" title="Card Games">Card</a></li><li class="item"><a href="../genre/Compilation.html" class="menu" title="Compilation Games">Compilation</a></li><li class="item"><a href="../genre/Fighting.html" class="menu" title="Fighting Games">Fighting</a></li><li class="item"><a href="../genre/Miscellaneous.html" class="menu" title="Miscellaneous Games">Miscellaneous</a></li><li class="item"><a href="../genre/Multiplayer.html" class="menu" title="Multiplayer Games">Multiplayer</a></li><li class="item"><a href="../genre/Online-Multiplayer.html" class="menu" title="Online Multiplayer Games">Online Multiplayer</a></li><li class="item"><a href="../genre/Platformer.html" class="menu" title="Platformer Games">Platformer</a></li><li class="item"><a href="../genre/Puzzle.html" class="menu" title="Puzzle Games">Puzzle</a></li><li class="item"><a href="../genre/Quiz.html" class="menu" title="Quiz Games">Quiz</a></li><li class="item"><a href="../genre/Racing.html" class="menu" title="Racing Games">Racing</a></li><li class="item"><a href="../genre/RPG.html" class="menu" title="RPG Games">RPG</a></li><li class="item"><a href="../genre/Shooter.html" class="menu" title="Shooter Games">Shooter</a></li><li class="item"><a href="../genre/Sports.html" class="menu" title="Sports Games">Sports</a></li><li class="item"><a href="../genre/WTF.html" class="menu" title="WTF Games">WTF</a></li>                                                </ul>
+</td>
+<td valign="top" bgcolor="#fbfbfb" style="padding:6px;">
+<table border="0" cellpadding="2" cellspacing="2">
+<tr>
+<td width="100%" valign="top">
+<form method="post" action="ucp__mode-login.php.html">
+<input type="hidden" name="redirect" value="index.php.html" />
+<input type="hidden" name="sid" value="" />
+<table border="0" width="100%">
+<tr>
+<td valign="middle">Welcome back, Alexa [Bot]
+[ <a href="ucp__mode-logout.php.html" class="menu">Logout</a>
+]
+</td>
+<tr>
+</table>
+</form>
+</td>
+<td valign="top">
+<form action="../search.php.html" method="get">
+<table border="0" cellpadding="2" cellspacing="0">
+<tr>
+<td valign="middle">&nbsp;Search&nbsp;for&nbsp;Games:&nbsp;</td>
+<td valign="middle"><input size="15" name="keyword" type="text" style="font: 12px Verdana, Geneva, Arial, Helvetica, sans-serif; padding: 2px;"></td>
+<td valign="middle"><input type="submit" value="Search &#187;" style="font: 12px Verdana, Geneva, Arial, Helvetica, sans-serif;"></td>
+</tr>
+</table>
+</form>
+</td>
+</tr>
+</table>
+</div>
+<div id="wrapcentre">
+<div style="clear: both;"></div>
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+<tr>
+<td class="row1">
+<p class="breadcrumbs"><a href="index.php.html">Board index</a> &#187; <a href="viewforum__f-15.php.html">Administrative</a> &#187; <a href="viewforum__f-16.php.html">Announcements</a></p>
+<p class="datetime">All times are UTC </p>
+</td>
+</tr>
+</table>
+<br />
+<!--
+<div id="pageheader">
+<h2><a class="titles" href="viewtopic.php.html">SPG Hosting Frequently Asked Questions</a></h2>
+</div>
+<br clear="all" /><br />
+-->
+<div id="pagecontent">
+<table width="100%" cellspacing="1">
+<tr>
+<td align="left" valign="middle" nowrap="nowrap">
+</td>
+<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Page <strong>1</strong> of <strong>1</strong><br /></td>
+<td class="gensmall" nowrap="nowrap">&nbsp;[ 1 post ]&nbsp;</td>
+<td class="gensmall" width="100%" align="right" nowrap="nowrap"></td>
+</tr>
+</table>
+<table class="tablebg" width="100%" cellspacing="1">
+<tr>
+<td class="cat">
+<table width="100%" cellspacing="0">
+<tr>
+<td class="nav" nowrap="nowrap">&nbsp;
+</td>
+<td class="nav" align="right" nowrap="nowrap"><a href="viewtopic.php.html">Previous topic</a> | <a href="viewtopic.php.html">Next topic</a>&nbsp;</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table class="tablebg" width="100%" cellspacing="1">
+<tr>
+<th>Author</th>
+<th>Message</th>
+</tr>
+<tr class="row1">
+<td align="center" valign="middle">
+<a name="p1098"></a>
+<b class="postauthor" style="color: #AA0000">Adam</b>
+</td>
+<td width="100%" height="25">
+<table width="100%" cellspacing="0">
+<tr>
+<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> SPG Hosting Frequently Asked Questions</div><div style="float: right;"><img src="../../../_assets/missing-image.gif" data-original-src="./styles/subsilver2/imageset/icon_post_target.gif" width="12" height="9" alt="Post" title="Post" /><b>Posted:</b> Sat Sep 27, 2008 9:27 pm&nbsp;</div></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr class="row1">
+<td valign="top" class="profile">
+<table cellspacing="4" align="center" width="150">
+<tr>
+<td><img src="../../../_assets/missing-image.gif" data-original-src="./styles/subsilver2/imageset/en/icon_user_online.gif" alt="Online" title="Online" /></td>
+</tr>
+<tr>
+<td class="postdetails">Site Admin</td>
+</tr>
+</table>
+<span class="postdetails">
+<br /><b>Joined:</b> Sat Apr 12, 2008 12:33 am<br /><b>Posts:</b> 64<br /><b>Location:</b> Louisville, Ky				</span>
+</td>
+<td valign="top">
+<table width="100%" cellspacing="5">
+<tr>
+<td>
+<div class="postbody"><span style="color: #0000FF"><span style="font-size: 150%; line-height: normal"><span style="font-weight: bold">Important Notes:</span></span></span><br /><br />[*] If you upload a file with the same name of an existing file, the new file will replace the old one.<br /><br />[*] Any file name with a space in the name will have those spaces converted to an underscore. Also, non-alphanumeric characters will be removed (such as hash marks and dollar signs).<br /><br />[*] In order to delete a directory, you have to delete all of the files in that directory.<br /><br />[*] PHP, SQL, and other script files that could be executed from the server are not allowed.<br /><br /><span style="color: #0000FF"><span style="font-size: 150%; line-height: normal"><span style="font-weight: bold">Frequently Asked Questions</span></span></span><br /><br /><span style="font-weight: bold">Is there a limit to how much I can upload?</span><br />As of right now there is a 20 MB limit</div>
+<span class="postbody"><br />_________________<br />Your friendly programmer and site administrator &gt;.&gt;</span>
+<br clear="all" /><br />
+<table width="100%" cellspacing="0">
+<tr valign="middle">
+<td class="gensmall" align="right">
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr class="row1">
+<td class="profile"><strong><a href="#wrapheader">Top</a></strong></td>
+<td><div class="gensmall" style="float: left;">&nbsp;<a href="memberlist__mode-viewprofile_u-2.php.html"><img src="../../../_assets/missing-image.gif" data-original-src="./styles/subsilver2/imageset/en/icon_user_profile.gif" alt="Profile" title="Profile" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+</tr>
+<tr>
+<td class="spacer" colspan="2" height="1"><img src="../../../_assets/missing-image.gif" data-original-src="images/spacer.gif" alt="" width="1" height="1" /></td>
+</tr>
+</table>
+<table width="100%" cellspacing="1" class="tablebg">
+<tr align="center">
+<td class="cat"><form name="viewtopic" method="post" action="./viewtopic.php.html?f=16&amp;t=98&amp;start=0"><span class="gensmall">Display posts from previous:</span> <select name="st" id="st"><option value="0" selected="selected">All posts</option><option value="1">1 day</option><option value="7">7 days</option><option value="14">2 weeks</option><option value="30">1 month</option><option value="90">3 months</option><option value="180">6 months</option><option value="365">1 year</option></select>&nbsp;<span class="gensmall">Sort by</span> <select name="sk" id="sk"><option value="a">Author</option><option value="t" selected="selected">Post time</option><option value="s">Subject</option></select> <select name="sd" id="sd"><option value="a" selected="selected">Ascending</option><option value="d">Descending</option></select>&nbsp;<input class="btnlite" type="submit" value="Go" name="sort" /></form></td>
+</tr>
+</table>
+<table width="100%" cellspacing="1">
+<tr>
+<td align="left" valign="middle" nowrap="nowrap">
+</td>
+<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Page <strong>1</strong> of <strong>1</strong><br /></td>
+<td class="gensmall" nowrap="nowrap">&nbsp;[ 1 post ]&nbsp;</td>
+<td class="gensmall" width="100%" align="right" nowrap="nowrap"></td>
+</tr>
+</table>
+</div>
+<div id="pagefooter"></div>
+<br clear="all" />
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+<tr>
+<td class="row1">
+<p class="breadcrumbs"><a href="index.php.html">Board index</a> &#187; <a href="viewforum__f-15.php.html">Administrative</a> &#187; <a href="viewforum__f-16.php.html">Announcements</a></p>
+<p class="datetime">All times are UTC </p>
+</td>
+</tr>
+</table>	<br clear="all" />
+<table class="tablebg" width="100%" cellspacing="1">
+<tr>
+<td class="cat"><h4>Who is online</h4></td>
+</tr>
+<tr>
+<td class="row1"><p class="gensmall">Users browsing this forum: <span style="color: #9E8DA7;" class="username-coloured">Alexa [Bot]</span> and 0 guests</p></td>
+</tr>
+</table>
+<br clear="all" />
+<table width="100%" cellspacing="1">
+<tr>
+<td width="40%" valign="top" nowrap="nowrap" align="left"></td>
+<td align="right" valign="top" nowrap="nowrap"><span class="gensmall"><!-- You <strong>cannot</strong> post new topics in this forum<br />You <strong>cannot</strong> reply to topics in this forum<br />You <strong>cannot</strong> edit your posts in this forum<br />You <strong>cannot</strong> delete your posts in this forum<br />You <strong>cannot</strong> post attachments in this forum<br /> --></span></td>
+</tr>
+</table>
+<br clear="all" />
+<table width="100%" cellspacing="0">
+<tr>
+<td></td>
+<td align="right">	<form method="post" name="jumpbox" action="viewforum.php.html" onsubmit="if(document.jumpbox.f.value == -1){return false;}">
+<table cellspacing="0" cellpadding="0" border="0">
+<tr>
+<td nowrap="nowrap"><span class="gensmall">Jump to:</span>&nbsp;<select name="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+<option value="-1">Select a forum</option>
+<option value="-1">------------------</option>			<option value="15">Administrative</option>
+<option value="16" selected="selected">&nbsp; &nbsp;Announcements</option>
+<option value="11">South Park Gaming</option>
+<option value="10">&nbsp; &nbsp;General Discussion</option>
+<option value="12">&nbsp; &nbsp;Previews</option>
+<option value="13">&nbsp; &nbsp;Game-Making</option>
+<option value="1">Off-Topic</option>
+<option value="2">&nbsp; &nbsp;Off-Topic Discussion</option>
+<option value="14">&nbsp; &nbsp;South Park</option>
+</select>&nbsp;<input class="btnlite" type="submit" value="Go" /></td>
+</tr>
+</table>
+</form>
+</td>
+</tr>
+</table>
+<br/>
+</span>
+</div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="left" valign="top"><br>
+<p><a href="#external-www-techulas-com" data-original-href="#external-www.techulas.com" data-original-href="http://www.techulas.com" class="menu" title="Tech News, Technology News">Tech News from Techulas</a> | <a href="#external-www-worldfightsite-com" data-original-href="#external-www.worldfightsite.com" data-original-href="http://www.worldfightsite.com" class="menu" title="WWE, TNA, UFC, Boxing, MMA">World Fight Site</a> | <a href="#external-www-junkmansarcade-com" data-original-href="#external-www.junkmansarcade.com" data-original-href="http://www.junkmansarcade.com" class="menu" title="Free Online Games, Play Games, Online Games">Junkman's Arcade</a> | <a href="../index.html" class="menu" title="Freeware South Park Games, Flash Games">South Park Games</a> | <a href="#external-www-south-park-videos-com" data-original-href="#external-www.south-park-videos.com" data-original-href="http://www.south-park-videos.com" class="menu" title="South Park Videos, South Park Episodes, Watch South Park">South Park Videos</a> | <a href="#external-www-hackd-org" data-original-href="#external-www.hackd.org" data-original-href="http://www.hackd.org" class="menu" title="WWE News, TNA News, UFC News">Hackd Wrestling News</a> | <a href="#external-www-devulas-com" data-original-href="#external-www.devulas.com" data-original-href="http://www.devulas.com" class="menu" title="Develop Skills, Learn, Fix XBox, Learn PHP">Learn News Skills at Devulas</a> | <a href="#external-www-2xfer-com" data-original-href="#external-www.2xfer.com" data-original-href="http://www.2xfer.com" class="menu" title="Shorten URL, Transform your long URLs">Shorten Your URL with 2xfer</a></p>
+</tr>
+</table>
+</body>
+</html>

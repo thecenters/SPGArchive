@@ -1,0 +1,8 @@
+/* Made for this archive. The site's own style.css (2008) was never saved, which left black and blue words on its black pages.
+   These colors only make them readable: they are not the original ones. */
+body, td, p, h1, h2, h3 { font-family: Verdana, Arial, Helvetica, sans-serif; color: #ddd; }
+body, td, p { font-size: 11px; }
+h1 { font-size: 15px; } h2 { font-size: 13px; } h3 { font-size: 12px; }
+a:link, a:visited { color: #8cb8ea; }
+a:hover { color: #fff; }
+a.menu:link, a.menu:visited { color: #fff; text-decoration: none; font-weight: bold; }
