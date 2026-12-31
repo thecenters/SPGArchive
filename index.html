@@ -13,6 +13,8 @@ h1 { margin-top: 0; margin-bottom: 6px; font-size: 30px; line-height: 1.2; }
 header p { margin-top: 0; margin-bottom: 0; }
 nav { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
 nav a { color: #fff; }
+nav .repo { margin-left: auto; padding: 1px 12px; border: 1px solid #fff; border-radius: 3px; text-decoration: none; }
+nav .repo:hover { background: #fff; color: #0a4fc4; }
 main { padding: 8px 20px 24px; }
 h2 { margin: 28px 0 4px; font-size: 21px; color: #0b3c91; }
 ul { list-style: none; margin: 0; padding: 0; }
@@ -26,14 +28,15 @@ a { color: #0b4fc0; }
 .also { margin: 6px 0 0; font-size: 14px; display: flex; flex-wrap: wrap; gap: 2px 16px; }
 a:focus-visible { outline: 3px solid #f0a000; outline-offset: 2px; }
 footer { padding: 16px 20px 36px; font-size: 14px; color: #474c56; }
-@media (max-width: 640px) { li { grid-template-columns: minmax(0, 1fr); gap: 8px; } .years a { padding: 6px 12px; } .also a { padding: 4px 0; } }
+@media (max-width: 640px) { nav .repo { margin-left: 0; padding: 4px 12px; } li { grid-template-columns: minmax(0, 1fr); gap: 8px; } .years a { padding: 6px 12px; } .also a { padding: 4px 0; } }
 </style>
 </head>
 <body>
 <header>
 <h1>SPG Archive</h1>
 <p>Saved copies of the South Park fan game sites and forums that fans built from 1998 onward. Pick a year to open a site as it was.</p>
-<nav aria-label="Sections"><a href="#game-sites">Game sites</a><a href="#community-sites">Community sites</a><a href="#archive-sites">Archive sites</a><a href="#forums">Forums</a></nav>
+<nav aria-label="Sections"><a href="#game-sites">Game sites</a><a href="#community-sites">Community sites</a><a href="#archive-sites">Archive sites</a><a href="#forums">Forums</a><a class="repo" href="https://github.com/thecenters/SPGArchive">View on GitHub</a>
+</nav>
 </header>
 <main>
 <h2 id="game-sites">Game sites</h2>

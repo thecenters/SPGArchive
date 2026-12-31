@@ -1,5 +1,7 @@
 # SPG Archive
 
+**[Open the archive](https://thecenters.github.io/SPGArchive/)** to browse the old sites as they looked. You can also talk to us on [Discord](https://discord.gg/7CwxyThpJ6).
+
 Saved copies of the South Park fan game community: the game sites, forums and wikis that fans built from 1998 onward.
 
 Around 2000, South Park fans were making their own games with tools like Klik & Play and sharing them on home-made websites. They called it South Park Gaming, or SPG. Most of those sites are gone. This project collects what could still be found.
