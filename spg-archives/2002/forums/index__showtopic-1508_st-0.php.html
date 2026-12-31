@@ -1,0 +1,2655 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../archive-page.js"></script>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="#broken-spgarchives-2002-favicon-ico" data-original-data-missing-href="favicon.ico" />
+<title>RPG - South Park Gaming Forums</title>
+<style type="text/css">
+/*
+* Cascading Style Sheet(CSS 467), for Invision Power Board 2.1.0
+* Author: James A. Mathias, a***@leihu.com, http://www.1lotus.com
+* Copyright: 2005 Invision Power Services, all rights reserved
+*
+* All style attributes in alpha-numeric order starting from 0
+*
+*/
+/*
+* ========================================
+* global element styles
+* ========================================
+*/
+html{
+overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+body{
+background: #FFF;
+color: #222;
+font-family: Verdana, Tahoma, Arial, Trebuchet MS, Sans-Serif, Georgia, Courier, Times New Roman, Serif;
+font-size: 11px;
+line-height: 135%;
+margin: 0px;
+padding: 0px; /* required for Opera to have 0 margin */
+text-align: center; /* centers board in MSIE */
+}
+/*
+* ========================================
+* Set up IPB table
+* ========================================
+*/
+.ipbtable { width:100% }
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{ /* required for text in tables, because tables do not inherit from body */
+background: transparent;
+color: #222;
+font-size: 11px;
+line-height: 135%;
+}
+.ipbtable td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+padding: 5px;
+}
+td.nopad{ /* allows some tables to have no padding on the td */
+padding: 0;
+}
+form{
+display: inline;
+margin: 0; /* removes mystery form tag gapping */
+padding: 0; /* removes mystery form tag gapping */
+}
+img{
+border: 0; /* makes sure linked images do not have a border */
+vertical-align: middle;
+}
+/*
+* ========================================
+* global hyperlink styles
+* ========================================
+*/
+a:link,
+a:visited,
+a:active{
+background: transparent;
+color: #222;
+text-decoration: underline;
+}
+a:hover{
+background: transparent;
+color: #34498B;
+}
+/*
+* ========================================
+* Main wrapper, this controls the overall width of the board in you browser view window.
+* ========================================
+*/
+#ipbwrapper{
+margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 750px is a common fixed resolution size */
+width: 98%;
+}
+/*
+* ========================================
+* styles for pagination links
+* ========================================
+*/
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+background: #F0F5FA;
+border: 1px solid #072A66;
+padding: 1px 3px 1px 3px;
+}
+.pagelinklast,
+.minipagelinklast{
+background: #DFE6EF;
+}
+.pagecurrent{
+background: #FFC9A5;
+}
+.minipagelink,
+.minipagelinklast{
+border: 1px solid #C2CFDF;
+font-size: 10px;
+margin: 0 1px 0 0;
+}
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+text-decoration: none;
+}
+/* fake button effect for some links */
+.fauxbutton{
+background: #BFCDE0;
+border: 1px solid #072A66;
+font-size: 11px;
+font-weight: bold;
+padding: 4px;
+}
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+color: #222 !important;
+text-decoration: none;
+}
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{
+background: transparent;
+font-size: 10px;
+color: #666;
+line-height: 135%;
+margin: 2px 0 0 0;
+padding: 0;
+}
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+.searchlite {
+background-color:yellow;
+font-weight:bold;
+color: red;
+}
+.activeusers{
+background: #FFF;
+border: 1px solid #072A66;
+color: #000;
+margin: 0px;
+padding: 1px;
+}
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+font-style:italic;
+text-decoration: none;
+border-bottom:1px dotted black;
+}
+fieldset.search{
+line-height: 150%;
+padding: 6px;
+}
+label{
+cursor: pointer;
+}
+img.attach{
+background: #808080 url(../../forum/more-topics/forums/style_images/1/click2enlarge.gif) no-repeat top right;
+border: 1px solid #808080;
+margin: 0 2px 0 0;
+padding: 11px 2px 2px 2px;
+}
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap{
+border: 1px solid #072A66;
+margin: 2px;
+}
+.thumbwrapp{
+border: 2px solid #660707;
+}
+.fullimagewrap{
+background: #F5F9FD;
+text-align: center;
+margin: 5px 0 5px 0;
+padding: 5px;
+}
+.thumbwrap h4,
+.thumbwrapp h4{
+background: #DDE6F2;
+border: 0 !important;
+border-bottom: 1px solid #5176B5 !important;
+color: #5176B5;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.thumbwrap p,
+.thumbwrapp p{
+background: #EEF2F7 !important;
+border: 0 !important;
+border-top: 1px solid #5176B5 !important;
+margin: 0 !important;
+padding: 5px !important;
+text-align: left;
+}
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+background: #DFE6EF !important;
+margin: 0 !important;
+padding: 5px !important;
+text-align: left;
+}
+.thumbwrapp p.pin{
+background: #EFDFDF !important;
+text-align: center !important;
+}
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+background: #FFF url(../../forum/more-topics/forums/style_images/1/img_larger.gif) no-repeat bottom right;
+border: 1px solid #072A66;
+margin: 5px;
+padding: 2px 2px 10px 2px;
+}
+li.helprow{
+margin: 0 0 10px 0;
+padding: 0;
+}
+ul#help{
+padding: 0 0 0 15px;
+}
+.warngood,
+.warnbad{
+color: #0B9500;
+font-weight: bold;
+}
+.warnbad{
+color: #DD0000;
+}
+#padandcenter{
+margin: 0 auto 0 auto;
+padding: 14px 0 14px 0;
+text-align: center;
+}
+#profilename{
+font-size: 28px;
+font-weight: bold;
+}
+#photowrap{
+padding: 6px;
+}
+#phototitle{
+border-bottom: 1px solid #000;
+font-size: 24px;
+}
+#photoimg{
+margin: 15px 0 0 0;
+text-align: center;
+}
+#ucpmenu,
+#ucpcontent{
+background: #F5F9FD;
+border: 1px solid #345487;
+line-height: 150%;
+}
+#ucpmenu p{
+margin: 0;
+padding: 2px 5px 6px 9px;
+}
+#ucpmenu a:link,
+#ucpmenu a:active,
+#ucpmenu a:visited{
+text-decoration: none;
+}
+#ucpcontent{
+width: auto;
+}
+#ucpcontent p{
+margin: 0;
+padding: 10px;
+}
+.activeuserstrip{
+background: #BCD0ED;
+padding: 6px;
+}
+/* Topic View elements */
+.signature{
+background: transparent;
+color: #339;
+font-size: 10px;
+line-height: 150%;
+}
+.postdetails{
+font-size: 10px;
+line-height:140%;
+}
+.postcolor{
+font-size: 12px;
+line-height: 160%;
+}
+.normalname{
+color: #003;
+font-size: 12px;
+font-weight: bold;
+}
+.normalname a:link,
+.normalname a:visited,
+.normalname a:active{
+font-size: 12px;
+}
+.post1,
+.bg1{
+background: #F5F9FD;
+}
+.post2,
+.bg3{
+background: #EEF2F7;
+}
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+.row1{
+background: #DFE6EF;
+}
+.row2{
+background: #E4EAF2;
+}
+.darkrow1{
+background: #BCD0ED;
+color: #3A4F6C;
+}
+.darkrow3{
+background: #D1DCEB;
+color: #3A4F6C;
+}
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{
+background: #F5F9FD;
+border: 1px solid #345487;
+}
+.tablefill,
+.tablepad{
+padding: 6px;
+}
+.tablepad{
+border: 0 !important;
+}
+.wrapmini{
+float: left;
+line-height: 1.5em;
+width: 25%;
+}
+.pagelinks{
+float: left;
+line-height: 1.2em;
+width: 35%;
+}
+.desc{
+font-size: 11px;
+color: #434951;
+}
+.lastaction
+{
+font-size: 10px;
+color: #434951;
+}
+.edit{
+font-size: 9px;
+}
+.thin{
+border: 1px solid #FFF;
+border-left: 0;
+border-right: 0;
+line-height: 150%;
+margin: 2px 0 2px 0;
+padding: 6px 0 6px 0;
+}
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+/*
+* ========================================
+* calendar styles
+* ========================================
+*/
+.calmonths{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+font-size: 18px;
+font-weight: bold;
+margin: 5px 0 5px 0;
+padding: 8px;
+text-align: center;
+}
+.weekday{
+font-size: 14px;
+font-weight: bold;
+}
+.calmonths a{
+text-decoration: none;
+}
+.calday,
+.calweekday{
+background: #DFE6EF;
+color: #666;
+font-size: 11px;
+font-weight: bold;
+margin: 0;
+padding: 4px;
+text-align: right;
+}
+.calweekday{
+border-right: 1px solid #AAA;
+color: #222;
+font-size: 14px;
+padding: 6px;
+text-align: center;
+}
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+background: #EEF2F7;
+height: 100px;
+margin: 0;
+padding: 0;
+vertical-align: top;
+}
+.celltodayshaded,
+.celldateshaded
+{
+background: #E3DFE7;
+}
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+height: auto;
+}
+.cellblank,
+.mcellblank{
+background: #C2CFDF;
+}
+.celltoday,
+.celltodayshaded,
+.mcelltoday{
+border: 2px solid #8B0000;
+}
+.calranged
+{
+border: 2px outset #C2CFDF;
+background: #C2CFDF;
+padding:4px;
+}
+.calitem
+{
+border-bottom: 1px dotted #C2CFDF;
+padding:4px;
+}
+/*
+* ========================================
+* form styles
+* ========================================
+*/
+.input-warn,
+.input-green,
+input,
+textarea,
+select{
+background: #FFF;
+border: 1px solid #4C77B6;
+color: #000;
+font-family: verdana, helvetica, sans-serif;
+font-size: 11px;
+margin: 5px;
+padding: 2px;
+vertical-align: middle;
+}
+.input-warn,
+.input-warn-content
+{
+border: 1px solid #C00;
+}
+.input-ok,
+.input-ok-content
+{
+border: 1px solid #0C0;
+}
+.input-warn-content
+{
+padding: 4px;
+margin: 4px;
+background-color: #FCC;
+}
+.input-ok-content
+{
+padding: 4px;
+margin: 4px;
+background-color: #CFC;
+}
+.input-text
+{
+color: #900;
+}
+select{
+border: 0;
+font-family: verdana, helvetica, sans-serif;
+font-size: 12px;
+margin: 0;
+padding: 0;
+}
+input.button{
+margin: 0;
+width: auto;
+}
+optgroup option{
+font-family: verdana, helvetica, sans-serif;
+font-size: 12px;
+}
+.codebuttons{
+font-family: Verdana, Helvetica, Sans-Serif;
+font-size: 10px;
+vertical-align: middle;
+margin:2px;
+}
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+background: #FFF;
+border: 1px solid #4C77B6;
+color: #000;
+font-family: Verdana, Helvetica, Sans-Serif;
+font-size: 11px;
+padding: 2px;
+vertical-align: middle;
+}
+.button{
+background: #DFE6EF;
+}
+.gobutton{
+background: transparent;
+border: 0;
+color: #072A66;
+margin: 0;
+vertical-align: middle;
+}
+.radiobutton,
+.checkbox,
+.helpbox {
+border: 0;
+vertical-align: middle;
+}
+/*
+* class.formtable
+*
+* used for tabled forms
+* technically tables should not be used for form display
+* but, in the case of IPB a table is easier to work with
+* for the average webmaster, who has little to no CSS knowledge.
+*
+*/
+.formtable{
+background: transparent;
+}
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+background:#F5F9FD;
+border: 1px solid #C2CFDF;
+border-bottom: 0;
+border-left: 0;
+font-weight: bold;
+margin: 1px 0 0 0;
+padding: 6px;
+width: 25%;
+}
+.formtable td.wider,
+.pformleftw,
+.pformright{
+width: 40%;
+}
+.formtable td.formright,
+.pformright{
+border-right: 0px;
+font-weight: normal;
+width: auto;
+}
+.formtable td.formtitle,
+.formsubtitle{
+background: #D1DCEB;
+border: 1px solid #9FB9D4;
+border-bottom: 0;
+border-left: 0;
+border-right: 0;
+font-weight: normal;
+}
+.formsubtitle{
+border: 0;
+color: #3A4F6C;
+font-weight: bold;
+padding: 5px;
+}
+.formtable td.formstrip{
+background: #DDE8F2;
+border: 1px solid #9FB9D4;
+border-left: 0;
+border-right: 0;
+font-weight: normal;
+}
+/*
+* ========================================
+* new style quote and code wrappers MATT's DESIGN
+* ========================================
+*/
+.quotetop{
+background: #E4EAF2 url(../../forum/more-topics/forums/style_images/1/css_img_quote.gif) no-repeat right;
+border: 1px dotted #000;
+border-bottom: 0;
+border-left: 4px solid #8394B2;
+color: #000;
+font-weight: bold;
+font-size: 10px;
+margin: 8px auto 0 auto;
+padding: 3px;
+}
+.quotemain{
+background: #FAFCFE;
+border: 1px dotted #000;
+border-left: 4px solid #8394B2;
+border-top: 0;
+color: #465584;
+padding: 4px;
+margin: 0 auto 8px auto;
+}
+.codetop,
+.sqltop,
+.htmltop{
+background: #FDDBCC url(../../forum/more-topics/forums/style_images/1/css_img_code.gif) no-repeat right;
+color: #000;
+font-weight: bold;
+margin: 0 auto 0 auto;
+padding: 3px;
+width: 98%;
+}
+.codemain,
+.sqlmain,
+.htmlmain{
+background: #FAFCFE;
+border: 1px dotted #000;
+color: #465584;
+font-family: Courier, Courier New, Verdana, Arial;
+margin: 0 auto 0 auto;
+padding: 2px;
+width: 98%;
+}
+/*
+* ========================================
+* old school quote and code styles - backwards compatibility
+* ========================================
+*/
+#QUOTE,
+#CODE{
+background: #FAFCFE;
+border: 1px solid #000;
+color: #465584;
+font-family: Verdana, Arial;
+font-size: 11px;
+padding: 2px;
+white-space: normal;
+}
+#CODE{
+font-family: Courier, Courier New, Verdana, Arial;
+}
+/*
+* ========================================
+* All New Styles
+* ========================================
+*/
+.cleared{
+clear: both;
+}
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+background: #FFF;
+border: 1px solid #072A66;
+padding: 0px;
+margin: 0px;
+}
+.borderwrapm{
+margin: 5px;
+}
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+background: url(../../forum/more-topics/forums/style_images/1/tile_cat.gif);
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+margin: 0px;
+padding: 8px;
+}
+.maintitle td {
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+}
+.maintitlecollapse{
+border: 1px solid #FFF;
+}
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+background: transparent !important;
+border: 0 !important;
+margin: 0 !important;
+padding: 0 !important;
+}
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+float: right;
+width: auto !important;
+}
+.maintitle a:link,
+.maintitle a:visited,
+.maintitlecollapse a:link,
+.maintitlecollapse a:visited{
+background: transparent;
+color: #FFF;
+text-decoration: none;
+}
+.maintitle a:hover,
+.maintitle a:active,
+.maintitlecollapse a:hover,
+.maintitlecollapse a:active{
+background: transparent;
+color: #F1F1F1;
+}
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{
+background: transparent url(../../forum/more-topics/forums/style_images/1/tile_sub.gif);
+border-bottom: 1px solid #5176B5;
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0;
+padding: 5px;
+}
+.subtitlediv{
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+text-align: right;
+}
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited,
+.subtitlediv a:visited,
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{
+background: transparent;
+color: #3A4F6C;
+text-decoration: none;
+}
+.borderwrap h4{
+background: #DDE6F2;
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+border-top: 1px solid #5176B5;
+color: #5176B5;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.borderwrap p{
+background: #F9F9F9;
+border: 1px solid #CCC;
+margin: 5px;
+padding: 10px;
+text-align: left;
+}
+td.formbuttonrow,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+background: #D1DCEB !important;
+border: 1px solid #FFF;
+border-top: 1px solid #5176B5;
+margin: 0px !important;
+padding: 5px !important;
+text-align: center;
+}
+td.formbuttonrow{
+border-bottom: 0;
+border-left: 0;
+border-right: 0;
+}
+.borderwrap p.formbuttonrow1{
+background: #F9F9F9 !important;
+border: 0;
+border-top: 1px solid #CCC;
+}
+.bar,
+.barb,
+.barc{
+background: #DFE6EF;
+border: 1px solid #FFF;
+}
+.barc{
+border-bottom: 0;
+}
+.bar p,
+.barb p,
+.barc p{
+background: transparent;
+border: 0;
+color: #222;
+font-size: 11px;
+margin: 0;
+padding: 5px;
+text-align: left;
+}
+.barb p{
+text-align: right;
+}
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+float: right;
+}
+.barb p.over,
+.barb p.overs{
+float: left;
+}
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+position: relative;
+top: 5px;
+}
+.catend{
+background: #8394B2;
+color: #000;
+font-size: 1px;
+height: 5px;
+}
+.newslink{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 0;
+width: 100%;
+}
+.newslink td{
+color: #222;
+font-size: 10px;
+padding: 5px 5px 5px 10px;
+}
+.newslink span{
+background: transparent;
+color: #072A66;
+font-style: italic;
+font-weight: normal;
+}
+.newslink input{
+background: #FFF;
+border: 1px solid #999;
+color: #072A66;
+font-size: 10px;
+padding: 3px;
+vertical-align: middle;
+width: auto;
+}
+.newslink input.button{
+background: transparent;
+border: 0;
+color: #072A66;
+vertical-align: middle;
+}
+.fieldwrap{
+background: #F9F9F9;
+border: 1px solid #CCC;
+border-top: 0;
+margin: 5px;
+padding: 0;
+text-align: left;
+}
+.fieldwrap h4{
+background: #EEE;
+border: 1px solid #CCC;
+border-left: 0;
+border-right: 0;
+color: #444;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.errorwrap {
+background: #F2DDDD;
+border: 1px solid #992A2A;
+border-top: 0;
+margin: 5px;
+padding: 0;
+}
+.errorwrap h4 {
+background: #E3C0C0;
+border: 1px solid #992A2A;
+border-left: 0;
+border-right: 0;
+color: #992A2A;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.errorwrap p {
+background: transparent;
+border: 0;
+color: #992A2A;
+margin: 0;
+padding: 8px;
+}
+.ruleswrap{
+background: #F2DDDD;
+border: 1px solid #992A2A;
+color: #992A2A;
+margin: 5px 0 5px 0;
+padding: 5px;
+}
+#redirectwrap{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 200px auto 0 auto;
+text-align: left;
+width: 500px;
+}
+#redirectwrap h4{
+background: #D0DDEA;
+border-bottom: 1px solid #C2CFDF;
+color: #3A4F6C;
+font-size: 14px;
+margin: 0;
+padding: 5px;
+}
+#redirectwrap p{
+margin: 0;
+padding: 5px;
+}
+#redirectwrap p.redirectfoot{
+background: #E3EBF4;
+border-top: 1px solid #C2CFDF;
+text-align: center;
+}
+#gfooter{
+background: #8394B2;
+margin: 5px 0 5px 0;
+padding: 0;
+width: 100%;
+}
+#gfooter td{
+color: #FFF;
+font-size: 10px;
+padding: 4px;
+}
+#gfooter a:link,
+#gfooter a:visited{
+color: #FFF;
+}
+#logostrip{
+background: #3860BB url(../../forum/more-topics/forums/style_images/1/tile_back.gif);
+border: 1px solid #FFF;
+height: 88px;
+margin: 0;
+padding: 0;
+}
+#logographic{
+background: transparent url(../../forum/more-topics/forums/style_images/1/SPGAlogo.jpg) no-repeat left;
+height: 88px;
+margin: 0;
+padding: 0;
+}
+#submenu{
+background: transparent url(../../forum/more-topics/forums/style_images/1/tile_sub.gif);
+border: 1px solid #FFF;
+border-top: 0;
+color: #3A4F6C;
+margin: 0;
+}
+#userlinks,
+#userlinksguest{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 5px 0 5px 0;
+padding: 0 5px 0 5px;
+}
+#userlinksguest{
+background: #F4E7EA;
+border: 1px solid #986265;
+}
+#submenu p,
+#userlinks p,
+#userlinksguest p{
+background: transparent !important;
+border: 0 !important;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0 !important;
+padding: 7px 0 7px 0;
+text-align: right;
+}
+#userlinks p,
+#userlinksguest p{
+font-weight: normal;
+letter-spacing: 0;
+}
+#submenu p.home,
+#userlinks p.home,
+#userlinksguest p.home{
+float: left;
+}
+#userlinksguest p.pcen{
+text-align: center;
+}
+#submenu a:link,
+#submenu  a:visited{
+background: transparent;
+color: #3A4F6C;
+padding: 0 6px 0 6px;
+text-decoration: none;
+}
+#submenu a:hover,
+#submenu a:active{
+background: transparent;
+color: #5176B5;
+}
+#navstrip{
+background: transparent;
+color: #999;
+font-size: 12px;
+font-weight: bold;
+margin: 0 0 5px 0;
+padding: 14px 0px 8px 0px;
+}
+#navstrip a:link,
+#navstrip  a:visited{
+background: transparent;
+color: #222;
+text-decoration: none;
+}
+#navstrip a:hover,
+#navstrip a:active{
+background: transparent;
+color: #5176B5;
+}
+.toplinks{
+background: transparent;
+color: #000;
+margin: 0;
+padding: 0 0 5px 0;
+text-align: right;
+}
+.toplinks span{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+border-bottom: 0;
+color: #000;
+font-size: 10px;
+font-weight: bold;
+margin: 0 10px 0 0;
+padding: 5px;
+}
+.copyright{
+background: #EEE;
+font-size: 11px;
+margin: 0 0 5px 0;
+padding: 8px;
+}
+/*
+* ========================================
+* print page styles
+* ========================================
+*/
+#print{
+margin: 20px auto 20px auto;
+padding: 0;
+text-align: left;
+width: 85%;
+}
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+color: #036;
+font-size: 18px;
+font-weight: bold;
+margin: 0;
+padding: 8px;
+}
+#print h2,
+#print h3,
+#print p{
+border-bottom: 1px solid #999;
+font-size: 11px;
+font-weight: normal;
+}
+#print h3{
+background: #F5F5F5;
+font-size: 12px;
+font-weight: bold;
+margin: 0 0 10px 0;
+}
+#print h4{
+background: #F9F9F9;
+font-size: 11px;
+}
+#print p{
+margin: 0 0 5px 0;
+padding: 10px;
+}
+#print p.printcopy{
+border: 0;
+color: #000;
+text-align: center;
+}
+/* ============================================================== */
+/* RTE STYLES
+/* ============================================================== */
+.rteimage {
+/*background: #D3D3D3;*/
+/*border: 1px outset transparent*/;
+cursor: pointer;
+cursor: hand;
+padding:1px;
+}
+.rteImageRaised {
+/*background: #D3D3D3;*/
+border: 1px outset;
+cursor: pointer;
+cursor: hand;
+padding:0px;
+}
+.rteImageLowered {
+/*background: #D3D3D3;*/
+border: 1px inset;
+cursor: pointer;
+cursor: hand;
+padding:0px;
+}
+.rteimage:hover {
+background: #EBEBEB;
+cursor: pointer;
+cursor: hand;
+}
+.rteVertSep {
+margin: 0 4px 0 4px;
+}
+.rteBack {
+background: #D3D3D3;
+border: 1px outset;
+letter-spacing: 0;
+padding: 2px;
+}
+/* used in ips_rte.js - do not remove */
+.rtebottombutton
+{
+font-size:10px;
+border:1px solid #777;
+border-top:0px;
+padding:3px;
+margin:0px;
+background-color: #EBEBEB;
+}
+/* used in ips_rte.js - do not remove */
+.rtebottombuttonon
+{
+font-size:10px;
+border:1px solid #777;
+border-top:0px;
+padding:3px;
+margin:0px;
+background-color: #D3D3D3;
+}
+.rtebuttonbar1 {
+/*background: #D3D3D3;*/
+background-image: url(../../forum/more-topics/forums/style_images/1/folder_rte_images/rte_tile.gif);
+border: 1px solid gray;
+border-bottom:0px;
+letter-spacing: 0;
+padding: 2px;
+height:26px;
+}
+.rtebuttonbar2 {
+/*background: #D3D3D3;*/
+background-image: url(../../forum/more-topics/forums/style_images/1/folder_rte_images/rte_tile.gif);
+border: 1px solid gray;
+border-top:1px solid gray;
+letter-spacing: 0;
+padding: 2px;
+height:26px;
+}
+.rtebuttonbar1 tbody tr td,
+.rtebuttonbar1 tr td,
+.rtebuttonbar2 tbody tr td,
+.rtebuttonbar2 tr td,
+.rteBack tbody tr td,
+.rteBack tr td
+{
+/*background: #D3D3D3;*/
+padding: 0;
+}
+.rteDiv {
+display: block;
+position: relative;
+padding:0px;
+margin:0px;
+}
+.rteiframe
+{
+border:1px solid #777;
+background-color:#FFF;
+}
+.rteselectbox
+{
+font-size:11px;
+}
+.dny-edit-title
+{
+border:0px;
+padding:3px;
+margin:0px;
+background: #D1DCEB;
+color: #3A4F6C;
+}
+/* ======================================== */
+/* TABS
+/* ======================================== */
+.tabon
+{
+border-top:1px solid #999;
+border-left:1px solid #999;
+border-right:1px solid #999;
+background-color:#FFF;
+padding:8px;
+padding-bottom:9px;
+font-size:10px;
+float:left;
+width:auto;
+margin-top:3px;
+}
+.taboff
+{
+border-top: 1px solid #777;
+border-left: 1px solid #777;
+border-right: 1px solid #777;
+background-color: #B5C3D9;
+color: #333;
+padding: 8px;
+font-size:10px;
+float: left;
+width: auto;
+margin-top:3px;
+}
+.tabon a:link,
+.tabon a:visited,
+.tabon a:active
+{
+text-decoration:none;
+color: #000;
+}
+.taboff a:link,
+.taboff a:visited,
+.taboff a:active
+{
+text-decoration:none;
+color: #333;
+}
+.mya-back
+{
+background: #072A66;
+margin:1px;
+}
+.mya-content
+{
+background: #FFF;
+padding:8px;
+margin:1px;
+border: 1px solid #777;
+}
+/* -------------------------------- */
+/* Create PM box defaults           */
+/* -------------------------------- */
+.iframeshim
+{
+position:absolute;
+display:none;
+background: #FFF;
+filter:alpha(opacity=0);
+border:0px;
+width:auto;
+height:auto;
+}
+/* -------------------------------- */
+/* Experimental                     */
+/* -------------------------------- */
+.popupmenu
+{
+background: #F0F5FA;
+border: 1px solid #3A4F6C;
+text-align:left;
+font-size:10px;
+white-space:nowrap;
+/*padding:3px 5px 3px 3px;*/
+/*width:300px;*/
+}
+.popupmenu-item
+{
+padding: 5px;
+/*margin-top:4px;*/
+white-space: nowrap;
+border-bottom: 1px solid #C2CFDF;
+}
+.popupmenu-item-last
+{
+padding: 5px;
+/*margin-top:4px;*/
+white-space: nowrap;
+}
+.popmenubutton
+{
+width:120px;
+white-space:nowrap;
+background-color: #C2CFDF;
+border:1px solid #3A4F6C;
+color: #3A4F6C;
+font-weight:bold;
+float:right;
+height:18px;
+text-align:center;
+margin:0px;
+font-size:11px;
+padding:3px;
+}
+.popmenubutton a:link,
+.popmenubutton a:visited,
+.popupmenu-item a:link,
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link,
+.popupmenu-item-last a:visited
+{
+color: #3A4F6C;
+text-decoration: none;
+}
+.popmenubutton a:hover,
+.popupmenu-item a:hover,
+.popupmenu-item-last a:hover
+{
+color: #5176B5;
+text-decoration: none;
+}
+.popupmenu-category
+{
+background: transparent url(../../forum/more-topics/forums/style_images/1/tile_sub.gif);
+border-top: 1px solid #5176B5;
+border-bottom: 1px solid #5176B5;
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0;
+padding: 5px;
+}
+</style>
+</head>
+<body>
+<div id="spg-archive-notice">Archived copy of spgarchives.com, 2002. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "0";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://www.spgarchives.com/forums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/1";
+ var ipb_input_f           = "13";
+ var ipb_input_t           = "1508";
+ var ipb_input_p           = "";
+ var ipb_var_cookieid      = "";
+ var ipb_var_cookie_domain = "";
+ var ipb_var_cookie_path   = "/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset       = "iso-8859-1";
+var ipb_myass_chars_lang = "Not enough characters";
+ //]]>
+</script>
+<script type="text/javascript" src="../../../_assets/missing-image.gif" data-original-data-missing-src="jscripts/ipb_global.js"></script>
+<script type="text/javascript" src="../../../_assets/missing-image.gif" data-original-data-missing-src="jscripts/ips_menu.js"></script>
+<script type="text/javascript" src="../../../_assets/missing-image.gif" data-original-data-missing-src="style_images/1/folder_js_skin/ips_menu_html.js"></script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+<div id="logostrip"><a href='index.php.html'><!--ipb.logo.start--><img src="../../forum/more-topics/forums/style_images/1/SPGAlogo.jpg" data-original-src="style_images/SPGAlogo.jpg" alt='IPB' style='vertical-align:top' border='0' data-spg-found="" /><!--ipb.logo.end--></a></div>
+<div id="submenu">
+<p class="home"><!--ipb.leftlinks.start--><a href="../index.html">SpgArchives.com</a>&nbsp;<a href="index__act-boardrules.php.html">Forum rules! Read me or I'll bite you!</a><!--ipb.leftlinks.end--></p>
+<p><!--ipb.rightlinks.start-->	<a href="index__act-Help.php.html">Help</a><a href="#broken-www-spgarchives-com-forums-index-php-act-search-f-13" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Search&amp;f=13">Search</a><a href="index__act-Members.php.html">Members</a><a href="index__act-calendar.php.html">Calendar</a>
+<!--ipb.rightlinks.end--></p>
+</div>
+</div><!-- / End board header -->
+<div id="userlinksguest">
+<p class="pcen"><b>Welcome Guest</b> ( <a href="#broken-index-act-login-code-00-php-html" data-original-href="index__act-Login_CODE-00.php.html">Log In</a> | <a href="#broken-index-act-reg-code-00-php-html" data-original-href="index__act-Reg_CODE-00.php.html">Register</a> )	</p>
+</div>
+<div id="navstrip"><img src="../../forum/more-topics/forums/style_images/1/nav.gif" data-spg-found="" data-original-src="style_images/1/nav.gif" border='0'  alt='&gt;' />&nbsp;<a href='index__act-idx.php.html'>South Park Gaming Forums</a>&nbsp;>&nbsp;<a href='index__showforum-21.php.html'>General</a>&nbsp;>&nbsp;<a href='index__showforum-13.php.html'>Game Making</a></div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript">
+<!--
+var ipb_lang_tt_prompt = "Manually copy the direct link to this post below to store the link in your computer's clipboard";
+var ipb_lang_js_del_1  = "Are you sure you want to delete this message?";
+var ipb_lang_js_del_2  = "Ok, no action has been taken";
+var addquotebutton     = "style_images/1/p_mq_add.gif";
+var removequotebutton  = "style_images/1/p_mq_remove.gif";
+var unselectedbutton = "style_images/1/topic_unselected.gif";
+var selectedbutton   = "style_images/1/topic_selected.gif";
+var lang_gobutton    = "With Selected";
+var lang_suredelete  = "Are you sure you wish to delete these posts?";
+var js_error_no_permission = "Sorry, you do not have permission to edit that post";
+-->
+</script>
+<script type="text/javascript" src="../../../_assets/missing-image.gif" data-original-data-missing-src="jscripts/ipb_topic.js"></script>
+<a name="top"></a>
+<table class='ipbtable' cellspacing="0">
+<tr>
+<td style='padding-left:0px' width="40%" valign="middle" nowrap="nowrap"><div><span class="pagelink" id='page-jump'>3 Pages <img src="../../forum/more-topics/forums/style_images/1/menu_action_down.gif" data-spg-found="" data-original-src="style_images/1/menu_action_down.gif" alt='V' title='Open Menu' border='0' /></span>&nbsp;&nbsp;<span class="pagecurrent">1</span>&nbsp;<span class="pagelink"><a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-st-15" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;st=15" title="2">2</a></span>&nbsp;<span class="pagelink"><a href="index__pid-18985_showtopic-1508_st-30.php.html" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;st=30" title="3">3</a></span>&nbsp;<span class="pagelink"><a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-st-15" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;st=15" title="Next page">&gt;</a></span>
+<script type="text/javascript">
+//<![CDATA[
+ipb_pages_shown++;
+var pgjmp = document.getElementById( 'page-jump' );
+pgjmp.id  = 'page-jump-'+ipb_pages_shown;
+ipb_pages_array[ ipb_pages_shown ] = new Array( 'http://www.spgarchives.com/forums/index.php?showtopic=1508', 15, 36 );
+menu_build_menu(
+	pgjmp.id,
+	new Array(  "--NODIV--<div onmouseover='pages_st_focus("+ipb_pages_shown+")' class='popupmenu-category' align='center'>Jump to Page</div>",
+				"<input type='text' size='5' name='st' id='st-"+ipb_pages_shown+"' /> <input type='button' class='button' onclick='do_multi_page_jump("+ipb_pages_shown+");' value='Go' />" ) );
+//]]>
+</script>&nbsp;<!--
+( <a href="#broken-www-spgarchives-com-forums-index-php-act-st-f-13-t-1508-view-getnewpost" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=ST&amp;f=13&amp;t=1508&amp;view=getnewpost">Go to first unread post</a> )
+--></div></td>
+<td class='nopad' style='padding:0px 0px 5px 0px' align="right" width="60%" valign="middle"><a href="#broken-www-spgarchives-com-forums-index-php-act-post-do-reply-post-f-13-t-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=reply_post&amp;f=13&amp;t=1508"><img src="../../forum/more-topics/forums/style_images/1/t_reply.gif" data-spg-found="" data-original-src="style_images/1/t_reply.gif" border='0'  alt='Reply to this topic' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-00-f-13" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=00&amp;f=13" title="Start a new topic"><img src="../../forum/more-topics/forums/style_images/1/t_new.gif" data-spg-found="" data-original-src="style_images/1/t_new.gif" border='0'  alt='Start new topic' /></a></td>
+</tr>
+</table><div class="borderwrap">
+<div class="maintitle" style='padding:4px'>
+<!-- TABLE FIX FOR MOZILLA WRAPPING-->
+<table width='100%' style='padding:0px' cellspacing='0' cellpadding='0'>
+<tr>
+<td width='99%' style='word-wrap:break-word;''><div><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/nav_m.gif" data-original-src="style_images/1/nav_m.gif" border='0'  alt='&gt;' width='8' height='8' data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<b>RPG</b></div></td>
+<td width='1%' align='right' nowrap='nowrap'>
+<div class='popmenubutton' id='topicmenu-options'><a href='#topicoptions'>Options</a> <img src="../../forum/more-topics/forums/style_images/1/menu_action_down.gif" data-spg-found="" data-original-src="style_images/1/menu_action_down.gif" alt='V' title='Open Menu' border='0' /></div>
+</td>
+<td width='1%' align='right' nowrap='nowrap'>         </td>
+</tr>
+</table>
+</div>
+<!--{IBF.POLL}-->
+<script type="text/javascript">
+  menu_build_menu(
+  "topicmenu-options",
+  new Array( img_item + " <a href="#broken-www-spgarchives-com-forums-index-php-act-usercp-code-start-subs-method-topic-tid-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=1508">Track this topic</a>",
+  			 img_item + " <a href="#broken-www-spgarchives-com-forums-index-php-act-forward-f-13-t-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Forward&amp;f=13&amp;t=1508">Email this topic</a>",
+  			 img_item + " <a href="#broken-www-spgarchives-com-forums-index-php-act-print-client-printer-f-13-t-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Print&amp;client=printer&amp;f=13&amp;t=1508">Print this topic</a>",
+                         img_item + " <a href="#broken-www-spgarchives-com-forums-index-php-act-print-client-choose-f-13-t-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Print&amp;client=choose&amp;f=13&amp;t=1508">Download this topic</a>",
+  			 img_item + " <a href="#broken-www-spgarchives-com-forums-index-php-act-usercp-code-start-subs-method-forum-fid-13" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=13">Subscribe to this forum</a>",
+  			 "--NODIV--<div class='popupmenu-category' align='center'>Display Modes</div>",
+  			 img_item + " <a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-mode-threaded" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;mode=threaded">Switch to: Outline</a>",
+  			 img_item + " <strong><em><a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-mode-linear" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;mode=linear">Standard</a></em></strong>",
+  			 img_item + " <a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-mode-linearplus" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;mode=linearplus">Switch to: Linear+</a>"
+		    ) );
+ </script><!--Begin Msg Number 18460-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18460"></a><span class="normalname"><a href='index__showuser-38.php.html'>Shane</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 22 2007, 08:02 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18460); return false;">#1</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Rampaging Kenny<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 145<br />
+Joined: 14-November 04<br />
+Member No.: 38<br />
+<br>Gender: Male<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18460'>
+<!-- THE POST 18460 -->
+<div class="postcolor" id='post-18460'>I know some RPG&#39;s have been made, but has anyone ever really gone for a full-on, Final Fantasy esque game? Even D&amp;D inspired games would work.<br /><br />Story-(Present Day)<br />A new kid whose name is not important is slowly brainwashing all the people in South Park. It is up to the main character to either stop him(or her) or to actually join and help. Depending on the choices the character makes, the story and battles change. Kyle could defeat all the bad guys and save the day, orhe could become a traitor and destroy his friends. There would be weapons, mostly of the paintball variety, and would work very much like Knights of the Old Republic in terms of character progression.<br /><br />Story- (Dream-Like State)<br />One of the characters becomes very ill and falls into a coma like state. more of a Final Fantasy type game where the main character&#39;s interpretation of the others becomes reality. Example; when playing as Cartman, Kyle would be an evil Jew Emperor.</div>
+<!--IBF.ATTACHMENT_18460-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=38','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=38"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=38"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18460); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18460" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18460" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18460" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18460',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18460-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18460&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18460, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18461-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18461"></a><span class="normalname"><a href='index__showuser-6.php.html'>Knuckles owns GC</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 22 2007, 10:28 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18461); return false;">#2</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post1">
+<span class="postdetails">
+<br /><br />
+Cowboy From Hell<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Moderators<br />
+Posts: 436<br />
+Joined: 10-August 04<br />
+From: Westminster, Colorado<br />
+Member No.: 6<br />
+<br>Gender: Male<br>
+Points: N/A (Staff)<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post1" id='post-main-18461'>
+<!-- THE POST 18461 -->
+<div class="postcolor" id='post-18461'>I&#39;d be really interested in playing something like this. I&#39;ve always been fascinated by games where your actions reflect the outcome of the story, rather than just level-after-level of the same ol&#39; shit.<br /><br />I haven&#39;t got a clue how much work would be required to actually create something like this, though. I think it would be well worth it.</div>
+<!--IBF.ATTACHMENT_18461-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=6','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-6" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=6"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-6" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=6"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18461); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18461" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18461" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18461" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18461',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18461-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18461&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18461, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18463-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18463"></a><span class="normalname"><a href='index__showuser-61.php.html'>Smacko</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 23 2007, 02:14 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18463); return false;">#3</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Badger Supremacist<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 1,171<br />
+Joined: 19-January 05<br />
+From: The tree of Insites<br />
+Member No.: 61<br />
+<br>Gender: Male<br>
+Points: 2<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18463'>
+<!-- THE POST 18463 -->
+<div class="postcolor" id='post-18463'>I say Junkman, Beamer and RFI should do a joint project with this kind of theme.. that would be very interesting indeed</div>
+<!--IBF.ATTACHMENT_18463-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=61','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-index-act-msg-code-04-mid-61-php-html" data-original-href="index__act-Msg_CODE-04_MID-61.php.html"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-61" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=61"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18463); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18463" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18463" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18463" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18463',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18463-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18463&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18463, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18464-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18464"></a><span class="normalname"><a href='index__showuser-3.php.html'>Junkman</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 23 2007, 03:22 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18464); return false;">#4</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post1">
+<span class="postdetails">
+<br /><br />
+Congratulations&#33; You&#39;re dead&#33;<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 1,039<br />
+Joined: 10-August 04<br />
+From: Canada<br />
+Member No.: 3<br />
+<br>Gender: Male<br>
+Points: N/A (Staff)<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post1" id='post-main-18464'>
+<!-- THE POST 18464 -->
+<div class="postcolor" id='post-18464'>As far as I&#39;m concerned, the only real RPG that has been made in this community is Final Park. There are several other games that were touted as RPG by their makers, but they barely have anything to make them support this claim. Back then, it seemed people thought that a game was a RPG if it involved the following:<br /><br />- A villain trying to take over the world<br />- The mandatory castle/medieval setting<br />- Mystical monsters<br /><br />Yet most people forgot all about the plot, the fights themselves or having any resemblance to something that is called coherence. Looking back at most of these games, I always found funny that they just borrowed huge stretches of storyline from well-known games and just tried to badly tie them up together. Final Park actually did badly in this, but at least it tried. It&#39;s no less more playable than South Park Fantasy, South Park Games RPG and South Park RPG. South Park and The Magic Master was a pretty playable game, but it just wasn&#39;t a RPG. It&#39;s just a disguised action game.<br /><br />I attempted several times to make a RPG, but I just shortened some of my brain cells just by thinking how the hell I&#39;m going to make up a RPG engine from scratch on Multimedia Fusion. Doing the overworld maps and the like isn&#39;t the main problem here, it would actually be very simple. However, the hard part comes from the battles. Making a fully working battle engine without making static battle frames (having one frame for each battle is overly ridiculous), keeping track of battle stats, like attack, defense, magic attack, magic defense, special skills, how they interact with your levels, and so on and on... it&#39;s total madness. I totally have no clue how to do it and making a decent engine working with all this stuff requires mathematical knowledge I do not possess, as well than a basic idea of how all this stuff is even calculated. Yeah, I could use RPG Maker, but I just hate the program. I just don&#39;t feel I could achieve with it the ideas I had with the combat system I had in mind. Plus I&#39;m not paying for a program only to make a game that I&#39;ll probably never finish.<br /><br />(Well, RPG Maker 2000 is a free program, but it just doesn&#39;t do what I need it to do, so it&#39;s not worth it anyway.)<br /><br />I might post some of the ideas I had for my game later, it&#39;s not like I&#39;ll use them anyway. Besides, I only had the very basic idea of the plot done, there was close to nothing done for it yet. I basically just thought about the characters you play as, their abilities, some of the enemies and locations in the game and stuff.</div>
+<!--IBF.ATTACHMENT_18464-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=3','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-index-act-msg-code-04-mid-3-php-html" data-original-href="index__act-Msg_CODE-04_MID-3.php.html"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="index__act-Mail_CODE-00_MID-3.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18464); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18464" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18464" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18464" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18464',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18464-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18464&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18464, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18465-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18465"></a><span class="normalname"><a href='index__showuser-38.php.html'>Shane</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 23 2007, 07:09 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18465); return false;">#5</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Rampaging Kenny<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 145<br />
+Joined: 14-November 04<br />
+Member No.: 38<br />
+<br>Gender: Male<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18465'>
+<!-- THE POST 18465 -->
+<div class="postcolor" id='post-18465'>Well, the key to the plot in either story is the directions it can go after the start. Good or evil: All is up to you. As for static battles: Remember the Pokemon games on Game Boy? They were one frame at a time-esque.</div>
+<!--IBF.ATTACHMENT_18465-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=38','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=38"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=38"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18465); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18465" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18465" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18465" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18465',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18465-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18465&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18465, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18476-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18476"></a><span class="normalname"><a href='index__showuser-3.php.html'>Junkman</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 23 2007, 11:03 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18476); return false;">#6</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post1">
+<span class="postdetails">
+<br /><br />
+Congratulations&#33; You&#39;re dead&#33;<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 1,039<br />
+Joined: 10-August 04<br />
+From: Canada<br />
+Member No.: 3<br />
+<br>Gender: Male<br>
+Points: N/A (Staff)<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post1" id='post-main-18476'>
+<!-- THE POST 18476 -->
+<div class="postcolor" id='post-18476'><!--quoteo(post=18465:date=Jan 23 2007, 02&#58;09 AM:name=Shane)--><div class='quotetop'>QUOTE(Shane &#064; Jan 23 2007, 02&#58;09 AM) <a href="index.php.html"><img src="../../forum/more-topics/forums/style_images/1/post_snapback.gif" data-spg-found="" data-original-src="style_images/1/post_snapback.gif" alt='*' border='0' /></a></div><div class='quotemain'><!--quotec--><br />Well, the key to the plot in either story is the directions it can go after the start. Good or evil: All is up to you. As for static battles: Remember the Pokemon games on Game Boy? They were one frame at a time-esque.<br /><!--QuoteEnd--></div><!--QuoteEEnd--><br />I&#39;ve never played those games... However, what I meant with frame-based battles is the fact that the game would require to load a brand new frame for every possible battle outcome, which is where it would get silly. Not only this would drive the game&#39;s file size to a massive level, especially if the battles involved lots of graphical mumbo-jumbo that needed to be duplicated every time. This would also be very limiting in the actual variety of the battles, this means you would get to see the same battles most of the time, without much variety, unless you create a lot of frames.<br /><br />As for the thing we call a plot... I actually spent some time to think about it, and honestly, making a decent RPG plot out of South Park characters is impossible. A good solid plot doesn&#39;t only need a well stringed sequence of events creating tension, humor and sadness, but it also need good characterization. This is totally absent in the realm of South Park, a show which is more about the situations that are created than the characters themselves. Characters in the show are totally one-dimensional and most of them could easily be mistaken for the character next to him. The only thing that can distinguish the character is their physical traits and one arbitrary personality trait. Even then, things can get pretty similar here. Stan is the normal kid, Kyle is smart (and normal), Cartman is an asshole, Kenny is dirty, Wendy is smart... well, I only named 5 characters and I&#39;m already repeating traits twice. You just cannot expect to write deep characterization if your characters only have a single personality trait, unless you totally rewrite all of the characters to your liking... but then, it would be a free fall into fan fiction territory, which needs to be avoided like the plague. This is the kind of moment where this question pops up: &quot;Why not make an original game out of this if I am to recreate brand new characters?&quot;. A RPG just isn&#39;t worth it if there is nothing to have you attached to the characters in any way and South Park is not a show that is set to offer this. It&#39;s basically the half of a plot we have here, which is a totally awful idea for a RPG.<br /><br />I&#39;ve already tried tackling the &quot;love interest&quot; and &quot;romance&quot; aspect possible out of South Park when I made Planet of Cartmans 2 and I&#39;m not set to try this out again because it turned out really bad. I can&#39;t even watch the game&#39;s final cutscenes without cringing in pain when I watch the lines that I&#39;ve written, which mostly were your typical, corny and sappy &quot;OH MY I&#39;LL NEVER MAKE IT&quot; &quot;OH YES YOU DO TRUST ME I&#39;LL NEVER ABANDON YOU&quot; that even I was bitching about in games like this. You can chalk it on me being a pretty inexperienced writer back when I wrote the game&#39;s script in 2004, plus me being on a very depressive mood. After writing a lot of stories for school and taking advanced classes in writing, I learned that what I wrote back then was exactly the total opposite of what I should have done. Anyway, I&#39;m just not wasting my time again to try and make South Park characters deeper, because they&#39;re not meant to be any deep. It CAN&#39;T be done.</div>
+<!--IBF.ATTACHMENT_18476-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=3','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-index-act-msg-code-04-mid-3-php-html" data-original-href="index__act-Msg_CODE-04_MID-3.php.html"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="index__act-Mail_CODE-00_MID-3.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18476); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18476" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18476" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18476" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18476',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18476-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18476&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18476, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18480-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18480"></a><span class="normalname"><a href='index__showuser-38.php.html'>Shane</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 03:53 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18480); return false;">#7</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Rampaging Kenny<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 145<br />
+Joined: 14-November 04<br />
+Member No.: 38<br />
+<br>Gender: Male<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18480'>
+<!-- THE POST 18480 -->
+<div class="postcolor" id='post-18480'><!--quoteo(post=18476:date=Jan 23 2007, 04&#58;03 PM:name=Junkman)--><div class='quotetop'>QUOTE(Junkman &#064; Jan 23 2007, 04&#58;03 PM) <a href="index.php.html"><img src="../../forum/more-topics/forums/style_images/1/post_snapback.gif" data-spg-found="" data-original-src="style_images/1/post_snapback.gif" alt='*' border='0' /></a></div><div class='quotemain'><!--quotec--><br />I&#39;ve never played those games... However, what I meant with frame-based battles is the fact that the game would require to load a brand new frame for every possible battle outcome, which is where it would get silly. Not only this would drive the game&#39;s file size to a massive level, especially if the battles involved lots of graphical mumbo-jumbo that needed to be duplicated every time. This would also be very limiting in the actual variety of the battles, this means you would get to see the same battles most of the time, without much variety, unless you create a lot of frames.<br /><br />As for the thing we call a plot... I actually spent some time to think about it, and honestly, making a decent RPG plot out of South Park characters is impossible. A good solid plot doesn&#39;t only need a well stringed sequence of events creating tension, humor and sadness, but it also need good characterization. This is totally absent in the realm of South Park, a show which is more about the situations that are created than the characters themselves. Characters in the show are totally one-dimensional and most of them could easily be mistaken for the character next to him. The only thing that can distinguish the character is their physical traits and one arbitrary personality trait. Even then, things can get pretty similar here. Stan is the normal kid, Kyle is smart (and normal), Cartman is an asshole, Kenny is dirty, Wendy is smart... well, I only named 5 characters and I&#39;m already repeating traits twice. You just cannot expect to write deep characterization if your characters only have a single personality trait, unless you totally rewrite all of the characters to your liking... but then, it would be a free fall into fan fiction territory, which needs to be avoided like the plague. This is the kind of moment where this question pops up: &quot;Why not make an original game out of this if I am to recreate brand new characters?&quot;. A RPG just isn&#39;t worth it if there is nothing to have you attached to the characters in any way and South Park is not a show that is set to offer this. It&#39;s basically the half of a plot we have here, which is a totally awful idea for a RPG.<br /><br />I&#39;ve already tried tackling the &quot;love interest&quot; and &quot;romance&quot; aspect possible out of South Park when I made Planet of Cartmans 2 and I&#39;m not set to try this out again because it turned out really bad. I can&#39;t even watch the game&#39;s final cutscenes without cringing in pain when I watch the lines that I&#39;ve written, which mostly were your typical, corny and sappy &quot;OH MY I&#39;LL NEVER MAKE IT&quot; &quot;OH YES YOU DO TRUST ME I&#39;LL NEVER ABANDON YOU&quot; that even I was bitching about in games like this. You can chalk it on me being a pretty inexperienced writer back when I wrote the game&#39;s script in 2004, plus me being on a very depressive mood. After writing a lot of stories for school and taking advanced classes in writing, I learned that what I wrote back then was exactly the total opposite of what I should have done. Anyway, I&#39;m just not wasting my time again to try and make South Park characters deeper, because they&#39;re not meant to be any deep. It CAN&#39;T be done.<br /><!--QuoteEnd--></div><!--QuoteEEnd--><br />1- Good, hard characterization is not absent from South Park. Problem is, you shape your opinions on the characters based only on events in the show. In order to recognize the characters for their true qualities, you need to take the traits that we have on the characters and apply them into situations which stretch or break them, thereby forcing us to look beyond the show itself and notice only the characters. What needs to happen to do this? Imagine the characters as if they weren&#39;t cartoons and instead put them into real life situations. For example; Stan and Kyle are best friends, but we know both are capable of looking out for #1. So, let&#39;s say a situation arises in which both characters bail on the other in an attempt to save their own skin. This could, in the short term, lead to them hating the other. Both are supposed to be rational, but hate blinds all and rationality flies out of the window rapidly. Then, the base nature of both characters is revealed. Stan is actually, in my own opinion, the violent one. He is also the type of kid who has held in some of his deeper anger and probably has hidden anger issues. So, once the shackles of friendship are thrown off, we are left with a dangerous and possibly crazed kid capable of much. Kyle, on the other hand, is more of the type that would plot and plan against the other and lead his foe into an area that would leave him with little hope. In other words, Kyle could easily have Stan murdered and, by looking out for #1, might. This is just one of dozens of just Stan/Kyle interactions based off of a single trait. Once you learn how to shape a trait until it can pierce itself and reveal hidden truths. That is the key to the characters: What is hidden.<br /><br />2- All scripts for any South Park game are fan fiction, so if you don&#39;t want to go that route, then you wouldn&#39;t want any plot.<br /><br />3- Pokemon&#39;s combat system basically had this:<br />You&#39;d see one pokemon on the top right with their health and level.<br />Yours was on the bottom left with the same.<br />You&#39;d order an attack and a single boring animation would happen, like your guy moving a quarterof inch for &quot;tackle&quot;. Your for would flash once and their health would go down. Rinse and repeat.<br /><br />4- Romance works only if the writer can write it well. I can&#39;t, I doubt you can, most can&#39;t.<br /><br />5- Character interaction may seem easy, but it can be quite complex. Example; Cartman hates Kyle. Why? Because he is a jew. What if that has nothing to do with it? What if, if someone went this route, Cartman was gay and had a crush on Stan and was angry at Kyle because he was closer to Stan? What if Cartman is just envious ofthe fact that Kyle has a solid family? The list goes on just from one character interaction.<br /><br /><span class='edit'>This post has been edited by <b>Shane</b>: Jan 24 2007, 03:56 AM</span></div>
+<!--IBF.ATTACHMENT_18480-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=38','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=38"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=38"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18480); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18480" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18480" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18480" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18480',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18480-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18480&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18480, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18481-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18481"></a><span class="normalname"><a href='index__showuser-61.php.html'>Smacko</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 04:10 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18481); return false;">#8</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post1">
+<span class="postdetails">
+<br /><br />
+Badger Supremacist<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 1,171<br />
+Joined: 19-January 05<br />
+From: The tree of Insites<br />
+Member No.: 61<br />
+<br>Gender: Male<br>
+Points: 2<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post1" id='post-main-18481'>
+<!-- THE POST 18481 -->
+<div class="postcolor" id='post-18481'>Woah both of you put forward impressive arguments... I seriously thought no one can top Junkman</div>
+<!--IBF.ATTACHMENT_18481-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=61','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-index-act-msg-code-04-mid-61-php-html" data-original-href="index__act-Msg_CODE-04_MID-61.php.html"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-61" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=61"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18481); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18481" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18481" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18481" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18481',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18481-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18481&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18481, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18482-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18482"></a><span class="normalname"><a href='index__showuser-38.php.html'>Shane</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 04:21 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18482); return false;">#9</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Rampaging Kenny<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 145<br />
+Joined: 14-November 04<br />
+Member No.: 38<br />
+<br>Gender: Male<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18482'>
+<!-- THE POST 18482 -->
+<div class="postcolor" id='post-18482'>It comes from writing only one comedy, and that was a James Bond Parody. I only write Drama, action, and horror.</div>
+<!--IBF.ATTACHMENT_18482-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=38','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=38"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=38"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18482); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18482" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18482" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18482" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18482',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18482-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18482&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18482, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18483-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18483"></a><span class="normalname"><a href='index__showuser-3.php.html'>Junkman</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 04:54 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18483); return false;">#10</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post1">
+<span class="postdetails">
+<br /><br />
+Congratulations&#33; You&#39;re dead&#33;<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 1,039<br />
+Joined: 10-August 04<br />
+From: Canada<br />
+Member No.: 3<br />
+<br>Gender: Male<br>
+Points: N/A (Staff)<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post1" id='post-main-18483'>
+<!-- THE POST 18483 -->
+<div class="postcolor" id='post-18483'>I&#39;m about to go to sleep, so I&#39;ll make this reply hopefully as quick as possible:<br /><br /><!--quoteo--><div class='quotetop'>QUOTE</div><div class='quotemain'><!--quotec-->Good, hard characterization is not absent from South Park. Problem is, you shape your opinions on the characters based only on events in the show.<!--QuoteEnd--></div><!--QuoteEEnd--><br /><br />Characterization do indeed exist in the show, but it&#39;s in a barely present state as for now. Actually, I think that the early seasons of the show did have some characterization going, thanks mostly to the very sparse storylines that were running in Seasons 1-3, devoid of the obvious political/cultural satire. We could actually make up more complete character sheets out of the info we learn from these earlier episodes, because this is the only moment in the show where the characters felt like independent entities that did actually decide to go on their own. I think that Tom&#39;s Rhinoplasty was the best episode to sum this point of view: this episode pretty much single-handedly managed to define an entire character through its running length, which is something that has probably never been achieved again.<br /><br />However, by the time Season 5-6 came by, I honestly thought that the characters stopped acting out of their own interests and were just involved in the storyline as if they were forced to go along with it. The stabs at political/social events are so blatantly cast in the foreground that you don&#39;t even need to be interested at the characters anymore. Only the events matter. Any attempt to draw a personality to anyone gets pretty much buried underneath all the resulting wackiness so it&#39;s pretty much forgotten. While that characterization had a say in earlier South Park episodes, it&#39;s hardly as relevant today.<br /><br />As far as your hypothesis concerning what the characters&#39; hidden backgrounds might be, I think this just falls into the realm of &quot;what you&#39;d want the characters to act like&quot; instead of &quot;what they really act like&quot;. Hence why  people write fan fictions. They&#39;re unhappy with how the characters are used in the show, so they&#39;re rewritting them to their liking, inventing many little details that no one could guess out if we were using the actual character background. I&#39;d rather write off the characters as what they really are, instead of having them to act like I want to. If I wanted complete creative freedom in the writing, I wouldn&#39;t make a South Park related text and would create my own characters.<br /><br /><!--quoteo--><div class='quotetop'>QUOTE</div><div class='quotemain'><!--quotec-->All scripts for any South Park game are fan fiction, so if you don&#39;t want to go that route, then you wouldn&#39;t want any plot.<!--QuoteEnd--></div><!--QuoteEEnd--><br /><br />I&#39;m not saying all fan fiction is bad, but a large part of it is and mainly serves as an immense outlet for people exorcising their fantasies in cartoon form, which I really think is stupid. Hence why I mostly advise against it. I just think that South Park is not the right outlet for a RPG. Not that it wouldn&#39;t be okay for action, adventure or any other genre. Many of those games do have a story, and while it&#39;s usually basic, it usually adds up to the game a bit and serves to bridge the gaps between the game parts. It usually does that well.<br /><br /><!--quoteo--><div class='quotetop'>QUOTE</div><div class='quotemain'><!--quotec-->Character interaction may seem easy, but it can be quite complex. Example; Cartman hates Kyle. Why? Because he is a jew. What if that has nothing to do with it? What if, if someone went this route, Cartman was gay and had a crush on Stan and was angry at Kyle because he was closer to Stan? What if Cartman is just envious ofthe fact that Kyle has a solid family? The list goes on just from one character interaction.<!--QuoteEnd--></div><!--QuoteEEnd--><br /><br />Honestly, I&#39;ve never been an advocate of the &quot;this character is gay so that&#39;s why his personality is like this&quot; theory. I&#39;ve read so many different essays that were trying to use this argument to justify the entire behavior of a character, while ignoring other clues that just suggest otherwise. Once again, this is part of the &quot;you want the character to be like this and not like the creators want it&quot; because I&#39;m pretty sure that none of this is actually verified or even possible. Then again, every person will find something different in every possible thing. While you may think that stuff like this is possible, I just don&#39;t have the energy or time to try and validate such extravagant claims about a mostly harmless cartoon. It&#39;s not worth the effort nor time.</div>
+<!--IBF.ATTACHMENT_18483-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=3','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-index-act-msg-code-04-mid-3-php-html" data-original-href="index__act-Msg_CODE-04_MID-3.php.html"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="index__act-Mail_CODE-00_MID-3.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18483); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18483" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18483" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18483" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18483',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18483-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18483&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18483, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18484-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18484"></a><span class="normalname"><a href='index__showuser-38.php.html'>Shane</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 05:13 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18484); return false;">#11</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Rampaging Kenny<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 145<br />
+Joined: 14-November 04<br />
+Member No.: 38<br />
+<br>Gender: Male<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18484'>
+<!-- THE POST 18484 -->
+<div class="postcolor" id='post-18484'><!--quoteo(post=18483:date=Jan 23 2007, 09&#58;54 PM:name=Junkman)--><div class='quotetop'>QUOTE(Junkman &#064; Jan 23 2007, 09&#58;54 PM) <a href="index.php.html"><img src="../../forum/more-topics/forums/style_images/1/post_snapback.gif" data-spg-found="" data-original-src="style_images/1/post_snapback.gif" alt='*' border='0' /></a></div><div class='quotemain'><!--quotec--><br />I&#39;m about to go to sleep, so I&#39;ll make this reply hopefully as quick as possible:<br />Characterization do indeed exist in the show, but it&#39;s in a barely present state as for now. Actually, I think that the early seasons of the show did have some characterization going, thanks mostly to the very sparse storylines that were running in Seasons 1-3, devoid of the obvious political/cultural satire. We could actually make up more complete character sheets out of the info we learn from these earlier episodes, because this is the only moment in the show where the characters felt like independent entities that did actually decide to go on their own. I think that Tom&#39;s Rhinoplasty was the best episode to sum this point of view: this episode pretty much single-handedly managed to define an entire character through its running length, which is something that has probably never been achieved again.<br /><br />However, by the time Season 5-6 came by, I honestly thought that the characters stopped acting out of their own interests and were just involved in the storyline as if they were forced to go along with it. The stabs at political/social events are so blatantly cast in the foreground that you don&#39;t even need to be interested at the characters anymore. Only the events matter. Any attempt to draw a personality to anyone gets pretty much buried underneath all the resulting wackiness so it&#39;s pretty much forgotten. While that characterization had a say in earlier South Park episodes, it&#39;s hardly as relevant today.<br /><br />As far as your hypothesis concerning what the characters&#39; hidden backgrounds might be, I think this just falls into the realm of &quot;what you&#39;d want the characters to act like&quot; instead of &quot;what they really act like&quot;. Hence why  people write fan fictions. They&#39;re unhappy with how the characters are used in the show, so they&#39;re rewritting them to their liking, inventing many little details that no one could guess out if we were using the actual character background. I&#39;d rather write off the characters as what they really are, instead of having them to act like I want to. If I wanted complete creative freedom in the writing, I wouldn&#39;t make a South Park related text and would create my own characters.<br />I&#39;m not saying all fan fiction is bad, but a large part of it is and mainly serves as an immense outlet for people exorcising their fantasies in cartoon form, which I really think is stupid. Hence why I mostly advise against it. I just think that South Park is not the right outlet for a RPG. Not that it wouldn&#39;t be okay for action, adventure or any other genre. Many of those games do have a story, and while it&#39;s usually basic, it usually adds up to the game a bit and serves to bridge the gaps between the game parts. It usually does that well.<br />Honestly, I&#39;ve never been an advocate of the &quot;this character is gay so that&#39;s why his personality is like this&quot; theory. I&#39;ve read so many different essays that were trying to use this argument to justify the entire behavior of a character, while ignoring other clues that just suggest otherwise. Once again, this is part of the &quot;you want the character to be like this and not like the creators want it&quot; because I&#39;m pretty sure that none of this is actually verified or even possible. Then again, every person will find something different in every possible thing. While you may think that stuff like this is possible, I just don&#39;t have the energy or time to try and validate such extravagant claims about a mostly harmless cartoon. It&#39;s not worth the effort nor time.<br /><!--QuoteEnd--></div><!--QuoteEEnd--><br /><br />1- You talk about how characterization existed well enough early on but has faded over time. Agreed. However, you are looking at just the show and not the characters. Take what you know about the characters and apply them against a setting or a story. Example; if you had an action story where Stan and Kyle had to free the town, it&#39;d be basic and not much would happen. However, as we HAVE seen in the show, both can look after #1 and might turn the other in for some sort of deal. This would change the entire story from then on in in many varying aways. It would also affect the characters to a point that would change them irrevocably.<br /><br />2- Much of your post spoke about how fan fictions are there to change the way the characters are or to modify them to fit someone&#39;s image. Not true in the cases I am speaking about. Cartman being gay or envious makes sense against his background, even if it is not the foremost possibility. It is just as valid however. Stan and Kyle turning on one another in the way I mentioned is logical and fits in the show, even if it seems as though it isn&#39;t. <br /><br />3- It seems as though your opinion is this: &quot;If it is not blantantly in the show, then it shouldn&#39;t be used.&quot;<br />Which is valid in it&#39;s own way: If you were to create a game that is supposed to be during a certain season or be part of the cannon, then I&#39;d agree. However, in order to have any good plots(And therefore interesting games) you need to examine the characters deeply. If you don&#39;t, then good plots can not happen. Plus, what I&#39;m saying isn&#39;t far-fetched. I&#39;m not saying Cartman is an alien and Kyle is a cyborg from 2089. <br /><br />4- Every last thing I&#39;ve said is something that can work if the game/story wishes it to while still being true to the series. Is Cartman gay? In my opinion, no. However, if one wanted a good reason why he hates Kyle, then it would work realistically enough with the &quot;reality&quot; of the show. Would Stan turn into a psycopath? Probably not, but if events in a game conspired in a way that presented the chance, I believe it lies within his character to do so. I&#39;m not changing characters, I&#39;m looking deeper.<br /><br />5- So what you&#39;re saying in your last few sentences is that taking the time and effort to develop a solid story isn&#39;t worth it? Guess why I play SPG Games once or twice then delete them? I don&#39;t care about the story most of the time. A good, solid story can keep people coming back, especially if the game changes depending on the player&#39;s actions.<br /><br /><span class='edit'>This post has been edited by <b>Shane</b>: Jan 24 2007, 05:16 AM</span></div>
+<!--IBF.ATTACHMENT_18484-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=38','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=38"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=38"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18484); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18484" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18484" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18484" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18484',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18484-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18484&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18484, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18485-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18485"></a><span class="normalname"><a href='index__showuser-79.php.html'>Rodrinator</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 05:37 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18485); return false;">#12</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post1">
+<span class="postdetails">
+<br /><br />
+Tribe Leader<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 520<br />
+Joined: 24-February 05<br />
+From: Puerto Madryn, Argentina<br />
+Member No.: 79<br />
+<br>Gender: Male<br>
+Points: 14<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post1" id='post-main-18485'>
+<!-- THE POST 18485 -->
+<div class="postcolor" id='post-18485'>If you are looking for a deep, emotional story, check out my game &quot;South Park Live A Live&quot;, in the Stan Chapter. The profundization on the character&#39;s live, thoughts, and even develop into mind powers and capability of being sad whitout his face even looking quite sad is amazing.</div>
+<!--IBF.ATTACHMENT_18485-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=79','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-index-act-msg-code-04-mid-79-php-html" data-original-href="index__act-Msg_CODE-04_MID-79.php.html"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-79" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=79"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18485); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18485" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18485" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18485" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18485',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18485-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18485&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18485, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18492-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18492"></a><span class="normalname"><a href='index__showuser-3.php.html'>Junkman</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 04:01 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18492); return false;">#13</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Congratulations&#33; You&#39;re dead&#33;<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 1,039<br />
+Joined: 10-August 04<br />
+From: Canada<br />
+Member No.: 3<br />
+<br>Gender: Male<br>
+Points: N/A (Staff)<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18492'>
+<!-- THE POST 18492 -->
+<div class="postcolor" id='post-18492'><!--quoteo(post=18484:date=Jan 24 2007, 12&#58;13 AM:name=Shane)--><div class='quotetop'>QUOTE(Shane &#064; Jan 24 2007, 12&#58;13 AM) <a href="index.php.html"><img src="../../forum/more-topics/forums/style_images/1/post_snapback.gif" data-spg-found="" data-original-src="style_images/1/post_snapback.gif" alt='*' border='0' /></a></div><div class='quotemain'><!--quotec--><br />So what you&#39;re saying in your last few sentences is that taking the time and effort to develop a solid story isn&#39;t worth it? Guess why I play SPG Games once or twice then delete them? I don&#39;t care about the story most of the time. A good, solid story can keep people coming back, especially if the game changes depending on the player&#39;s actions.<br /><!--QuoteEnd--></div><!--QuoteEEnd--><br />For a South Park game, yes. For everything else possible, no. I honestly believe this is not the right show to try and work on characterization as far as games go. There&#39;s been over 300 games that have been made and none have a genuinely interesting plot, which just serves furthermore to illustrate this point. Either it&#39;s everyone who don&#39;t have any imagination or writing skills, or people can&#39;t make a genuine plot out of these characters without falling into ridiculousness or places where the series shouldn&#39;t head towards to.<br /><br />I&#39;m keeping it at that, because I think we&#39;ve severely derailed this thread enough at it is. That, and I don&#39;t really have anything else to say. (IMG:<a href="#broken-spgarchives-2002-style-emoticons-default-tongue-gif" data-original-href="#broken-style-emoticons-default-tongue-gif" data-original-href="style_emoticons/default/tongue.gif" target='_blank'>style_emoticons/default/tongue.gif</a>)</div>
+<!--IBF.ATTACHMENT_18492-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=3','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-index-act-msg-code-04-mid-3-php-html" data-original-href="index__act-Msg_CODE-04_MID-3.php.html"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="index__act-Mail_CODE-00_MID-3.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18492); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18492" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18492" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18492" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18492',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18492-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18492&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18492, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18493-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18493"></a><span class="normalname"><a href='index__showuser-38.php.html'>Shane</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 24 2007, 05:07 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18493); return false;">#14</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post1">
+<span class="postdetails">
+<br /><br />
+Rampaging Kenny<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 145<br />
+Joined: 14-November 04<br />
+Member No.: 38<br />
+<br>Gender: Male<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post1" id='post-main-18493'>
+<!-- THE POST 18493 -->
+<div class="postcolor" id='post-18493'><!--quoteo(post=18492:date=Jan 24 2007, 09&#58;01 AM:name=Junkman)--><div class='quotetop'>QUOTE(Junkman &#064; Jan 24 2007, 09&#58;01 AM) <a href="index.php.html"><img src="../../forum/more-topics/forums/style_images/1/post_snapback.gif" data-spg-found="" data-original-src="style_images/1/post_snapback.gif" alt='*' border='0' /></a></div><div class='quotemain'><!--quotec--><br />For a South Park game, yes. For everything else possible, no. I honestly believe this is not the right show to try and work on characterization as far as games go. There&#39;s been over 300 games that have been made and none have a genuinely interesting plot, which just serves furthermore to illustrate this point. Either it&#39;s everyone who don&#39;t have any imagination or writing skills, or people can&#39;t make a genuine plot out of these characters without falling into ridiculousness or places where the series shouldn&#39;t head towards to.<br /><br />I&#39;m keeping it at that, because I think we&#39;ve severely derailed this thread enough at it is. That, and I don&#39;t really have anything else to say. (IMG:<a href="#broken-spgarchives-2002-style-emoticons-default-tongue-gif" data-original-href="#broken-style-emoticons-default-tongue-gif" data-original-href="style_emoticons/default/tongue.gif" target='_blank'>style_emoticons/default/tongue.gif</a>)<br /><!--QuoteEnd--></div><!--QuoteEEnd--><br />Alright then, let me take my parting volley:<br />It isn&#39;t that people don&#39;t want to make good stories nor that they are without talent. It is that almost everything else seems more important when making a game: The sprites, sounds, control, gameplay, file size, etc. All of these, in the minds of the vast majority of game makers, is more important than a good story. And guess what? They&#39;re right. It isn&#39;t in a free internet download. All this means is that people don&#39;t want to take the time to do it.<br /><br /><br />BUT......<br /><br />Let us say Junkman is right and I just think too much. We could also make the story a parody of a normal RPG, we could make it much like Monty Python and The Holy Grail</div>
+<!--IBF.ATTACHMENT_18493-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=38','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=38"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-38" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=38"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18493); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18493" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18493" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18493" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18493',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18493-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18493&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18493, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!--Begin Msg Number 18498-->
+<table class='ipbtable' cellspacing="1">
+<tr>
+<td valign="middle" class="row2" width="1%"><a name="entry18498"></a><span class="normalname"><a href='index__showuser-5.php.html'>RFI</a></span></td>
+<td class="row2" valign="top" width="99%">
+<!-- POSTED DATE DIV -->
+<div style="float: left;">
+<span class="postdetails"> <img src="../../forum/more-topics/forums/style_images/1/to_post_off.gif" data-spg-found="" data-original-src="style_images/1/to_post_off.gif" alt='post' border='0' style='padding-bottom:2px' /> Jan 25 2007, 07:41 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align="right">
+<span class="postdetails"> Post
+<a title="Show the link to this post" href="#" onclick="link_to_post(18498); return false;">#15</a>				</span>
+</div>
+</td>
+</tr>
+<tr>
+<td valign="top" class="post2">
+<span class="postdetails">
+<br /><br />
+Undead Priest (PVP)<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 596<br />
+Joined: 10-August 04<br />
+Member No.: 5<br />
+<br>Gender: Male<br>
+Points: N/A (Staff)<br><br />
+</span><br />
+<img src="../shared/forums/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt="" width="160" height="1" data-spg-found="" /><br />
+</td>
+<td width="100%" valign="top" class="post2" id='post-main-18498'>
+<!-- THE POST 18498 -->
+<div class="postcolor" id='post-18498'>Even more off the subject;<br /><br />What if we made a game so good that we had make a donation in order to download?<br /><br /><br />I&#39;m sure money would support the development of better games.<br /><br /><br />Perhaps if we want to see a good SP RPG, we could all chip in some money and give it to whoever can come up with something good.<br /><br />...Just an idea.</div>
+<!--IBF.ATTACHMENT_18498-->
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style='text-align:left'><img src="../../forum/more-topics/forums/style_images/1/p_offline.gif" data-spg-found="" data-original-src="style_images/1/p_offline.gif" border='0'  alt='User is offline' /><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=Profile&amp;CODE=showcard&amp;MID=5','AddressCard','600','300','0','1','1','1')" title="Show Contact Card"><img src="../../forum/more-topics/forums/style_images/1/p_card.gif" data-spg-found="" data-original-src="style_images/1/p_card.gif" border='0'  alt='Profile Card' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-5" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=5"><img src="../../forum/more-topics/forums/style_images/1/p_pm.gif" data-spg-found="" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' /></a><!--<a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-5" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=5"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>--></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<!-- PM / EMAIL / WWW / MSGR -->
+<div style="float: left;">
+<a href="javascript:scroll(0,0);"><img src="../../forum/more-topics/forums/style_images/1/p_up.gif" data-spg-found="" data-original-src="style_images/1/p_up.gif" border='0'  alt='Go to the top of the page' /></a>
+</div>
+<!-- REPORT / UP -->
+<div align="right">
+<a href="#" onclick="multiquote_add(18498); return false;" title="Toggle multiquote addition"><img src="../../forum/more-topics/forums/style_images/1/p_mq_add.gif" data-spg-found="" data-original-src="style_images/1/p_mq_add.gif" name="mad_18498" alt="+" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-13-t-1508-qpid-18498" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=13&amp;t=1508&amp;qpid=18498" title="Reply directly to this post"><img src="../../forum/more-topics/forums/style_images/1/p_quote.gif" data-spg-found="" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' /></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+<!-- no content -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+if ( ajax_loaded && use_enhanced_js )
+{
+menu_build_menu( 'edit-but-18498',
+	new Array(  img_item + " <a title='Full edit screen with all options' href="#broken-www-spgarchives-com-forums-index-php-act-post-do-edit-post-f-13-t-1508-p-18498-st-0" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=edit_post&amp;f=13&amp;t=1508&amp;p=18498&amp;st=0">Full Edit</a>",
+				img_item + " <a href='#' title='Edit this post in place with basic options' onclick='return ajax_prep_for_edit(18498, event);'>Quick Edit</a>" ) );
+}
+//]]>
+</script><!-- END TABLE --><!-- TABLE FOOTER -->
+<div class="barc">
+<div style="float: right; padding: 5px 5px 0 0;"><a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-view-old" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;view=old" style='text-decoration:none'>&laquo; Next Oldest</a>
+&middot; <a href="index__showforum-13.php.html" style='font-weight: bold;text-decoration:none'>Game Making</a>
+&middot; <a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-view-new" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;view=new" style='text-decoration:none'>Next Newest &raquo;</a></div>
+<div>
+<form action="index.php.html" method="post" name="search">
+<input type="hidden" name="forums" value="13" />
+<input type="hidden" name="topic" value="1508" />
+<input type="hidden" name="act" value="Search" />
+<input type="hidden" name="CODE" value="searchtopic" />
+<input type="text" size="25" name="keywords" class="searchinput" value="Enter Keywords" onfocus="this.value = '';" />&nbsp;
+<input type="submit" value="Search Topic" class="button" />
+</form>
+</div>
+</div>
+</div>
+<br /><table class='ipbtable' cellspacing="0">
+<tr>
+<td style='padding-left:0px' width="30%" nowrap="nowrap" valign="middle"><div><span class="pagelink" id='page-jump'>3 Pages <img src="../../forum/more-topics/forums/style_images/1/menu_action_down.gif" data-spg-found="" data-original-src="style_images/1/menu_action_down.gif" alt='V' title='Open Menu' border='0' /></span>&nbsp;&nbsp;<span class="pagecurrent">1</span>&nbsp;<span class="pagelink"><a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-st-15" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;st=15" title="2">2</a></span>&nbsp;<span class="pagelink"><a href="index__pid-18985_showtopic-1508_st-30.php.html" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;st=30" title="3">3</a></span>&nbsp;<span class="pagelink"><a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-st-15" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;st=15" title="Next page">&gt;</a></span>
+<script type="text/javascript">
+//<![CDATA[
+ipb_pages_shown++;
+var pgjmp = document.getElementById( 'page-jump' );
+pgjmp.id  = 'page-jump-'+ipb_pages_shown;
+ipb_pages_array[ ipb_pages_shown ] = new Array( 'http://www.spgarchives.com/forums/index.php?showtopic=1508', 15, 36 );
+menu_build_menu(
+	pgjmp.id,
+	new Array(  "--NODIV--<div onmouseover='pages_st_focus("+ipb_pages_shown+")' class='popupmenu-category' align='center'>Jump to Page</div>",
+				"<input type='text' size='5' name='st' id='st-"+ipb_pages_shown+"' /> <input type='button' class='button' onclick='do_multi_page_jump("+ipb_pages_shown+");' value='Go' />" ) );
+//]]>
+</script></div></td>
+<td class='nopad' style='padding:5px 0px 5px 0px' align="right" width="70%"><!--IBF.QUICK_REPLY_CLOSED--><a href="#broken-www-spgarchives-com-forums-index-php-act-post-do-reply-post-f-13-t-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=reply_post&amp;f=13&amp;t=1508"><img src="../../forum/more-topics/forums/style_images/1/t_reply.gif" data-spg-found="" data-original-src="style_images/1/t_reply.gif" border='0'  alt='Reply to this topic' /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-00-f-13" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=00&amp;f=13" title="Start a new topic"><img src="../../forum/more-topics/forums/style_images/1/t_new.gif" data-spg-found="" data-original-src="style_images/1/t_new.gif" border='0'  alt='Start new topic' /></a><!----></td>
+</tr>
+</table>
+<div class="borderwrap" style='padding-bottom:1px;'>
+<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+<!--IBF.QUICK_REPLY_OPEN-->
+<br />
+<div class="borderwrap">
+<div class="row2" style="padding: 5px;">
+<div align="right"><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='index__act-SF.php.html' method='get' name='jumpmenu'>
+<input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+<select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='dropdown'>
+<optgroup label="Site Jump">
+<option value='sj_home'>Forum Home</option>
+<option value='sj_search'>Search</option>
+<option value='sj_help'>Help</option>
+</optgroup>
+<optgroup label="Forum Jump"><option value="20">From the main site</option>
+<option value="12">&nbsp;&nbsp;&#0124;-- Forum Info and News</option>
+<option value="2">&nbsp;&nbsp;&#0124;-- News</option>
+<option value="3">&nbsp;&nbsp;&#0124;-- Reviews</option>
+<option value="4">&nbsp;&nbsp;&#0124;-- Previews</option>
+<option value="21">General</option>
+<option value="5">&nbsp;&nbsp;&#0124;-- General SPG</option>
+<option value="7">&nbsp;&nbsp;&#0124;-- Announcements</option>
+<option value="8">&nbsp;&nbsp;&#0124;-- Offtopic</option>
+<option value="13" selected="selected">&nbsp;&nbsp;&#0124;-- Game Making</option>
+<option value="6">&nbsp;&nbsp;&#0124;-- Hints, Help and Cheats</option>
+<option value="16">&nbsp;&nbsp;&#0124;-- SPGtv</option>
+<option value="17">&nbsp;&nbsp;&#0124;-- South Park Game Making Contest</option>
+<option value="9">&nbsp;&nbsp;&#0124;-- South Park TV show</option>
+<option value="10">&nbsp;&nbsp;&#0124;-- Non-SP Gaming</option>
+<option value="19">&nbsp;&nbsp;&#0124;-- Classic Threads</option>
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='button' /></form></div>
+</div>
+</div>
+<br />
+<!-- NON JS STUFF -->
+<div id='topicoptionsjs'>
+<a name='topicdisplay'></a>
+<div class='borderwrap'>
+<div class="bar" style="padding: 5px;text-align:center">
+<strong>Display Mode:</strong> <strong><em><a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-mode-linear" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;mode=linear">Standard</a></em></strong> &middot;
+<a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-mode-linearplus" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;mode=linearplus">Switch to: Linear+</a> &middot;
+<a href="#broken-www-spgarchives-com-forums-index-php-showtopic-1508-mode-threaded" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=1508&amp;mode=threaded">Switch to: Outline</a>
+</div>
+</div>
+<br />
+<a name='topicoptions'></a>
+<div class='borderwrap'>
+<div class="bar" style="padding: 5px;text-align:center">
+<a href="#broken-www-spgarchives-com-forums-index-php-act-usercp-code-start-subs-method-topic-tid-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=1508">Track this topic</a> &middot;
+<a href="#broken-www-spgarchives-com-forums-index-php-act-forward-f-13-t-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Forward&amp;f=13&amp;t=1508">Email this topic</a> &middot;
+<a href="#broken-www-spgarchives-com-forums-index-php-act-print-client-printer-f-13-t-1508" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Print&amp;client=printer&amp;f=13&amp;t=1508">Print this topic</a> &middot;
+<a href="#broken-www-spgarchives-com-forums-index-php-act-usercp-code-start-subs-method-forum-fid-13" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=13">Subscribe to this forum</a>
+</div>
+</div>
+<br /></div>
+<script type='text/javascript'>
+//<![CDATA[
+ document.getElementById('topicoptionsjs').style.display = 'none';
+ 
+ // Scroll to PID?
+ topic_scroll_to_post( parseInt("") );
+//]]>
+</script>
+<table cellspacing="0" id="gfooter">
+<tr>
+<td width="45%"> </td>
+<td width="10%" align="center" nowrap="nowrap"><a href="lofiversion/index.php.html"><b>Lo-Fi Version</b></a></td>
+<td width="45%" align="right" nowrap="nowrap">Time is now: 2nd March 2007 - 09:18 PM</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();//]]>
+</script>
+<!-- Copyright Information -->
+<div align='center' class='copyright'>
+<a href="#external-www-invisionboard-com" data-original-href="#external-www.invisionboard.com" data-original-href="http://www.invisionboard.com" style='text-decoration:none' target='_blank'>Invision Power Board</a>
+v2.1.6 &copy; 2007 &nbsp;IPS, Inc.
+</div>
+<!-- / Copyright -->
+</div>
+</body>
+</html>

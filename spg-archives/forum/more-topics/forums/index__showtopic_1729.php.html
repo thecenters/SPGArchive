@@ -1,0 +1,3009 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../../archive-page.js"></script>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<title>This is what I would like... - South Park Gaming Forums</title>
+<style type="text/css">
+/*
+* Cascading Style Sheet(CSS 467), for Invision Power Board 2.2.0
+* Author: James A. Mathias, a***@leihu.com, http://www.1lotus.com
+* Copyright: 2005 Invision Power Services, all rights reserved
+*
+* All style attributes in alpha-numeric order starting from 0
+*
+*/
+/*
+* ========================================
+* global element styles
+* ========================================
+*/
+html{
+overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+body{
+background: #FFF;
+color: #222;
+font-family: Verdana, Tahoma, Arial, "Trebuchet MS", Sans-Serif, Georgia, Courier, "Times New Roman", Serif;
+font-size: 11px;
+line-height: 135%;
+margin: 0px;
+padding: 0px; /* required for Opera to have 0 margin */
+text-align: center; /* centers board in MSIE */
+}
+/*
+* ========================================
+* Set up IPB table
+* ========================================
+*/
+.ipbtable { width:100% }
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{ /* required for text in tables, because tables do not inherit from body */
+background: transparent;
+color: #222;
+font-size: 11px;
+line-height: 135%;
+}
+.ipbtable td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+padding: 5px;
+}
+td.nopad{ /* allows some tables to have no padding on the td */
+padding: 0;
+}
+/* Safari... */
+th
+{
+text-align: left;
+}
+form{
+display: inline;
+margin: 0; /* removes mystery form tag gapping */
+padding: 0; /* removes mystery form tag gapping */
+}
+img{
+border: 0; /* makes sure linked images do not have a border */
+vertical-align: middle;
+}
+/*
+* ========================================
+* global hyperlink styles
+* ========================================
+*/
+a:link,
+a:visited,
+a:active{
+background: transparent;
+color: #222;
+text-decoration: underline;
+}
+a:hover{
+background: transparent;
+color: #34498B;
+}
+/*
+* ========================================
+* Main wrapper, this controls the overall width of the board in you browser view window.
+* ========================================
+*/
+#ipbwrapper{
+margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 960px is a common fixed resolution size */
+width: 98%;
+}
+/*
+* ========================================
+* styles for pagination links
+* ========================================
+*/
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+background: #F0F5FA;
+border: 1px solid #072A66;
+padding: 1px 3px 1px 3px;
+}
+.pagelinklast,
+.minipagelinklast{
+background: #DFE6EF;
+}
+.pagecurrent{
+background: #FFC9A5;
+}
+.minipagelink,
+.minipagelinklast{
+border: 1px solid #C2CFDF;
+font-size: 10px;
+margin: 0 1px 0 0;
+}
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+text-decoration: none;
+}
+/* fake button effect for some links */
+.fauxbutton{
+background: #BFCDE0;
+border: 1px solid #072A66;
+font-size: 11px;
+font-weight: bold;
+padding: 4px;
+}
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+color: #222 !important;
+text-decoration: none;
+}
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{
+background: transparent;
+font-size: 10px;
+color: #666;
+line-height: 135%;
+margin: 2px 0 0 0;
+padding: 0;
+}
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+.searchlite {
+background-color:yellow;
+font-weight:bold;
+color: red;
+}
+.activeusers{
+background: #FFF;
+border: 1px solid #072A66;
+color: #000;
+margin: 0px;
+padding: 1px;
+}
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+font-style:italic;
+text-decoration: none;
+border-bottom:1px dotted black;
+}
+fieldset.search{
+line-height: 150%;
+padding: 6px;
+}
+label{
+cursor: pointer;
+}
+img.attach{
+background: #808080 url("style_images/1/click2enlarge.gif") no-repeat top right;
+border: 1px solid #808080;
+margin: 0 2px 0 0;
+padding: 11px 2px 2px 2px;
+}
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+border: 1px solid #072A66;
+margin: 2px;
+}
+.thumbwrapp{
+border: 2px solid #660707;
+}
+.fullimagewrap{
+background: #F5F9FD;
+text-align: center;
+margin: 5px 0 5px 0;
+padding: 5px;
+}
+.thumbwrap h4,
+.thumbwrapp h4{
+background: #DDE6F2;
+border: 0 !important;
+border-bottom: 1px solid #5176B5 !important;
+color: #5176B5;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.thumbwrap p,
+.thumbwrapp p{
+background: #EEF2F7 !important;
+border: 0 !important;
+border-top: 1px solid #5176B5 !important;
+margin: 0 !important;
+padding: 5px !important;
+text-align: left;
+}
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+background: #DFE6EF !important;
+margin: 0 !important;
+padding: 5px !important;
+text-align: left;
+}
+.thumbwrapp p.pin{
+background: #EFDFDF !important;
+text-align: center !important;
+}
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+background: #FFF url("style_images/1/img_larger.gif") no-repeat bottom right;
+border: 1px solid #072A66;
+margin: 5px;
+padding: 2px 2px 10px 2px;
+}
+li.helprow{
+margin: 0 0 10px 0;
+padding: 0;
+}
+ul#help{
+padding: 0 0 0 15px;
+}
+.warngood,
+.warnbad{
+color: #0B9500;
+font-weight: bold;
+}
+.warnbad{
+color: #DD0000;
+}
+#padandcenter{
+margin: 0 auto 0 auto;
+padding: 14px 0 14px 0;
+text-align: center;
+}
+#profilename{
+font-size: 28px;
+font-weight: bold;
+}
+#photowrap{
+padding: 6px;
+}
+#phototitle{
+border-bottom: 1px solid #000;
+font-size: 24px;
+}
+#photoimg{
+margin: 15px 0 0 0;
+text-align: center;
+}
+#ucpmenu,
+#ucpcontent{
+background: #F5F9FD;
+border: 1px solid #345487;
+line-height: 150%;
+}
+#ucpmenu p{
+margin: 0;
+padding: 2px 5px 6px 9px;
+}
+#ucpmenu a:link,
+#ucpmenu a:active,
+#ucpmenu a:visited{
+text-decoration: none;
+}
+#ucpcontent{
+width: auto;
+}
+#ucpcontent p{
+margin: 0;
+padding: 10px;
+}
+.activeuserstrip{
+background: #BCD0ED;
+padding: 6px;
+}
+/* Topic View elements */
+.signature{
+background: transparent;
+color: #339;
+font-size: 10px;
+line-height: 150%;
+}
+.postdetails{
+font-size: 10px;
+line-height:140%;
+}
+.postcolor{
+font-size: 12px;
+line-height: 160%;
+}
+.normalname{
+color: #003;
+font-size: 12px;
+font-weight: bold;
+}
+.normalname a:link,
+.normalname a:visited,
+.normalname a:active{
+font-size: 12px;
+}
+.post1,
+.bg1{
+background: #F5F9FD;
+}
+.post2,
+.bg3{
+background: #EEF2F7;
+}
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+.row1{
+background: #DFE6EF;
+}
+.row2{
+background: #E4EAF2;
+}
+.rowhighlight{
+background-color: #FFF9BA;
+}
+.darkrow1{
+background: #BCD0ED;
+color: #3A4F6C;
+}
+.darkrow3{
+background: #D1DCEB;
+color: #3A4F6C;
+}
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{
+background: #F5F9FD;
+border: 1px solid #345487;
+}
+.tablefill,
+.tablepad{
+padding: 6px;
+}
+.tablepad{
+border: 0 !important;
+}
+.wrapmini{
+float: left;
+line-height: 1.5em;
+width: 25%;
+}
+.pagelinks{
+float: left;
+line-height: 1.2em;
+width: 35%;
+}
+.desc{
+font-size: 11px;
+color: #434951;
+}
+.lastaction
+{
+font-size: 10px;
+color: #434951;
+}
+.edit{
+font-size: 9px;
+}
+.thin{
+border: 1px solid #FFF;
+border-left: 0;
+border-right: 0;
+line-height: 150%;
+margin: 2px 0 2px 0;
+padding: 6px 0 6px 0;
+}
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+/*
+* ========================================
+* calendar styles
+* ========================================
+*/
+.calmonths{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+font-size: 18px;
+font-weight: bold;
+margin: 5px 0 5px 0;
+padding: 8px;
+text-align: center;
+}
+.weekday{
+font-size: 14px;
+font-weight: bold;
+}
+.calmonths a{
+text-decoration: none;
+}
+.calday,
+.calweekday{
+background: #DFE6EF;
+color: #666;
+font-size: 11px;
+font-weight: bold;
+margin: 0;
+padding: 4px;
+text-align: right;
+}
+.calweekday{
+border-right: 1px solid #AAA;
+color: #222;
+font-size: 14px;
+padding: 6px;
+text-align: center;
+}
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+background: #EEF2F7;
+height: 100px;
+margin: 0;
+padding: 0;
+vertical-align: top;
+}
+.celltodayshaded,
+.celldateshaded
+{
+background: #E3DFE7;
+}
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+height: auto;
+}
+.cellblank,
+.mcellblank{
+background: #C2CFDF;
+}
+.celltoday,
+.celltodayshaded,
+.mcelltoday{
+border: 2px solid #8B0000;
+}
+.calranged
+{
+border: 2px outset #C2CFDF;
+background: #C2CFDF;
+padding:4px;
+}
+.calitem
+{
+border-bottom: 1px dotted #C2CFDF;
+padding:4px;
+}
+/*
+* ========================================
+* form styles
+* ========================================
+*/
+.input-warn,
+.input-green,
+.input-checkbox,
+input,
+textarea,
+select{
+background: #FFF;
+border: 1px solid #4C77B6;
+color: #000;
+font-family: verdana, helvetica, sans-serif;
+font-size: 11px;
+margin: 5px;
+padding: 2px;
+vertical-align: middle;
+}
+select
+{
+margin: 0px;
+}
+.input-checkbox
+{
+border: none;
+}
+.input-warn,
+.input-warn-content
+{
+border: 1px solid #C00;
+}
+.input-ok,
+.input-ok-content
+{
+border: 1px solid #0C0;
+}
+.input-warn-content
+{
+padding: 4px;
+margin: 4px;
+background-color: #FCC;
+}
+.input-ok-content
+{
+padding: 4px;
+margin: 4px;
+background-color: #CFC;
+}
+.input-text
+{
+color: #900;
+}
+input.button{
+margin: 0;
+width: auto;
+cursor: pointer;
+}
+optgroup option{
+font-family: verdana, helvetica, sans-serif;
+font-size: 12px;
+}
+.codebuttons{
+font-family: Verdana, Helvetica, Sans-Serif;
+font-size: 10px;
+vertical-align: middle;
+margin:2px;
+}
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+background: #FFF;
+border: 1px solid #4C77B6;
+color: #000;
+font-family: Verdana, Helvetica, Sans-Serif;
+font-size: 11px;
+padding: 2px;
+vertical-align: middle;
+}
+.button{
+background: #DFE6EF;
+}
+.gobutton{
+background: transparent;
+border: 0;
+color: #072A66;
+margin: 0;
+vertical-align: middle;
+}
+.radiobutton,
+.checkbox,
+.helpbox {
+border: 0;
+vertical-align: middle;
+background: transparent;
+}
+/*
+* class.formtable
+*
+* used for tabled forms
+* technically tables should not be used for form display
+* but, in the case of IPB a table is easier to work with
+* for the average webmaster, who has little to no CSS knowledge.
+*
+*/
+.formtable{
+background: transparent;
+}
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+background:#F5F9FD;
+border: 1px solid #C2CFDF;
+border-bottom: 0;
+border-left: 0;
+font-weight: bold;
+margin: 1px 0 0 0;
+padding: 6px;
+width: 25%;
+}
+.formtable td.wider,
+.pformleftw,
+.pformright{
+width: 40%;
+}
+.formtable td.formright,
+.pformright{
+border-right: 0px;
+font-weight: normal;
+width: auto;
+}
+.formtable td.formtitle,
+.formsubtitle{
+background: #D1DCEB;
+border: 1px solid #9FB9D4;
+border-bottom: 0;
+border-left: 0;
+border-right: 0;
+font-weight: normal;
+}
+.formsubtitle{
+border: 0;
+color: #3A4F6C;
+font-weight: bold;
+padding: 5px;
+}
+.formtable td.formstrip{
+background: #DDE8F2;
+border: 1px solid #9FB9D4;
+border-left: 0;
+border-right: 0;
+font-weight: normal;
+}
+/*
+* ========================================
+* new style quote and code wrappers MATT's DESIGN
+* ========================================
+*/
+.quotetop{
+background: #E4EAF2 url("style_images/1/css_img_quote.gif") no-repeat right;
+border: 1px dotted #000;
+border-bottom: 0;
+border-left: 4px solid #8394B2;
+color: #000;
+font-weight: bold;
+font-size: 10px;
+margin: 2px auto 0 auto;
+padding: 3px;
+}
+.quotemain{
+background: #FAFCFE;
+border: 1px dotted #000;
+border-left: 4px solid #8394B2;
+border-top: 0;
+color: #465584;
+padding: 4px;
+margin: 0 auto 0 auto;
+}
+.codetop,
+.sqltop,
+.htmltop{
+background: #FDDBCC url("style_images/1/css_img_code.gif") no-repeat right;
+color: #000;
+font-weight: bold;
+margin: 0 auto 0 auto;
+padding: 3px;
+}
+.codemain,
+.sqlmain,
+.htmlmain{
+background: #FAFCFE;
+border: 1px dotted #000;
+color: #465584;
+font-family: Courier, "Courier New", Verdana, Arial;
+margin: 0 auto 0 auto;
+padding: 2px;
+}
+/*
+* ========================================
+* old school quote and code styles - backwards compatibility
+* ========================================
+*/
+#QUOTE,
+#CODE{
+background: #FAFCFE;
+border: 1px solid #000;
+color: #465584;
+font-family: Verdana, Arial;
+font-size: 11px;
+padding: 2px;
+white-space: normal;
+}
+#CODE{
+font-family: Courier, "Courier New", Verdana, Arial;
+}
+/*
+* ========================================
+* All New Styles
+* ========================================
+*/
+.cleared{
+clear: both;
+}
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+background: #FFF;
+border: 1px solid #072A66;
+padding: 0px;
+margin: 0px;
+}
+.borderwrapm{
+margin: 5px;
+}
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+background: url("style_images/1/tile_cat.gif");
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+margin: 0px;
+padding: 8px;
+}
+.maintitle td {
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+}
+.maintitlecollapse{
+border: 1px solid #FFF;
+}
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+background: transparent !important;
+border: 0 !important;
+margin: 0 !important;
+padding: 0 !important;
+}
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+float: right;
+width: auto !important;
+}
+.maintitle a:link,
+.maintitle a:visited,
+.maintitlecollapse a:link,
+.maintitlecollapse a:visited{
+background: transparent;
+color: #FFF;
+text-decoration: none;
+}
+.maintitle a:hover,
+.maintitle a:active,
+.maintitlecollapse a:hover,
+.maintitlecollapse a:active{
+background: transparent;
+color: #F1F1F1;
+}
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{
+background: transparent url("style_images/1/tile_sub.gif");
+border-bottom: 1px solid #5176B5;
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0;
+padding: 5px;
+}
+.subtitlediv{
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+text-align: right;
+}
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited,
+.subtitlediv a:visited,
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{
+background: transparent;
+color: #3A4F6C;
+text-decoration: none;
+}
+.borderwrap h4{
+background: #DDE6F2;
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+border-top: 1px solid #5176B5;
+color: #5176B5;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.borderwrap p{
+background: #F9F9F9;
+border: 1px solid #CCC;
+margin: 5px;
+padding: 10px;
+text-align: left;
+}
+td.formbuttonrow,
+.pformstrip,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+background: #D1DCEB !important;
+border: 1px solid #FFF;
+border-top: 1px solid #5176B5;
+margin: 0px !important;
+padding: 5px !important;
+text-align: center;
+}
+td.formbuttonrow{
+border-bottom: 0;
+border-left: 0;
+border-right: 0;
+}
+.borderwrap p.formbuttonrow1{
+background: #F9F9F9 !important;
+border: 0;
+border-top: 1px solid #CCC;
+}
+.bar,
+.barb,
+.barc{
+background: #DFE6EF;
+border: 1px solid #FFF;
+}
+.barc{
+border-bottom: 0;
+}
+.bar p,
+.barb p,
+.barc p{
+background: transparent;
+border: 0;
+color: #222;
+font-size: 11px;
+margin: 0;
+padding: 5px;
+text-align: left;
+}
+.barb p{
+text-align: right;
+}
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+float: right;
+}
+.barb p.over,
+.barb p.overs{
+float: left;
+}
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+position: relative;
+top: 5px;
+}
+.catend{
+background: #8394B2;
+color: #000;
+font-size: 1px;
+height: 5px;
+}
+.newslink{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 0;
+width: 100%;
+}
+.newslink td{
+color: #222;
+font-size: 10px;
+padding: 5px 5px 5px 10px;
+}
+.newslink span{
+background: transparent;
+color: #072A66;
+font-style: italic;
+font-weight: normal;
+}
+.newslink input{
+background: #FFF;
+border: 1px solid #999;
+color: #072A66;
+font-size: 10px;
+padding: 3px;
+vertical-align: middle;
+width: auto;
+}
+.newslink input.button{
+background: transparent;
+border: 0;
+color: #072A66;
+vertical-align: middle;
+}
+.fieldwrap{
+background: #F9F9F9;
+border: 1px solid #CCC;
+border-top: 0;
+margin: 5px;
+padding: 0;
+text-align: left;
+}
+.fieldwrap h4{
+background: #EEE;
+border: 1px solid #CCC;
+border-left: 0;
+border-right: 0;
+color: #444;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.errorwrap {
+background: #F2DDDD;
+border: 1px solid #992A2A;
+border-top: 0;
+margin: 5px;
+padding: 0;
+}
+.errorwrap h4 {
+background: #E3C0C0;
+border: 1px solid #992A2A;
+border-left: 0;
+border-right: 0;
+color: #992A2A;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.errorwrap p {
+background: transparent;
+border: 0;
+color: #992A2A;
+margin: 0;
+padding: 8px;
+}
+.ruleswrap{
+background: #F2DDDD;
+border: 1px solid #992A2A;
+color: #992A2A;
+margin: 5px 0 5px 0;
+padding: 5px;
+}
+#redirectwrap{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 200px auto 0 auto;
+text-align: left;
+width: 500px;
+}
+#redirectwrap h4{
+background: #D0DDEA;
+border-bottom: 1px solid #C2CFDF;
+color: #3A4F6C;
+font-size: 14px;
+margin: 0;
+padding: 5px;
+}
+#redirectwrap p{
+margin: 0;
+padding: 5px;
+}
+#redirectwrap p.redirectfoot{
+background: #E3EBF4;
+border-top: 1px solid #C2CFDF;
+text-align: center;
+}
+#gfooter{
+background: #8394B2;
+margin: 5px 0 5px 0;
+padding: 0;
+width: 100%;
+}
+#gfooter td{
+color: #FFF;
+font-size: 10px;
+padding: 4px;
+}
+#gfooter a:link,
+#gfooter a:visited{
+color: #FFF;
+}
+#logostrip{
+background: #3860BB url("style_images/1/tile_back.gif");
+border: 1px solid #FFF;
+height: 68px;
+margin: 0;
+padding: 0;
+}
+#logographic{
+background: transparent url("style_images/1/logo4.gif") no-repeat left;
+height: 68px;
+margin: 0;
+padding: 0;
+}
+#submenu{
+background: transparent url("style_images/1/tile_sub.gif");
+border: 1px solid #FFF;
+border-top: 0;
+color: #3A4F6C;
+margin: 0;
+height: 29px;
+text-align: right;
+}
+.ipb-top-left-link,
+.ipb-top-right-link
+{
+background: transparent url("../../../../_assets/missing-image.gif");
+float: right;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 0.5px;
+margin: 0px;
+padding: 7px 0 7px 0;
+width: auto;
+border-left:  1px solid #dce3ee;
+}
+.ipb-top-left-link
+{
+float: left;
+border-left: 0px;
+border-right: 1px solid #dce3ee;
+}
+.ipb-top-left-link a:link,
+.ipb-top-left-link a:visited,
+.ipb-top-right-link a:link,
+.ipb-top-right-link a:visited
+{
+background: transparent;
+color: #3A4F6C;
+padding: 0 6px 0 6px;
+text-decoration: none;
+}
+.ipb-top-left-link a:hover,
+.ipb-top-left-link a:active,
+.ipb-top-right-link a:hover,
+.ipb-top-right-link a:active
+{
+background: transparent;
+color: #5176B5;
+}
+#userlinks,
+#userlinksguest{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 5px 0 5px 0;
+padding: 0 5px 0 5px;
+}
+#userlinksguest{
+background: #F4E7EA;
+border: 1px solid #986265;
+}
+#userlinks p,
+#userlinksguest p{
+background: transparent !important;
+border: 0 !important;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0 !important;
+padding: 7px 0 7px 0;
+text-align: right;
+}
+#userlinks p,
+#userlinksguest p{
+font-weight: normal;
+letter-spacing: 0;
+}
+#userlinksguest p.pcen{
+text-align: center;
+}
+#userlinks p.home,
+#userlinksguest p.home{
+float: left;
+}
+#navstrip{
+background: transparent;
+color: #999;
+font-size: 12px;
+font-weight: bold;
+margin: 0 0 5px 0;
+padding: 14px 0px 8px 0px;
+}
+#navstrip a:link,
+#navstrip  a:visited{
+background: transparent;
+color: #222;
+text-decoration: none;
+}
+#navstrip a:hover,
+#navstrip a:active{
+background: transparent;
+color: #5176B5;
+}
+.toplinks{
+background: transparent;
+color: #000;
+margin: 0;
+padding: 0 0 5px 0;
+text-align: right;
+}
+.toplinks span{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+border-bottom: 0;
+color: #000;
+font-size: 10px;
+font-weight: bold;
+margin: 0 10px 0 0;
+padding: 5px;
+}
+.copyright{
+background: #EEE;
+font-size: 11px;
+margin: 0 0 5px 0;
+padding: 8px;
+}
+/*
+* ========================================
+* print page styles
+* ========================================
+*/
+#print{
+margin: 20px auto 20px auto;
+padding: 0;
+text-align: left;
+width: 85%;
+}
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+color: #036;
+font-size: 18px;
+font-weight: bold;
+margin: 0;
+padding: 8px;
+}
+#print h2,
+#print h3,
+#print p{
+border-bottom: 1px solid #999;
+font-size: 11px;
+font-weight: normal;
+}
+#print h3{
+background: #F5F5F5;
+font-size: 12px;
+font-weight: bold;
+margin: 0 0 10px 0;
+}
+#print h4{
+background: #F9F9F9;
+font-size: 11px;
+}
+#print p{
+margin: 0 0 5px 0;
+padding: 10px;
+}
+#print p.printcopy{
+border: 0;
+color: #000;
+text-align: center;
+}
+.dny-edit-title
+{
+border:0px;
+padding:3px;
+margin:0px;
+background: #D1DCEB;
+color: #3A4F6C;
+}
+/* ======================================== */
+/* TABS
+/* ======================================== */
+.tabon
+{
+border-top:1px solid #999;
+border-left:1px solid #999;
+border-right:1px solid #999;
+background-color:#FFF;
+padding:8px;
+padding-bottom:9px;
+font-size:10px;
+float:left;
+width:auto;
+margin-top:3px;
+}
+.taboff
+{
+border-top: 1px solid #777;
+border-left: 1px solid #777;
+border-right: 1px solid #777;
+background-color: #B5C3D9;
+color: #333;
+padding: 8px;
+font-size:10px;
+float: left;
+width: auto;
+margin-top:3px;
+}
+.tabon a:link,
+.tabon a:visited,
+.tabon a:active
+{
+text-decoration:none;
+color: #000;
+}
+.taboff a:link,
+.taboff a:visited,
+.taboff a:active
+{
+text-decoration:none;
+color: #333;
+}
+.mya-back
+{
+background: #072A66;
+margin:1px;
+padding: 1px;
+}
+.mya-content
+{
+background: #FFF;
+padding:8px;
+margin: 1px;
+border: 1px solid #777;
+}
+.mya-content-tbl
+{
+background: #F0F5FA;
+border: 1px solid #777;
+text-align:left;
+font-size:10px;
+white-space:nowrap;
+margin:1px;
+}
+.mya-fieldwrap
+{
+background: transparent;
+margin-top: 2px;
+margin-bottom: 2px;
+padding: 4px;
+border: 1px solid #C5C7CD;
+-moz-border-radius: 5px;
+width: auto;
+display: block;
+}
+/* -------------------------------- */
+/* Create PM box defaults           */
+/* -------------------------------- */
+.iframeshim
+{
+position:absolute;
+display:none;
+background: #FFF;
+border:0px;
+width:auto;
+height:auto;
+}
+/* -------------------------------- */
+/* Experimental                     */
+/* -------------------------------- */
+.popupmenu,
+.popupmenu-new
+{
+background: #F0F5FA;
+border: 1px solid #3A4F6C;
+text-align:left;
+font-size:10px;
+white-space:nowrap;
+/*padding:3px 5px 3px 3px;*/
+/*width:300px;*/
+}
+.popupmenu-item
+{
+padding: 5px;
+/*margin-top:4px;*/
+white-space: nowrap;
+border-bottom: 1px solid #C2CFDF;
+color:  #000000;
+font-weight: normal;
+}
+.popupmenu-item-last
+{
+padding: 5px;
+/*margin-top:4px;*/
+white-space: nowrap;
+color:  #000000;
+font-weight: normal;
+}
+.popmenubutton-new,
+.popmenubutton
+{
+width:120px;
+white-space:nowrap;
+background-color: #C2CFDF;
+border:1px solid #3A4F6C;
+color: #3A4F6C;
+font-weight:bold;
+float:right;
+height:18px;
+text-align:center;
+margin:0px;
+font-size:11px;
+padding:3px;
+}
+.popmenubutton-new
+{
+float:none;
+width:auto;
+text-align:left;
+height:auto;
+padding:3px;
+font-weight:normal;
+background-color:#EEF2F7;
+background-image: url("../../../../_assets/missing-image.gif");
+background-repeat: no-repeat;
+background-position: right;
+}
+.popmenubutton-new-out
+{
+padding:4px;
+}
+.popupmenu-new
+{
+background-color: #DFE6EF;
+}
+.popmenubutton a:link,
+.popmenubutton a:visited,
+.popmenubutton-new a:link,
+.popmenubutton-new a:visited,
+.popupmenu-item a:link,
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link,
+.popupmenu-item-last a:visited
+{
+color: #3A4F6C;
+text-decoration: none;
+}
+.popmenubutton a:hover,
+.popmenubutton-new a:hover,
+.popupmenu-item a:hover,
+.popupmenu-item-last a:hover
+{
+color: #5176B5;
+text-decoration: none;
+}
+.popupmenu-category
+{
+background: transparent url("style_images/1/tile_sub.gif");
+border-top: 1px solid #5176B5;
+border-bottom: 1px solid #5176B5;
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0;
+padding: 5px;
+}
+/* -------------------------------- */
+/* Loading box
+/* -------------------------------- */
+#loading-layer-inner
+{
+width:220px;
+height:28px;
+padding:18px 10px 10px 10px;
+text-align:center;
+color: #000;
+border: 1px solid;
+border-color:#CCC #666 #666 #CCC;
+background-color: #FCF8C7;
+}
+/* -------------------------------- */
+/* Message in a bo(x|ttle)
+/* -------------------------------- */
+#ipd-msg-wrapper
+{
+display: none;
+width: 220px;
+}
+#ipd-msg-inner
+{
+width:100%;
+height:45px;
+padding: 6px 4px 4px 4px;
+margin: 0px;
+text-align:center;
+color: #000;
+border: 1px solid;
+border-color:#ccc #666 #666 #ccc;
+background-color: #FCF8C7;
+filter:alpha(opacity=75);
+opacity:.75
+}
+#ipd-msg-title
+{
+width: 100%;
+height:20px;
+margin: 0px;
+padding: 6px 4px 4px 4px;
+background: transparent url("../../../../_assets/missing-image.gif");
+border: 1px solid #3A4F6C;
+border-bottom: 0px;
+color: #FFF;
+}
+.linked-image
+{
+margin: 0px;
+padding: 0px;
+border: 0px;
+}
+.resized-linked-image
+{
+margin: 1px 0px 0px 0px;
+padding: 0px;
+background-color: #000;
+border: 0px;
+color: #FFF;
+font-size: 10px;
+width: auto;
+-moz-border-radius-topleft: 7px;
+-moz-border-radius-topright: 7px;
+}
+.resized-linked-image-zoom
+{
+width: 200px;
+height: 30px;
+filter:alpha(opacity=85);
+opacity:.85;
+background-color: #FFF;
+padding-top: 6px;
+padding-left: 5px;
+top: 0px;
+left: 0px;
+position: absolute;
+display: none;
+}
+/* -------------------------------- */
+/* Edit post reason
+/* -------------------------------- */
+.post-edit-reason
+{
+background: #E7EAEF;
+margin-top: 9px;
+margin-bottom: 0px;
+padding: 4px;
+color: #333;
+font-size: 10px;
+border: 1px solid #C5C7CD;
+-moz-border-radius: 5px;
+width: auto;
+display: block;
+}
+/* -------------------------------- */
+/* Personal Profile
+/* -------------------------------- */
+.pp-name
+{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 0px;
+padding: 10px;
+}
+.pp-name h3
+{
+margin:0px;
+padding:0px 0px 5px 0px;
+font-size:24px;
+}
+.pp-header
+{
+background: transparent url("style_images/1/tile_sub.gif");
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+margin: 0px 0px 1px 0px;
+padding: 5px;
+}
+.pp-title
+{
+background: url("../../../../_assets/missing-image.gif");
+border-bottom: 1px solid #5176B5;
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+margin: 0px;
+padding: 8px;
+}
+.pp-datebox
+{
+text-align: center;
+background: #FFFFFF;
+border: 1px solid #555555;
+padding: 4px;
+margin: 0px;
+font-size:18px;
+font-weight:bold;
+line-height: 100%;
+letter-spacing: -1px;
+float:right;
+width: auto;
+}
+.pp-datebox em
+{
+color: #AAA;
+font-weight: normal;
+font-style: normal;
+}
+.pp-contentbox-back
+{
+background-image: url("../../../../_assets/missing-image.gif");
+background-repeat: repeat-x;
+background-color: #ACBFD9;
+padding: 6px;
+}
+.pp-contentbox-entry,
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+background-color: #EEF2F7;
+border: 1px solid #888888;
+line-height: 140%;
+padding: 8px;
+margin-bottom: 6px;
+height: 200px;
+overflow: auto;
+overflow-x: auto;
+}
+.pp-contentbox-entry-noheight-sel
+{
+background-color:#FCECCD;
+}
+.pp-contentbox-entry-noheight-mod
+{
+background-color:#FDF1DA;
+}
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+height: auto;
+margin-bottom: 1px;
+}
+.pp-image-thumb-wrap,
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+width: 52px;
+height: 52px;
+text-align: center;
+background: #FFFFFF;
+border: 1px solid #555555;
+padding: 4px;
+margin-top: auto;
+margin-bottom: auto;
+}
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+width: 27px;
+height: 27px;
+margin-top: auto;
+margin-bottom: auto;
+}
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap-floatright
+{
+float:right;
+}
+.pp-tiny-text
+{
+color: gray;
+font-size: 10px;
+}
+.pp-mini-content-entry,
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+background-color: #F5F9FD;
+padding: 6px;
+border-bottom: 1px dotted #555555;
+clear:both;
+width: auto;
+height: 60px;
+}
+.pp-mini-entry-noheight-shaded
+{
+background-color: #E3DFE7;
+}
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+height: auto;
+}
+.pp-tabclear,
+.pp-maintitle
+{
+background: url("../../../../_assets/missing-image.gif");
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+margin: 0px;
+padding: 8px;
+}
+.pp-tabclear
+{
+border:0px;
+border-right: 1px solid #072A66;
+border-left: 1px solid #072A66;
+}
+.pp-tabon
+{
+border-top:1px solid #3363A1;
+border-left:1px solid #072A66;
+border-right:1px solid #072A66;
+background-color:#6696D6;
+color:#FFFFFF;
+padding:8px;
+float:left;
+width:auto;
+background-image: url("../../../../_assets/missing-image.gif");
+background-repeat: repeat-x;
+background-position: left bottom;
+margin-top:3px;
+font-size:10px;
+}
+.pp-taboff,
+.pp-tabshaded
+{
+border-top: 1px solid #759BC7;
+border-left: 1px solid #759BC7;
+border-right: 1px solid #759BC7;
+background-color: #3363A1;
+color: #3363A1;
+padding:8px;
+float: left;
+width: auto;
+background-image: url("../../../../_assets/missing-image.gif");
+background-repeat: repeat-x;
+background-position: left bottom;
+margin-top:3px;
+font-size:10px;
+}
+.pp-tabshaded
+{
+background-image: url("../../../../_assets/missing-image.gif");
+background-repeat: repeat-x;
+background-position: left bottom;
+color: #516795;
+border-top: 1px solid #7f9BBC;
+border-left: 1px solid #7f9BBC;
+border-right: 1px solid #7f9BBC;
+}
+.pp-tabon a:link,
+.pp-tabon a:visited,
+.pp-tabon a:active
+{
+text-decoration:none;
+color: #FFFFFF;
+}
+.pp-taboff a:link,
+.pp-taboff a:visited,
+.pp-taboff a:active,
+.pp-tabshaded a:link,
+.pp-tabshaded a:visited,
+.pp-tabshaded a:active
+{
+text-decoration:none;
+color: #3363A1;
+}
+.pp-tabwrap
+{
+height: 34px;
+margin:0px;
+padding:0px;
+}
+</style>
+<style type="text/css">
+@import url("../../../../_assets/missing-image.gif");
+</style>
+</head>
+<body><div id="spg-archive-notice">Archived copy of spgarchives.com, 2008. [<a href="#broken-page" style="color:#dddddd;text-decoration:underline;" target="_top">SPG Archive home</a>]</div>
+<p style="font:12px Verdana,Tahoma,Arial,sans-serif;margin:8px;"><a href="../index.html">All additional forum topics</a> | Page 1 | <a href="index__showtopic_1729_st_15.php.html">Page 2</a></p><div id="ipbwrapper">
+<div class="borderwrap">
+<div id="logostrip"><a href="../../../shared/forums/lofiversion/index.html"><img alt="IPB" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/spgflogo.jpg" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/></a></div>
+<div id="submenu">
+<div class="ipb-top-left-link"><a data-original-href="http://www.spgarchives.com" href="../../../2006/index.html" data-spg-linked="">SpgArchives.com</a></div>
+<div class="ipb-top-left-link"><a data-original-href="http://www.spgarchives.com/forums/index.php?act=boardrules" href="#broken-forums-index-php-act-boardrules">Forum rules! Read me or I'll bite you!</a></div>
+<div class="ipb-top-right-link"><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Help" href="#broken-forums-index-php-act-help">Help</a></div>
+<div class="ipb-top-right-link" id="ipb-tl-search"><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Search&amp;f=19" href="#broken-forums-index-php-act-search-f-19">Search</a></div>
+<div class="ipb-top-right-link"><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Members" href="#broken-forums-index-php-act-members">Members</a></div>
+<div class="ipb-top-right-link"><a data-original-href="http://www.spgarchives.com/forums/index.php?act=calendar" href="#broken-forums-index-php-act-calendar">Calendar</a></div>
+<div class="popupmenu-new" id="ipb-tl-search_menu" style="display:none;width:210px">
+<form action="#broken-forums-index-php-act-search-code-01" data-original-href="http://www.spgarchives.com/forums/index.php?act=Search&amp;CODE=01" method="post">
+<input id="gbl-search-forums" name="forums" type="hidden" value="all"/>
+<input id="ipb-tl-search-box" name="keywords" size="20" type="text"/>
+<input class="button" src="style_images/1/login-button.gif" style="border:0px" type="image"/>
+<br/><input checked="checked" id="gbl-search-checkbox" type="checkbox" value="1"/> Search this forum only?
+</form>
+<div style="padding:4px">
+<a data-original-href="http://www.spgarchives.com/forums/index.php?act=Search" href="#broken-forums-index-php-act-search">More Search Options</a>
+</div>
+</div>
+</div>
+</div>
+<div id="userlinksguest">
+<p class="pcen"><b>Welcome Guest</b> ( <a data-original-href="http://www.spgarchives.com/forums/index.php?act=Login&amp;CODE=00" href="#broken-forums-index-php-act-login-code-00">Log In</a> | <a data-original-href="http://www.spgarchives.com/forums/index.php?act=Reg&amp;CODE=00" href="#broken-forums-index-php-act-reg-code-00">Register</a> )
+</p>
+</div>
+<div id="navstrip"><img alt="&gt;" border="0" src="style_images/1/nav.gif"/> <a data-original-href="http://www.spgarchives.com/forums/index.php?act=idx" href="../../../2002/forums/index__act-idx.php.html" data-spg-linked="">South Park Gaming Forums</a> &gt; <a href="../../../shared/forums/index__showforum-21.php.html">General</a> &gt; <a href="../../../2002/forums/index__act-SF_f-19.php.html" data-original-href="../../spgarchives/_pool/refreshed/forums/index__showforum_19_prune_day_100_sort_by_Z_A_s.php.html">Classic Threads</a></div>
+<a name="top"></a>
+<table cellspacing="0" class="ipbtable">
+<tr>
+<td nowrap="nowrap" style="padding-left:0px" valign="middle" width="40%"><div>
+<span class="pagelink" id="page-jump">2 Pages <img alt="V" border="0" src="style_images/1/menu_action_down.gif" title="Open Menu"/></span> 
+ <span class="pagecurrent">1</span> <span class="pagelink"><a href="index__showtopic_1729_st_15.php.html" title="2">2</a></span> <span class="pagelink"><a href="index__showtopic_1729_st_15.php.html" title="Next page">&gt;</a></span>
+ </div></td>
+<td align="right" class="nopad" style="padding:0px 0px 5px 0px" valign="middle" width="60%"><img alt="Closed Topic" border="0" src="style_images/1/t_closed.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=new_post&amp;f=19" href="#broken-forums-index-php-act-post-do-new-post-f-19" title="Start a new topic"><img alt="Start new topic" border="0" src="style_images/1/t_new.gif"/></a></td>
+</tr>
+</table>
+<div class="borderwrap">
+<div class="maintitle" style="padding:4px">
+<table cellpadding="0" cellspacing="0" style="padding:0px" width="100%">
+<tr>
+<td style="word-wrap:break-word;" width="99%"><div><img alt="&gt;" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/nav_m.gif" height="8" src="../../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/nav_m.gif" width="8" data-spg-stock="" title="Standard picture from the same forum software" /> <b>This is what I would like...</b></div></td>
+<td align="right" nowrap="nowrap" width="1%">
+</td>
+<td align="right" nowrap="nowrap" width="1%">
+<div class="popmenubutton" id="topicmenu-options"><a href="#topicoptions">Options</a> <img alt="V" border="0" src="style_images/1/menu_action_down.gif" title="Open Menu"/></div>
+</td>
+</tr>
+</table>
+</div>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21131"></a>
+<div class="popmenubutton-new-out" id="post-member-21131">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">Ry4</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21131_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-110" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Dec 31 2007, 07:07 PM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-1" title="Show the link to this post">#1</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Professor Chaos<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 96<br/>
+Joined: 3-April 05<br/>
+From: Louisville, Ky<br/>
+Member No.: 110<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21131" valign="top" width="100%">
+<div class="postcolor" id="post-21131">
+I have emailed Spratt_ through the SPGF and mentioned that I was interested in purchasing SPGArchives.com, all content, forums, etc..<br/><br/>This would be a conditional agreement (I would get a contract, which would be signed by both parties and notarized through a notary public) meaning that I would retain all rights to the site and the right to interject non-obtrusive advertisements, market the website, redesign, add/edit/remove content while allowing the same people who have their hands in the site still doing what they do from day to day.<br/><br/>Meaning the board admins won't change. Nor the people post to the main page.<br/><br/>What benefits you guys would get would be from my end of the conditional agreement. By registering SPGArchives as a legal company in the united states as an LLC. Protecting myself and everyone involved in the SPG community free from being worried about getting sued because they made a game that may infringe on copyright. Also I would have to maintain the site and the hosting for a 5 year minimum, ensuring the site is always up.<br/><br/>Among other things I'd like to expand the content on the main page to try to bring in a broader audience and adding features that would retain users. Adding automatic uploading of games, better searching for games, reviews, and much more would be added.<br/><br/>I'm not sure if he would ever be interested in selling, I am just looking for a way to help the community that I took so much from. This community still holds a soft spot in my heart, even if I'm not that involved in it right now.<br/><br/>I figured that some of you may have some things you would want to say about this, that's why I'm posting this to address whatever you think about this (good or bad).<br/>
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21131" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21131" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21131" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21132"></a>
+<div class="popmenubutton-new-out" id="post-member-21132">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=5736" href="#broken-forums-index-php-showuser-5736">Viper</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21132_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_mystery.png" id="pp-entry-gender-img-5736" src="../../../../_assets/missing-image.gif"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=5736" href="#broken-forums-index-php-showuser-5736">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Dec 31 2007, 08:42 PM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-2" title="Show the link to this post">#2</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post1" valign="top">
+<span class="postdetails">
+<br/><br/>
+Mutant Turkey<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 29<br/>
+Joined: 18-December 07<br/>
+Member No.: 5,736<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post1" id="post-main-21132" valign="top" width="100%">
+<div class="postcolor" id="post-21132">
+Sounds good, but since I just returned I don't get a say in anything anyway (IMG:<a data-original-href="http://www.spgarchives.com:80/forums/style_emoticons/default/tongue.gif" href="#broken-forums-style-emoticons-default-tongue-gif">style_emoticons/default/tongue.gif</a>) <br/><br/>One thing I don't get is how this would protect us from getting sued? As long as I don't sell my games, I can make anything I like anyway... right? Well I KNOW I can, cause I don't live in the US, but doesn't this go for everyone?<br/>And if you do want to sell your games then you'd still have to pay for copyrights..<br/><br/>I'm not really into this legal hocuspocus (IMG:<a data-original-href="http://www.spgarchives.com:80/forums/style_emoticons/default/wink.gif" href="#broken-forums-style-emoticons-default-wink-gif">style_emoticons/default/wink.gif</a>)
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21132" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21132" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21132" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21133"></a>
+<div class="popmenubutton-new-out" id="post-member-21133">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">Ry4</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21133_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-110" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Dec 31 2007, 09:07 PM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-3" title="Show the link to this post">#3</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Professor Chaos<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 96<br/>
+Joined: 3-April 05<br/>
+From: Louisville, Ky<br/>
+Member No.: 110<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21133" valign="top" width="100%">
+<div class="postcolor" id="post-21133">
+<div class="quotetop">QUOTE(Viper @ Dec 31 2007, 03:42 PM) <a href="index__showtopic_1729.php.html#entry21132"><img alt="*" border="0" src="style_images/1/post_snapback.gif"/></a></div><div class="quotemain">Sounds good, but since I just returned I don't get a say in anything anyway (IMG:<a data-original-href="http://www.spgarchives.com:80/forums/style_emoticons/default/tongue.gif" href="#broken-forums-style-emoticons-default-tongue-gif">style_emoticons/default/tongue.gif</a>) <br/><br/>One thing I don't get is how this would protect us from getting sued? As long as I don't sell my games, I can make anything I like anyway... right? Well I KNOW I can, cause I don't live in the US, but doesn't this go for everyone?<br/>And if you do want to sell your games then you'd still have to pay for copyrights..<br/><br/>I'm not really into this legal hocuspocus (IMG:<a data-original-href="http://www.spgarchives.com:80/forums/style_emoticons/default/wink.gif" href="#broken-forums-style-emoticons-default-wink-gif">style_emoticons/default/wink.gif</a>) </div><br/><br/>No, you can still get into legal trouble even if you don't sell.<br/><br/>Example, say you're going to make a game staring the cast of Seinfeld. NBC owns the rights to that, so they would probably send you a nice (but firm) letter informing you that you're doing something illegal.<br/><br/>And most countries that are allies with the US or have working agreements with them will respect these laws. Meaning if you live in the UK, Australia, etc.. these companies can still sue you in your home country.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21133" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21133" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21133" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21136"></a>
+<div class="popmenubutton-new-out" id="post-member-21136">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=79" href="../../../2002/forums/index__showuser-79.php.html">Marx Productions</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21136_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-79" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=79" href="../../../2002/forums/index__showuser-79.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 1 2008, 02:17 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-4" title="Show the link to this post">#4</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post1" valign="top">
+<span class="postdetails">
+<br/><br/>
+Nice Guy<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 628<br/>
+Joined: 24-February 05<br/>
+From: Puerto Madryn, Argentina<br/>
+Member No.: 79<br/>
+<br/>Gender: Male<br/>
+Points: 21<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post1" id="post-main-21136" valign="top" width="100%">
+<div class="postcolor" id="post-21136">
+Well, I think I'd agree on this, specially when it comes to the legal protection and the new stuff you are planning for the community. But I think that the true guys who have been keeping this community alive in the last years should have the main voice in this topic.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21136" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21136" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21136" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21137"></a>
+<div class="popmenubutton-new-out" id="post-member-21137">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=7" href="../../../2002/forums/index__showuser-7.php.html">Wormmaster</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21137_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_mystery.png" id="pp-entry-gender-img-7" src="../../../../_assets/missing-image.gif"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=7" href="../../../2002/forums/index__showuser-7.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 1 2008, 03:59 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-5" title="Show the link to this post">#5</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Biggest Nolife Ever<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 1,561<br/>
+Joined: 10-August 04<br/>
+From: Finland<br/>
+Member No.: 7<br/>
+<br/>Gender: Male<br/>
+Points: 20<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21137" valign="top" width="100%">
+<div class="postcolor" id="post-21137">
+Yeah, sounds good to me, too.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21137" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21137" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21137" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21139"></a>
+<div class="popmenubutton-new-out" id="post-member-21139">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=4" href="../../../2002/forums/index__showuser-4.php.html">Beamer</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21139_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-4" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=4" href="../../../2002/forums/index__showuser-4.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 1 2008, 05:21 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-6" title="Show the link to this post">#6</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post1" valign="top">
+<span class="postdetails">
+<br/><br/>
+Hitler Melons<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: <span style="color:red">Admins</span><br/>
+Posts: 3,478<br/>
+Joined: 10-August 04<br/>
+From: Western Australia<br/>
+Member No.: 4<br/>
+<br/>Gender: Male<br/>
+Points: N/A (Staff)<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post1" id="post-main-21139" valign="top" width="100%">
+<div class="postcolor" id="post-21139">
+Frankly, I'm skeptical. Firstly, you disappear for years - only seem to show up again once in a while now and have announced many things in the past that have never seen the light of day. Now suddenly you have a problem with everything we're doing, and - without even consulting the people who've actually kept SPG alive for the past few years - go directly to Spratt_ and decide you want to take over and change it all? To be perfectly honest, I have my doubts that you will keep the promises you made about the site, and I'm suspicious of your motives.<br/><br/>But, with that out of the way, I must say that a lot of these ideas are pretty damn good, and even if this attempted takeover doesn't happen, I'd like to make some of this stuff happen. But, with limits. An automatic upload form is good but we still need to approve the stuff before it goes on the site. I don't want anyone else writing up info pages because I like to keep them consistent. I'm pretty particular with the wording on this site. You said that part of the agreement would allow you to add/edit/remove content - I want to know just exactly what you're planning on doing with our content. Also, I have put in so much for SPG over these past 8 years to get to where I am now. And, without meaning to sound like a dick, if I lose any - and I mean ANY - of my power, I am walking. Oh, I do LOVE the idea of being able to search for games on our site, though. Any chance you can elaborate on how that would work?<br/><br/>On another note, how can we legally register SPGA when the name itself - <b>South Park</b> Gaming Archives - contains (what I assume is) an already-registed title in it? And is it even necessary? Comedy Central have never threatened anyone here with legal action - not even Nomad when he was planning on selling South Park Wrestling (it was the WWE that had a problem with it, if I recall). Comedy Central have been VERY cool with fan content. Not to mention the fact that Matt and Trey now personally own the rights to the show, and have already announced plans to put every single episode online for <i>free</i>. If there ever was a fear of legal action, I think that's pretty much taken care of it now.<br/><br/>So, basically, I don't think the legal stuff is all that important given that there's never really been a threat of legal action with what we're doing. What's MOST important right now for the community is getting new members and getting this site more publicity. And you can do that without taking over everything. Also, given that your ideas will require a complete re-design of everything anyway, wouldn't it just be easier to start from scratch? In which case, why do you need to take what we already have and fuck with it? You couldn't just start a new site with all this stuff? If it is better than SPGA, people will flock to it.<br/><br/>Anyway, I like some of these ideas, others seem unncessary, and I know I'm taking on the "change is evil" attitude right now, but you have to understand that I'm very protective of what I've done for the site and I don't like the idea of someone else - someone who's barely even been around for the past 5 years - waltzing in and changing it all. So, apologies for my hostility. And for this structure-less post too, it was hard to arrange my thoughts into something resembling coherant speech. (IMG:<a data-original-href="http://www.spgarchives.com:80/forums/style_emoticons/default/tongue.gif" href="#broken-forums-style-emoticons-default-tongue-gif">style_emoticons/default/tongue.gif</a>)
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21139" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21139" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21139" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21146"></a>
+<div class="popmenubutton-new-out" id="post-member-21146">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">Ry4</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21146_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-110" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 1 2008, 11:29 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-7" title="Show the link to this post">#7</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Professor Chaos<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 96<br/>
+Joined: 3-April 05<br/>
+From: Louisville, Ky<br/>
+Member No.: 110<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21146" valign="top" width="100%">
+<div class="postcolor" id="post-21146">
+<div class="quotetop">QUOTE(Beamer @ Jan 1 2008, 12:21 AM) <a href="index__showtopic_1729.php.html#entry21139"><img alt="*" border="0" src="style_images/1/post_snapback.gif"/></a></div><div class="quotemain">Frankly, I'm skeptical. Firstly, you disappear for years - only seem to show up again once in a while now and have announced many things in the past that have never seen the light of day. Now suddenly you have a problem with everything we're doing, and - without even consulting the people who've actually kept SPG alive for the past few years - go directly to Spratt_ and decide you want to take over and change it all? To be perfectly honest, I have my doubts that you will keep the promises you made about the site, and I'm suspicious of your motives.<br/><br/>But, with that out of the way, I must say that a lot of these ideas are pretty damn good, and even if this attempted takeover doesn't happen, I'd like to make some of this stuff happen. But, with limits. An automatic upload form is good but we still need to approve the stuff before it goes on the site. I don't want anyone else writing up info pages because I like to keep them consistent. I'm pretty particular with the wording on this site. You said that part of the agreement would allow you to add/edit/remove content - I want to know just exactly what you're planning on doing with our content. Also, I have put in so much for SPG over these past 8 years to get to where I am now. And, without meaning to sound like a dick, if I lose any - and I mean ANY - of my power, I am walking. Oh, I do LOVE the idea of being able to search for games on our site, though. Any chance you can elaborate on how that would work?<br/><br/>On another note, how can we legally register SPGA when the name itself - <b>South Park</b> Gaming Archives - contains (what I assume is) an already-registed title in it? And is it even necessary? Comedy Central have never threatened anyone here with legal action - not even Nomad when he was planning on selling South Park Wrestling (it was the WWE that had a problem with it, if I recall). Comedy Central have been VERY cool with fan content. Not to mention the fact that Matt and Trey now personally own the rights to the show, and have already announced plans to put every single episode online for <i>free</i>. If there ever was a fear of legal action, I think that's pretty much taken care of it now.<br/><br/>So, basically, I don't think the legal stuff is all that important given that there's never really been a threat of legal action with what we're doing. What's MOST important right now for the community is getting new members and getting this site more publicity. And you can do that without taking over everything. Also, given that your ideas will require a complete re-design of everything anyway, wouldn't it just be easier to start from scratch? In which case, why do you need to take what we already have and fuck with it? You couldn't just start a new site with all this stuff? If it is better than SPGA, people will flock to it.<br/><br/>Anyway, I like some of these ideas, others seem unncessary, and I know I'm taking on the "change is evil" attitude right now, but you have to understand that I'm very protective of what I've done for the site and I don't like the idea of someone else - someone who's barely even been around for the past 5 years - waltzing in and changing it all. So, apologies for my hostility. And for this structure-less post too, it was hard to arrange my thoughts into something resembling coherant speech. (IMG:<a data-original-href="http://www.spgarchives.com:80/forums/style_emoticons/default/tongue.gif" href="#broken-forums-style-emoticons-default-tongue-gif">style_emoticons/default/tongue.gif</a>) </div><br/><br/>It's 6am here in the states and I haven't gone to sleep yet, but I'll address somethings.<br/><br/>As far as being iffy on what I would do, etc.. thats why there would be a contract drawn up. I'm not really interested in running SPGA, I'm interested helping improve it, increase traffic, turn it into a revenue stream (ad based - but not popups or flashing ads or any of that crap) and use the site to launch other web sites off of. <br/><br/>The registered business name wouldn't be "South Park Gaming Archives", it would be "SPG Archives". That's one way how you get around those little legal traps.<br/><br/>I'm not looking to run the site, that's why people like you are here, but if I get legal letter saying I have to remove X content item, then I need the appropriate means to do so. <br/><br/>Some of these ideas aren't fully drawn out. I haven't done a spec sheet on them because I haven't got in contact with Spratt yet. If he responds and is interested then I'd draw up a spec sheet with work flows. The changes I would like to do aren't major, but minor, and I really have no reason to step on anyone in the community's toes.<br/><br/>Look, I'm 23 now, I've made it good into the tech industry and am trying to spread my wings some with some internet property. All that childish stuff is beneath and behind me. I was trying to help the place I once called home, ensuring that they would have a community in the future, and do what I could to support them.<br/><br/>If you'd like to talk more in private, we can.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21146" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21146" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21146" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21147"></a>
+<div class="popmenubutton-new-out" id="post-member-21147">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=4" href="../../../2002/forums/index__showuser-4.php.html">Beamer</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21147_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-4" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=4" href="../../../2002/forums/index__showuser-4.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 1 2008, 11:56 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-8" title="Show the link to this post">#8</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post1" valign="top">
+<span class="postdetails">
+<br/><br/>
+Hitler Melons<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: <span style="color:red">Admins</span><br/>
+Posts: 3,478<br/>
+Joined: 10-August 04<br/>
+From: Western Australia<br/>
+Member No.: 4<br/>
+<br/>Gender: Male<br/>
+Points: N/A (Staff)<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post1" id="post-main-21147" valign="top" width="100%">
+<div class="postcolor" id="post-21147">
+Well, we'll see what Spratt_ says before we talk about it any further. The "SPG Archives" thing is actually a pretty good idea since that's what it says in our logo, anyway. I respect what you're planning on doing for the site, I just wanted to make sure it was for the right reasons. Definitely wanna see that contract before anyone signs it.<br/><br/>On another note of sorts, one thing I'd been wanting to do for a while was add a little comment box to info pages - that way, people can post brief opinions on it to inform people without necessarily writing a full review, since that puts a lot of people off. Think you could incorporate something like that into your plan for the site?
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21147" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21147" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21147" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21154"></a>
+<div class="popmenubutton-new-out" id="post-member-21154">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">Ry4</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21154_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-110" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 1 2008, 10:12 PM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-9" title="Show the link to this post">#9</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Professor Chaos<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 96<br/>
+Joined: 3-April 05<br/>
+From: Louisville, Ky<br/>
+Member No.: 110<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21154" valign="top" width="100%">
+<div class="postcolor" id="post-21154">
+<div class="quotetop">QUOTE(Beamer @ Jan 1 2008, 06:56 AM) <a href="index__showtopic_1729.php.html#entry21147"><img alt="*" border="0" src="style_images/1/post_snapback.gif"/></a></div><div class="quotemain">Well, we'll see what Spratt_ says before we talk about it any further. The "SPG Archives" thing is actually a pretty good idea since that's what it says in our logo, anyway. I respect what you're planning on doing for the site, I just wanted to make sure it was for the right reasons. Definitely wanna see that contract before anyone signs it.<br/><br/>On another note of sorts, one thing I'd been wanting to do for a while was add a little comment box to info pages - that way, people can post brief opinions on it to inform people without necessarily writing a full review, since that puts a lot of people off. Think you could incorporate something like that into your plan for the site?</div><br/><br/>Yeah, that kinda stuff is pretty easy.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21154" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21154" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21154" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21155"></a>
+<div class="popmenubutton-new-out" id="post-member-21155">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=3" href="../../../2002/forums/index__showuser-3.php.html">Junkman</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21155_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 5" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_5_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_mystery.png" id="pp-entry-gender-img-3" src="../../../../_assets/missing-image.gif"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=3" href="../../../2002/forums/index__showuser-3.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 1 2008, 10:52 PM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-10" title="Show the link to this post">#10</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post1" valign="top">
+<span class="postdetails">
+<br/><br/>
+Congratulations! You're dead!<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: <span style="color:red">Admins</span><br/>
+Posts: 1,131<br/>
+Joined: 10-August 04<br/>
+From: Canada<br/>
+Member No.: 3<br/>
+<br/>Gender: Male<br/>
+Points: N/A (Staff)<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post1" id="post-main-21155" valign="top" width="100%">
+<div class="postcolor" id="post-21155">
+Hahahaha, you actually want to turn THIS site into a business? Oh my. This has to be the most ridiculous idea I've ever heard in my entire life. Who would actually spend a cent on a community which is mostly based around totally worthless games and a non-existent fanbase?<br/><br/>Let's face it, nobody gives a shit about South Park games anymore. 90% of the games are total shit, the show's audience is slowly waning because people finally realize that South Park episodes nowadays stay fresh and funny for about a week since it's always based on current events that aren't going to be relevant anymore in a few months. The forums have a grand total of 10 posters on it, as well than a few hundred spambot accounts that have yet to be posting a worthless advertisement thread (A few days ago, an account which was registered on February posted such a thread). Even the official South Park forum don't care about games at all, previous threads about games were met with total silence or very little reception.<br/><br/>Finally, you claim you're going to be "sheltering" the site from lawsuit attempts when such a thing never happened by registering trademarks based on that very same thing we're supposed to not attract attention from. This makes almost as much sense than a banana which is eating monkeys. Nothing good is ever going to come out of this decision because there's nothing to found a business upon with this site and finally we have absolutely no clue about who the hell you are.<br/><br/>Seriously, why should we hand this site to a total stranger on the Internet? If your previous business ideas are as good than wanting to buy this site, I'm even more reluctant in even letting you get nowhere close to it.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21155" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21155" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21155" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21156"></a>
+<div class="popmenubutton-new-out" id="post-member-21156">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">Ry4</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21156_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-110" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 2 2008, 12:18 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-11" title="Show the link to this post">#11</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Professor Chaos<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 96<br/>
+Joined: 3-April 05<br/>
+From: Louisville, Ky<br/>
+Member No.: 110<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21156" valign="top" width="100%">
+<div class="postcolor" id="post-21156">
+<div class="quotetop">QUOTE(Junkman @ Jan 1 2008, 05:52 PM) <a href="index__showtopic_1729.php.html#entry21155"><img alt="*" border="0" src="style_images/1/post_snapback.gif"/></a></div><div class="quotemain">Hahahaha, you actually want to turn THIS site into a business? Oh my. This has to be the most ridiculous idea I've ever heard in my entire life. Who would actually spend a cent on a community which is mostly based around totally worthless games and a non-existent fanbase?<br/><br/>Let's face it, nobody gives a shit about South Park games anymore. 90% of the games are total shit, the show's audience is slowly waning because people finally realize that South Park episodes nowadays stay fresh and funny for about a week since it's always based on current events that aren't going to be relevant anymore in a few months. The forums have a grand total of 10 posters on it, as well than a few hundred spambot accounts that have yet to be posting a worthless advertisement thread (A few days ago, an account which was registered on February posted such a thread). Even the official South Park forum don't care about games at all, previous threads about games were met with total silence or very little reception.<br/><br/>Finally, you claim you're going to be "sheltering" the site from lawsuit attempts when such a thing never happened by registering trademarks based on that very same thing we're supposed to not attract attention from. This makes almost as much sense than a banana which is eating monkeys. Nothing good is ever going to come out of this decision because there's nothing to found a business upon with this site and finally we have absolutely no clue about who the hell you are.<br/><br/>Seriously, why should we hand this site to a total stranger on the Internet? If your previous business ideas are as good than wanting to buy this site, I'm even more reluctant in even letting you get nowhere close to it.</div><br/><br/>I have no need to argue about with you about this. I've already posted above on some of these things. If you're so down on this community, it's games, and so forth why are you even still involved then? <br/><br/>If you have questions I'd be happy to answer them, but as far as flaming each other, I have no interest.
+<br/><br/><span class="edit">This post has been edited by <b>Ry4</b>: Jan 2 2008, 12:21 AM</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21156" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21156" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21156" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21157"></a>
+<div class="popmenubutton-new-out" id="post-member-21157">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=3" href="../../../2002/forums/index__showuser-3.php.html">Junkman</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21157_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 5" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_5_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_mystery.png" id="pp-entry-gender-img-3" src="../../../../_assets/missing-image.gif"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=3" href="../../../2002/forums/index__showuser-3.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 2 2008, 02:21 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-12" title="Show the link to this post">#12</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post1" valign="top">
+<span class="postdetails">
+<br/><br/>
+Congratulations! You're dead!<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: <span style="color:red">Admins</span><br/>
+Posts: 1,131<br/>
+Joined: 10-August 04<br/>
+From: Canada<br/>
+Member No.: 3<br/>
+<br/>Gender: Male<br/>
+Points: N/A (Staff)<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post1" id="post-main-21157" valign="top" width="100%">
+<div class="postcolor" id="post-21157">
+<div class="quotetop">QUOTE(Ry4 @ Jan 1 2008, 07:18 PM) <a href="index__showtopic_1729.php.html#entry21156"><img alt="*" border="0" src="style_images/1/post_snapback.gif"/></a></div><div class="quotemain">I have no need to argue about with you about this. I've already posted above on some of these things. If you're so down on this community, it's games, and so forth why are you even still involved then? <br/><br/>If you have questions I'd be happy to answer them, but as far as flaming each other, I have no interest.</div><br/>I'm not trying to flame you or anything, I just don't see why this decision would do good to anyone.<br/><br/>Just because I'm involved with this community doesn't mean that I must blindly praise it and everything it has produced. I played almost every single game that is on this site and well, a lot of them are sub-par. There's about 400 games in this site if you count demos, and about 30 of them are actually worthwhile to play, according to our recommended picks. That's even less than 10%.<br/><br/>I'm also still narrowing it all down to this community; if we take these games out of here and put them in the realm of freeware games, things get worse. One of my games, Planet of Cartmans 2, might have got 95% and 96% scores on the reviews of this site, as well than many awards, but any other person playing it outside of this community and the knowledge of its history will barely give it about 60%. Looking back at it about 2 years later, it's really buggy, the level layout is iffy, the graphics are rather mediocre and finally the storyline is awful. It's just considered as being good here because of the overall low quality of the games out there, although there has always been a few select game creators like Beamer, Polygon, Nomad and Stanster just to name a few, who makes actually good games. Still, the signal to noise ratio is high.<br/><br/>I'm just calling things the way I see them; sometimes you must call a spade a spade and accept that not everything went right.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21157" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21157" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21157" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21158"></a>
+<div class="popmenubutton-new-out" id="post-member-21158">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">Ry4</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21158_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-110" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=110" href="../../../shared/refreshed/forums/index__showuser_110.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 2 2008, 02:37 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-13" title="Show the link to this post">#13</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Professor Chaos<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: Members<br/>
+Posts: 96<br/>
+Joined: 3-April 05<br/>
+From: Louisville, Ky<br/>
+Member No.: 110<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21158" valign="top" width="100%">
+<div class="postcolor" id="post-21158">
+<div class="quotetop">QUOTE(Junkman @ Jan 1 2008, 09:21 PM) <a href="index__showtopic_1729.php.html#entry21157"><img alt="*" border="0" src="style_images/1/post_snapback.gif"/></a></div><div class="quotemain">I'm not trying to flame you or anything, I just don't see why this decision would do good to anyone.<br/><br/>Just because I'm involved with this community doesn't mean that I must blindly praise it and everything it has produced. I played almost every single game that is on this site and well, a lot of them are sub-par. There's about 400 games in this site if you count demos, and about 30 of them are actually worthwhile to play, according to our recommended picks. That's even less than 10%.<br/><br/>I'm also still narrowing it all down to this community; if we take these games out of here and put them in the realm of freeware games, things get worse. One of my games, Planet of Cartmans 2, might have got 95% and 96% scores on the reviews of this site, as well than many awards, but any other person playing it outside of this community and the knowledge of its history will barely give it about 60%. Looking back at it about 2 years later, it's really buggy, the level layout is iffy, the graphics are rather mediocre and finally the storyline is awful. It's just considered as being good here because of the overall low quality of the games out there, although there has always been a few select game creators like Beamer, Polygon, Nomad and Stanster just to name a few, who makes actually good games. Still, the signal to noise ratio is high.<br/><br/>I'm just calling things the way I see them; sometimes you must call a spade a spade and accept that not everything went right.</div><br/><br/>Look, do you have some kind of messenger? I think you're confused on my intentions and I'd like to try to clarify some things in a private manner without hijacking this thread. <br/>
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21158" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21158" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21158" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21159"></a>
+<div class="popmenubutton-new-out" id="post-member-21159">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=3" href="../../../2002/forums/index__showuser-3.php.html">Junkman</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21159_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 5" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_5_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_mystery.png" id="pp-entry-gender-img-3" src="../../../../_assets/missing-image.gif"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=3" href="../../../2002/forums/index__showuser-3.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 2 2008, 03:01 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-14" title="Show the link to this post">#14</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post1" valign="top">
+<span class="postdetails">
+<br/><br/>
+Congratulations! You're dead!<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: <span style="color:red">Admins</span><br/>
+Posts: 1,131<br/>
+Joined: 10-August 04<br/>
+From: Canada<br/>
+Member No.: 3<br/>
+<br/>Gender: Male<br/>
+Points: N/A (Staff)<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post1" id="post-main-21159" valign="top" width="100%">
+<div class="postcolor" id="post-21159">
+<div class="quotetop">QUOTE(Ry4 @ Jan 1 2008, 09:37 PM) <a href="index__showtopic_1729.php.html#entry21158"><img alt="*" border="0" src="style_images/1/post_snapback.gif"/></a></div><div class="quotemain">Look, do you have some kind of messenger? I think you're confused on my intentions and I'd like to try to clarify some things in a private manner without hijacking this thread.</div><br/>Yeah sure, I have MSN. I don't use AIM anymore though, besides I lost my password to all the accounts I ever had on it.<br/><br/>My MSN address is s***@hotmail.com. That goes for anyone who want to contact me over anything since I lost access to my previous MSN account due to general stupidity.<br/><br/>Anyway, I've had some clarification over this issue now, and I don't really have any opposition against this anymore. What's there to lose, anyway? This could be fun to see where this little experiment could go.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21159" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21159" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21159" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<table cellspacing="1" class="ipbtable">
+<tr>
+<td class="row2" valign="middle" width="1%">
+<a name="entry21161"></a>
+<div class="popmenubutton-new-out" id="post-member-21161">
+<span class="normalname">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/user-offline.png" src="../../../../_assets/missing-image.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=2" href="../../../2002/forums/index__showuser-2.php.html">Stanster</a></span>
+</div>
+<div class="popupmenu-new" id="post-member-21161_menu" style="display:none;width:230px">
+<div class="popupmenu-item-last">
+<div style="float:right">
+<div class="pp-image-thumb-wrap">
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/pp-blank-thumb.png" height="50" src="../../../../_assets/missing-image.gif" width="50"/>
+</div>
+<div style="margin-top:5px;margin-left:6px;">
+<img alt="Rating: 0" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/rating_0_mini.gif" src="../../../../_assets/missing-image.gif" style="vertical-align:middle"/>
+</div>
+</div>
+<div class="popupmenu-item">
+<img alt="" border="0" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/folder_profile_portal/gender_male.png" id="pp-entry-gender-img-2" src="../../../../_assets/missing-image.gif" style="vertical-align:top"/>
+<a data-original-href="http://www.spgarchives.com/forums/index.php?showuser=2" href="../../../2002/forums/index__showuser-2.php.html">View Member Profile</a>
+</div>
+</div>
+</div>
+</td>
+<td class="row2" valign="middle" width="99%">
+<div style="float: left;">
+<span class="postdetails"> <img alt="post" border="0" src="style_images/1/to_post_off.gif" style="padding-bottom:2px"/> Jan 2 2008, 05:17 AM</span>
+</div>
+<div align="right">
+<span class="postdetails"> Post
+<a href="#broken-15" title="Show the link to this post">#15</a>
+</span>
+</div>
+</td>
+</tr>
+<tr>
+<td class="post2" valign="top">
+<span class="postdetails">
+<br/><br/>
+Supar Stanstar!<br/>
+<img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><img alt="*" border="0" src="style_images/1/pip.gif"/><br/><br/>
+Group: <span style="color:red">Admins</span><br/>
+Posts: 342<br/>
+Joined: 10-August 04<br/>
+From: Texas<br/>
+Member No.: 2<br/>
+<br/>Gender: Male<br/>
+Points: N/A (Staff)<br/>
+<br/>
+</span><br/>
+<img alt="" data-original-src="http://www.spgarchives.com:80/forums/style_images/1/spacer.gif" height="1" src="../../../shared/forums/style_images/1/spacer.gif" width="160" data-spg-found="" /><br/>
+</td>
+<td class="post2" id="post-main-21161" valign="top" width="100%">
+<div class="postcolor" id="post-21161">
+I don't doubt your motives or your capabilities, Ry4, as I know that if anybody in the community could make this a business, it'd be you - I'm just worried that this won't be a good investment, simply because as Junkman has already said, this community is just a group of amateur game creators making games (of questionable legality) about a moderately successful television show. My concern is that you're going to find <i>yourself</i> in a lot of financial trouble if, on the off-chance, something goes wrong and lawsuits start flying around, since the entire premise of the company would be based on - in the eyes of the copyright holders - infringing upon other people's copyrights.<br/><br/>A lot of games - some of mine, Junkman's, Polygon's, and Beamer's included - contain material from outside sources excluding South Park. We shouldn't be patrolling those games around, and I doubt very much if Polygon would be willing to dig up the source file to his old games to remove copyrighted songs. I certainly know I've long since lost the source files to all of my old games. It's not such an issue now with newer games, as we're all trying to make all of our own assets, but still, I'd much rather that we not open anyone up - yourself included - to unwelcome attention from lawyers. I know that you'd be protecting <i>us,</i> but what would your response be if someone sent a cease and desist?<br/><br/>Like I said, I have no problems with the idea nor your participation in it, I'm just worried that you might overextend yourself and end up going through a lot of undue difficulty.
+</div>
+</td>
+</tr>
+<tr>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="text-align:left"><a data-original-href="javascript:scroll(0,0);" href="#broken-action"><img alt="Go to the top of the page" border="0" src="style_images/1/p_up.gif"/></a></div>
+</td>
+<td class="formbuttonrow" nowrap="nowrap">
+<div style="float: left;">
+ 
+</div>
+<div align="right">
+<a href="#" title="Toggle multiquote addition"><img alt="+" name="mad_21161" src="style_images/1/p_mq_add.gif"/></a><a data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=19&amp;t=1729&amp;qpid=21161" href="#broken-forums-index-php-act-post-code-02-f-19-t-1729-qpid-21161" title="Reply directly to this post"><img alt="Quote Post" border="0" src="style_images/1/p_quote.gif"/></a>
+</div>
+</td>
+</tr><tr>
+<td class="catend" colspan="2">
+</td>
+</tr>
+</table>
+<div class="barc">
+<div style="float: right; padding: 5px 5px 0 0;"><a href="#broken-next-oldest" style="text-decoration:none">« Next Oldest</a>
+· <a href="../../../2002/forums/index__act-SF_f-19.php.html" data-original-href="../../spgarchives/_pool/refreshed/forums/index__showforum_19_prune_day_100_sort_by_Z_A_s.php.html" style="font-weight: bold;text-decoration:none">Classic Threads</a>
+· <a href="#broken-next-newest" style="text-decoration:none">Next Newest »</a></div>
+<div>
+<form action="#broken-forums-index-php" data-original-href="http://www.spgarchives.com/forums/index.php" method="post" name="search">
+<input name="forums" type="hidden" value="19"/>
+<input name="topic" type="hidden" value="1729"/>
+<input name="act" type="hidden" value="Search"/>
+<input name="CODE" type="hidden" value="searchtopic"/>
+<input class="searchinput" name="keywords" size="25" type="text" value="Enter Keywords"/> 
+<input class="button" type="submit" value="Search Topic"/>
+</form>
+</div>
+</div>
+</div>
+<br/>
+<table cellspacing="0" class="ipbtable">
+<tr>
+<td nowrap="nowrap" style="padding-left:0px" valign="middle" width="30%"><div>
+<span class="pagelink" id="page-jump">2 Pages <img alt="V" border="0" src="style_images/1/menu_action_down.gif" title="Open Menu"/></span> 
+ <span class="pagecurrent">1</span> <span class="pagelink"><a href="index__showtopic_1729_st_15.php.html" title="2">2</a></span> <span class="pagelink"><a href="index__showtopic_1729_st_15.php.html" title="Next page">&gt;</a></span>
+</div></td>
+<td align="right" class="nopad" style="padding:5px 0px 5px 0px" width="70%"><img alt="Closed Topic" border="0" src="style_images/1/t_closed.gif"/><a data-original-href="http://www.spgarchives.com/forums/index.php?act=post&amp;do=new_post&amp;f=19" href="#broken-forums-index-php-act-post-do-new-post-f-19" title="Start a new topic"><img alt="Start new topic" border="0" src="style_images/1/t_new.gif"/></a></td>
+</tr>
+</table>
+<div class="borderwrap" style="padding-bottom:1px;">
+<div class="formsubtitle" style="padding: 4px;">1 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+<div class="row1" style="padding: 4px;">0 Members: </div>
+</div>
+<br/>
+<div class="borderwrap">
+<div class="row2" style="padding: 5px;">
+<div align="right"><form action="#broken-forums-index-php-act-sf" data-original-href="http://www.spgarchives.com/forums/index.php?act=SF" method="get" name="jumpmenu">
+<input name="act" type="hidden" value="SF"/>
+<input name="s" type="hidden" value=""/>
+<select class="dropdown" name="f">
+<optgroup label="Site Jump">
+<option value="sj_home">Forum Home</option>
+<option value="sj_search">Search</option>
+<option value="sj_help">Help</option>
+</optgroup>
+<optgroup label="Forum Jump"><option value="20">From the main site</option>
+<option value="12">  |-- Forum Info and News</option>
+<option value="2">  |-- News</option>
+<option value="3">  |-- Reviews</option>
+<option value="4">  |-- Previews</option>
+<option value="21">General</option>
+<option value="5">  |-- General SPG</option>
+<option value="7">  |-- Announcements</option>
+<option value="8">  |-- Offtopic</option>
+<option value="13">  |-- Game Making</option>
+<option value="6">  |-- Hints, Help and Cheats</option>
+<option value="16">  |-- SPGtv</option>
+<option value="17">  |-- South Park Game Making Contest</option>
+<option value="9">  |-- South Park TV show</option>
+<option value="10">  |-- Non-SP Gaming</option>
+<option selected="selected" value="19">  |-- Classic Threads</option>
+</optgroup>
+</select> <input class="button" type="submit" value="Go"/></form></div>
+</div>
+</div>
+<br/>
+<div id="topicoptionsjs">
+<a name="topicdisplay"></a>
+<div class="borderwrap">
+<div class="bar" style="padding: 5px;text-align:center">
+<strong>Display Mode:</strong> <strong><em><a href="#broken-standard">Standard</a></em></strong> ·
+<a href="#broken-switch-to-linear">Switch to: Linear+</a> ·
+<a href="#broken-switch-to-outline">Switch to: Outline</a>
+</div>
+</div>
+<br/>
+<a name="topicoptions"></a>
+<div class="borderwrap">
+<div class="bar" style="padding: 5px;text-align:center">
+<a data-original-href="http://www.spgarchives.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=topic&amp;tid=1729" href="#broken-forums-index-php-act-usercp-code-start-subs-method-topic-tid-1729">Track this topic</a> ·
+<a data-original-href="http://www.spgarchives.com/forums/index.php?act=Forward&amp;f=19&amp;t=1729" href="#broken-forums-index-php-act-forward-f-19-t-1729">Email this topic</a> ·
+<a href="#broken-print-this-topic">Print this topic</a> ·
+<a data-original-href="http://www.spgarchives.com/forums/index.php?act=usercp&amp;CODE=start_subs&amp;method=forum&amp;fid=19" href="#broken-forums-index-php-act-usercp-code-start-subs-method-forum-fid-19">Subscribe to this forum</a>
+</div>
+</div>
+<br/>
+</div>
+<img alt="" border="0" data-original-src="http://www.spgarchives.com/forums/index.php?act=task" height="1" src="../../../../_assets/missing-image.gif" width="1"/>
+<table cellspacing="0" id="gfooter">
+<tr>
+<td width="45%"> </td>
+<td align="center" nowrap="nowrap" width="10%"><a href="#broken-lo-fi-version"><b>Lo-Fi Version</b></a></td>
+<td align="right" nowrap="nowrap" width="45%">Time is now: 18th April 2008 - 05:03 AM</td>
+</tr>
+</table>
+<div align="center" class="copyright">
+Powered By <a data-original-href="http://www.invisionboard.com" href="#external-www-invisionboard-com" style="text-decoration:none">IP.Board</a>
+2.3.1 © 2008  <a data-original-href="http://www.invisionpower.com" href="#external-www-invisionpower-com" style="text-decoration:none">IPS, Inc</a>.
+</div>
+</div>
+</body>
+</html>

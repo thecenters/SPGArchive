@@ -1,0 +1,747 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../archive-page.js"></script>
+<title>SPG Forums -> Small Computer Problem</title>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<style type='text/css'>
+/* FIX IE6 Scrollbars bug - Leave this in! */
+/* FIX IE6 Scrollbars bug - Leave this in! */
+html { overflow-x: auto; }
+/* Body entry, change forum page background colour, default font, font size, etc. Leave text-align:center to center board content
+#ipwrapper will set text-align back to left for the forum. Any other tables / divs you use must use text-align:left to re-align
+the content properly. This is a work around to a known Internet Explorer bug */
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #000; margin:0px;padding:0px;background-color:#FFF; text-align:center }
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #000; }
+/* MAIN WRAPPER: Adjust forum width here. Leave margins alone to auto-center content */
+#ipbwrapper { text-align:left; width:95%; margin-left:auto;margin-right:auto }
+a:link, a:visited, a:active { text-decoration: underline; color: #000 }
+a:hover { color: #465584; text-decoration:underline }
+fieldset.search { padding:6px; line-height:150% }
+label      { cursor:pointer; }
+form       { display:inline; }
+img        { vertical-align:middle; border:0px }
+img.attach { border:2px outset #EEF2F7;padding:2px }
+.googleroot  { padding:6px; line-height:130% }
+.googlechild { padding:6px; margin-left:30px; line-height:130% }
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size:11px; color: #3A4F6C; }
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size:14px; font-weight:bold; color:#00D; }
+.googlepagelinks { font-size:1.1em; letter-spacing:1px }
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size:10px; color:#434951 }
+li.helprow { padding:0px; margin:0px 0px 10px 0px }
+ul#help    { padding:0px 0px 0px 15px }
+option.cat { font-weight:bold; }
+option.sub { font-weight:bold;color:#555 }
+.caldate   { text-align:right;font-weight:bold;font-size:11px;color:#777;background-color:#DFE6EF;padding:4px;margin:0px }
+.warngood { color:green }
+.warnbad  { color:red }
+#padandcenter { margin-left:auto;margin-right:auto;text-align:center;padding:14px 0px 14px 0px }
+#profilename { font-size:28px; font-weight:bold; }
+#calendarname { font-size:22px; font-weight:bold; }
+#photowrap { padding:6px; }
+#phototitle { font-size:24px; border-bottom:1px solid black }
+#photoimg   { text-align:center; margin-top:15px }
+#ucpmenu    { line-height:150%;width:22%; border:1px solid #345487;background-color: #F5F9FD }
+#ucpmenu p  { padding:2px 5px 6px 9px;margin:0px; }
+#ucpcontent { background-color: #F5F9FD; border:1px solid #345487;line-height:150%; width:auto }
+#ucpcontent p  { padding:10px;margin:0px; }
+#ipsbanner { position:absolute;top:1px;right:5%; }
+#logostrip { border:1px solid #345487;background-color: #3860BB;background-image:url(../../forum/more-topics/forums/style_images/1/tile_back.gif);padding:0px;margin:0px; }
+#submenu   { border:1px solid #BCD0ED;background-color: #DFE6EF;font-size:10px;margin:3px 0px 3px 0px;color:#3A4F6C;font-weight:bold;}
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #3A4F6C; }
+#userlinks { border:1px solid #C2CFDF; background-color: #F0F5FA }
+#navstrip  { font-weight:bold;padding:6px 0px 6px 0px; }
+.activeuserstrip { background-color:#BCD0ED; padding:6px }
+/* Form stuff (post / profile / etc) */
+.pformstrip { background-color: #D1DCEB; color:#3A4F6C;font-weight:bold;padding:7px;margin-top:1px }
+.pformleft  { background-color: #F5F9FD; padding:6px; margin-top:1px;width:25%; border-top:1px solid #C2CFDF; border-right:1px solid #C2CFDF; }
+.pformleftw { background-color: #F5F9FD; padding:6px; margin-top:1px;width:40%; border-top:1px solid #C2CFDF; border-right:1px solid #C2CFDF; }
+.pformright { background-color: #F5F9FD; padding:6px; margin-top:1px;border-top:1px solid #C2CFDF; }
+/* Topic View elements */
+.signature   { font-size: 10px; color: #339; line-height:150% }
+.postdetails { font-size: 10px }
+.postcolor   { font-size: 12px; line-height: 160% }
+.normalname { font-size: 12px; font-weight: bold; color: #003 }
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+.unreg { font-size: 11px; font-weight: bold; color: #900 }
+.post1 { background-color: #F5F9FD }
+.post2 { background-color: #EEF2F7 }
+.postlinksbar { background-color:#D1DCEB;padding:7px;margin-top:1px;font-size:10px; background-image: url(../../forum/more-topics/forums/style_images/1/tile_sub.gif) }
+/* Common elements */
+.row1 { background-color: #F5F9FD }
+.row2 { background-color: #DFE6EF }
+.row3 { background-color: #EEF2F7 }
+.row4 { background-color: #E4EAF2 }
+.darkrow1 { background-color: #C2CFDF; color:#4C77B6; }
+.darkrow2 { background-color: #BCD0ED; color:#3A4F6C; }
+.darkrow3 { background-color: #D1DCEB; color:#3A4F6C; }
+.hlight { background-color: #DFE6EF }
+.dlight { background-color: #EEF2F7 }
+.titlemedium { font-weight:bold; color:#3A4F6C; padding:7px; margin:0px; background-image: url(../../forum/more-topics/forums/style_images/1/tile_sub.gif) }
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active  { text-decoration: underline; color: #3A4F6C }
+/* Main table top (dark blue gradient by default) */
+.maintitle { vertical-align:middle;font-weight:bold; color:#FFF; padding:8px 0px 8px 5px; background-image: url(../../forum/more-topics/forums/style_images/1/tile_back.gif) }
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none; color: #FFF }
+.maintitle a:hover { text-decoration: underline }
+/* tableborders gives the white column / row lines effect */
+.plainborder { border:1px solid #345487;background-color:#F5F9FD }
+.tableborder { border:1px solid #345487;background-color:#FFF; padding:0; margin:0 }
+.tablefill   { border:1px solid #345487;background-color:#F5F9FD;padding:6px;  }
+.tablepad    { background-color:#F5F9FD;padding:6px }
+.tablebasic  { width:100%; padding:0px 0px 0px 0px; margin:0px; border:0px }
+.wrapmini    { float:left;line-height:1.5em;width:25% }
+.pagelinks   { float:left;line-height:1.2em;width:35% }
+.desc { font-size:10px; color:#434951 }
+.edit { font-size: 9px }
+.searchlite { font-weight:bold; color:#F00; background-color:#FF0 }
+#QUOTE { white-space:normal; font-family: Verdana, Arial; font-size: 11px; color: #465584; background-color: #FAFCFE; border: 1px solid #000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+#CODE  { white-space:normal; font-family: Courier, Courier New, Verdana, Arial;  font-size: 11px; color: #465584; background-color: #FAFCFE; border: 1px solid #000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 9px; line-height: 12px }
+.codebuttons  { font-size: 10px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+.forminput, .textinput, .radiobutton, .checkbox  { font-size: 11px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+.thin { padding:6px 0px 6px 0px;line-height:140%;margin:2px 0px 2px 0px;border-top:1px solid #FFF;border-bottom:1px solid #FFF }
+.purple { color:purple;font-weight:bold }
+.red    { color:red;font-weight:bold }
+.green  { color:green;font-weight:bold }
+.blue   { color:blue;font-weight:bold }
+.orange { color:#F90;font-weight:bold }
+</style>
+</head>
+<body>
+<div id="spg-archive-notice">Archived copy of spgarchives.com, 2002. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<div id="ipbwrapper">
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('#broken-index-php-act-buddy-s','BrowserBuddy','width=250,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop(cw,ch)  { window.open('index__act-chat_pop-1.php.html','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+//-->
+</script>
+<!--IBF.BANNER-->
+<div align="center" id='logostrip'>
+<a href='index.php.html' title='Board Home'><img src="../../forum/more-topics/forums/style_images/1/logo4.gif" data-spg-found="" data-original-src="style_images/1/logo4.gif" alt='Powered by Invision Power Board' border="0" align="center" /></a>
+</div>
+<!-- IE6/Win TABLE FIX -->
+<table  width="100%" cellspacing="6" id="submenu">
+<tr>
+<td><a href='../index.html'>Site Home</a><!--IBF.RULES--></td>
+<td align="right">
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_help.gif" data-original-src="style_images/1/atb_help.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-Help.php.html'>Help</a>
+&nbsp; &nbsp;&nbsp;<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_search.gif" data-original-src="style_images/1/atb_search.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href="#broken-index-act-search-f-8-php" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Search&amp;f=8">Search</a>
+&nbsp; &nbsp;&nbsp;<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_members.gif" data-original-src="style_images/1/atb_members.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-Members.php.html'>Members</a>
+&nbsp; &nbsp;&nbsp;<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_calendar.gif" data-original-src="style_images/1/atb_calendar.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-calendar.php.html'>Calendar</a>
+<!--IBF.CHATLINK-->
+<!--IBF.TSLLINK-->
+</td>
+</tr>
+</table>
+<table width="100%" id="userlinks" cellspacing="6">
+<tr>
+<td>Welcome Guest ( <a href="#broken-index-act-login-code-00-php-html" data-original-href="index__act-Login_CODE-00.php.html">Log In</a> | <a href="#broken-index-act-reg-code-00-php-html" data-original-href="index__act-Reg_CODE-00.php.html">Register</a> )</td>
+<td align='right'><a href="#broken-www-spgarchives-com-forums-index-php-act-reg-code-reval" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Reg&amp;CODE=reval">Resend Validation Email</a></td>
+</tr>
+</table>
+<br />
+<div id='navstrip' align='left'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/nav.gif" data-original-src="style_images/1/nav.gif" border='0'  alt='&gt;' data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-idx.php.html'>SPG Forums</a>&nbsp;-&gt;&nbsp;<a href="#broken-www-spgarchives-com-forums-index-php-act-sc-c-4" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=SC&amp;c=4">Off-topic</a>&nbsp;-&gt;&nbsp;<a href='index__showforum-8.php.html'>Offtopic</a></div>
+<br />
+<script language='javascript' type='text/javascript'>
+    <!--
+    
+    function link_to_post(pid)
+    {
+    	temp = prompt( "Manually copy the direct link to this post below to store the link in your computer's clipboard", "http://www.spgarchives.com/forums/index.php?showtopic=48&view=findpost&p=" + pid );
+    	return false;
+    }
+    
+    function delete_post(theURL) {
+       if (confirm('Are you sure you want to delete this message?')) {
+          window.location.href="#broken-spgarchives-2002-theurl" data-original-href="theURL;"
+       }
+       else {
+          alert ('Ok, no action has been taken');
+       } 
+    }
+    
+    function PopUp(url, name, width,height,center,resize,scroll,posleft,postop) {
+    if (posleft != 0) { x = posleft }
+    if (postop  != 0) { y = postop  }
+
+    if (!scroll) { scroll = 1 }
+    if (!resize) { resize = 1 }
+
+    if ((parseInt (navigator.appVersion) >= 4 ) && (center)) {
+      X = (screen.width  - width ) / 2;
+      Y = (screen.height - height) / 2;
+    }
+    if (scroll != 0) { scroll = 1 }
+
+    var Win = window.open( url, name, 'width='+width+',height='+height+',top='+Y+',left='+X+',resizable='+resize+',scrollbars='+scroll+',location=no,directories=no,status=no,menubar=no,toolbar=no');
+	}
+	
+	function ShowHide(id1, id2) {
+	  if (id1 != '') expMenu(id1);
+	  if (id2 != '') expMenu(id2);
+	}
+	
+	function expMenu(id) {
+	  var itm = null;
+	  if (document.getElementById) {
+		itm = document.getElementById(id);
+	  } else if (document.all){
+		itm = document.all[id];
+	  } else if (document.layers){
+		itm = document.layers[id];
+	  }
+	
+	  if (!itm) {
+	   // do nothing
+	  }
+	  else if (itm.style) {
+		if (itm.style.display == "none") { itm.style.display = ""; }
+		else { itm.style.display = "none"; }
+	  }
+	  else { itm.visibility = "show"; }
+	}
+    //-->
+    </script>
+<a name='top'></a>
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align='left' width="20%" nowrap="nowrap">&nbsp;</td>
+<td align='right' width="80%"><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-8-t-48" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=8&amp;t=48"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/t_reply.gif" data-original-src="style_images/1/t_reply.gif" border='0'  alt='Reply to this topic' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-index-act-post-code-00-f-8-php" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=00&amp;f=8" title='Start a new topic'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/t_new.gif" data-original-src="style_images/1/t_new.gif" border='0'  alt='Start new topic' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-10-f-8" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=10&amp;f=8"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/t_poll.gif" data-original-src="style_images/1/t_poll.gif" border='0'  alt='Start Poll' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+</tr>
+</table>
+<br />
+<div class="tableborder">
+<div class='maintitle'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/nav_m.gif" data-original-src="style_images/1/nav_m.gif" border='0'  alt='&gt;' width='8' height='8' data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<b>Small Computer Problem</b>, Little help, please?</div>
+<!--{IBF.POLL}-->
+<div align='right' class='postlinksbar'>
+<strong><!--{IBF.START_NEW_POLL}--><a href="#broken-www-spgarchives-com-forums-index-php-act-track-f-8-t-48" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Track&amp;f=8&amp;t=48">Track this topic</a> |
+<a href="#broken-www-spgarchives-com-forums-index-php-act-forward-f-8-t-48" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Forward&amp;f=8&amp;t=48">Email this topic</a> |
+<a href="#broken-www-spgarchives-com-forums-index-php-act-print-client-printer-f-8-t-48" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Print&amp;client=printer&amp;f=8&amp;t=48">Print this topic</a></strong>
+</div>
+<!--Begin Msg Number 244-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry244'></a><span class='normalname'><a href='index__showuser-4.php.html'>Beamer</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/icon14.gif" data-original-src="style_images/1/icon14.gif" alt='' data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;&nbsp;<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(244); return false;" style="text-decoration:underline">Posted:</a></b> Sep 5 2004, 04:36 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-244" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=244"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post2'>
+<span class='postdetails'><br /><br />
+Admin<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 134<br />
+Member No.: 4<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post2'>
+<!-- THE POST 244 -->
+<div class='postcolor'> A month or so ago, my computer stopped displaying information in Windows Explorer. Basically... when I right-click and select &quot;View as web page&quot;, the sidebar on the left DOES come up, but it doesn&#39;t list any properties when I select an object. Even worse, when I click my Windows folder - it doesn&#39;t display that &quot;Click here to view contents&quot; bit on the left of the screen, and I can&#39;t get into my Windows folder now&#33;<br /><br />Does anyone know how to get the side-bar to list object properties again in Windows 98, Second Edition? I have no idea why it&#39;s stopped doing it, but I&#39;d greatly appreciate it if anyone could help me out here.  </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-4-php-html" data-original-href="index__act-Msg_CODE-04_MID-4.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-index-act-mail-code-00-mid-4-php-html" data-original-href="index__act-Mail_CODE-00_MID-4.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="../../../beamer-games-online/2004/index.html" target='_blank'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_www.gif" data-original-src="style_images/1/p_www.gif" border='0'  alt='Users Website' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=4','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=MSN&amp;MID=4','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_msn.gif" data-original-src="style_images/1/p_msn.gif" border='0' alt='MSN' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 248-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry248'></a><span class='normalname'><a href='index__showuser-7.php.html'>Wormmaster</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(248); return false;" style="text-decoration:underline">Posted:</a></b> Sep 5 2004, 07:18 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-248" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=248"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post1'>
+<span class='postdetails'><br /><br />
+Professor Chaos<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 72<br />
+Member No.: 7<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post1'>
+<!-- THE POST 248 -->
+<div class='postcolor'> Hmmm... That&#39;s pretty hard question, as good as I am with computers. Let me think... It happens to me very often, but fixes up when I reset.  :huh: I don&#39;t know the shit about the problem you&#39;re having, sorry.  </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-7-php-html" data-original-href="index__act-Msg_CODE-04_MID-7.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-7" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=7"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="../../../wormmasters-chamber/2004-2005/index.htm" data-original-href="#external-www.freewebs.com" data-original-href="http://www.freewebs.com/wormie_eng" target='_blank' data-spg-linked=""><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_www.gif" data-original-src="style_images/1/p_www.gif" border='0'  alt='Users Website' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=7','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=MSN&amp;MID=7','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_msn.gif" data-original-src="style_images/1/p_msn.gif" border='0' alt='MSN' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 252-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry252'></a><span class='normalname'><a href='index__showuser-8.php.html'>Lord Prism</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(252); return false;" style="text-decoration:underline">Posted:</a></b> Sep 5 2004, 07:42 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-252" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=252"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post2'>
+<span class='postdetails'><br /><br />
+Professor Chaos<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Moderators<br />
+Posts: 63<br />
+Member No.: 8<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post2'>
+<!-- THE POST 252 -->
+<div class='postcolor'> It&#39;s just a left side bar problem.  I&#39;ve never had that happen.  It may just that you need to look through the folder options thing in control panel.<br /><br /><br />You might need to look at the windows help program if there&#39;s nothign obviously wrong.  </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-8-php-html" data-original-href="index__act-Msg_CODE-04_MID-8.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-index-act-mail-code-00-mid-8-php" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=8"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 253-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry253'></a><span class='normalname'><a href='index__showuser-19.php.html'>Brandon</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(253); return false;" style="text-decoration:underline">Posted:</a></b> Sep 6 2004, 05:28 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-253" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=253"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post1'>
+<span class='postdetails'><br /><br />
+Mutant Turkey<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 14<br />
+Member No.: 19<br />
+Joined: 30-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post1'>
+<!-- THE POST 253 -->
+<div class='postcolor'> Windows 98 did this to me a lot when I had 98.  With XP I never have this problem.  The way I fixed this problem (if I remember correctly) was go into my computer and click Tools... Folder Options.   Then you can click to Restore Defaults I think and then that will bring the sidebar up.  Let me know if that works, its been a while since I&#39;ve had to do it (since I&#39;m on XP now).  </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-msg-code-04-mid-19" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=04&amp;MID=19"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="../../../brandons-south-park-games/other-copies/restored-front-page-2004/index.html" data-original-href="#external-www.bspgames.com" data-original-href="http://www.bspgames.com/main.shtml" target='_blank' data-spg-linked=""><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_www.gif" data-original-src="style_images/1/p_www.gif" border='0'  alt='Users Website' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=19','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 255-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry255'></a><span class='normalname'><a href='index__showuser-4.php.html'>Beamer</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(255); return false;" style="text-decoration:underline">Posted:</a></b> Sep 8 2004, 06:31 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-255" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=255"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post2'>
+<span class='postdetails'><br /><br />
+Admin<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 134<br />
+Member No.: 4<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post2'>
+<!-- THE POST 255 -->
+<div class='postcolor'> I&#39;ve tried everything suggested so far, nothing has worked yet.  :(   </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-4-php-html" data-original-href="index__act-Msg_CODE-04_MID-4.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-index-act-mail-code-00-mid-4-php-html" data-original-href="index__act-Mail_CODE-00_MID-4.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="../../../beamer-games-online/2004/index.html" target='_blank'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_www.gif" data-original-src="style_images/1/p_www.gif" border='0'  alt='Users Website' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=4','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=MSN&amp;MID=4','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_msn.gif" data-original-src="style_images/1/p_msn.gif" border='0' alt='MSN' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 257-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry257'></a><span class='normalname'><a href='index__showuser-8.php.html'>Lord Prism</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(257); return false;" style="text-decoration:underline">Posted:</a></b> Sep 8 2004, 10:15 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-257" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=257"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post1'>
+<span class='postdetails'><br /><br />
+Professor Chaos<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Moderators<br />
+Posts: 63<br />
+Member No.: 8<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post1'>
+<!-- THE POST 257 -->
+<div class='postcolor'> goto microsoft.com  </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-8-php-html" data-original-href="index__act-Msg_CODE-04_MID-8.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-index-act-mail-code-00-mid-8-php" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=8"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 259-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry259'></a><span class='normalname'><a href='index__showuser-3.php.html'>Junkman</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(259); return false;" style="text-decoration:underline">Posted:</a></b> Sep 9 2004, 01:28 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-259" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=259"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post2'>
+<span class='postdetails'><br /><br />
+Admin<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 72<br />
+Member No.: 3<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post2'>
+<!-- THE POST 259 -->
+<div class='postcolor'> Having been clear of Windows 98 since 2 years already, I unfortunately don&#39;t remember the exact location of the option that toggle the sidebar, although I guess it&#39;s somewhere within the &quot;My Computer&quot; options. Maybe I could be of some assistance whenever I&#39;ll do manage to see you online on AIM.<br /><br />Have you also scanned your computer for spyware? Windows 98 isn&#39;t quite the most secure GUI that you can use and it&#39;s likely that by using IE, you&#39;ve placed some spyware that managed to entirely disable some of Windows&#39; features. This is certainly not impossible, I&#39;ve once seen a computer that was so infected with spyware that it couldn&#39;t boot up IE anymore. You should download the latest version of Ad-Aware, update it with it&#39;s latest definition files (you can do that within the program itself) and run a full system scan. After that, try going through the solution Brandon pointed out again, maybe it could work this time.<br /><br />For the record, Ad-Aware can be downloaded here:<br /><br /><a href="#external-www-lavasoftusa-com" data-original-href="#external-www.lavasoftusa.com" data-original-href="http://www.lavasoftusa.com" target='_blank'>http://www.lavasoftusa.com</a><br /><br />Another nice thing to remember in order to avoid spyware is to get a more secure browser. Mozilla is pretty nice when it comes to this, so does it&#39;s faster and smaller counterpart, Mozilla Firefox.<br /><br /><a href="#external-www-mozilla-org" data-original-href="#external-www.mozilla.org" data-original-href="http://www.mozilla.org" target='_blank'>http://www.mozilla.org</a>  </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-3-php-html" data-original-href="index__act-Msg_CODE-04_MID-3.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-index-act-mail-code-00-mid-3-php-html" data-original-href="index__act-Mail_CODE-00_MID-3.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#external-junkman-vze-com" data-original-href="#external-junkman.vze.com" data-original-href="http://junkman.vze.com" target='_blank'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_www.gif" data-original-src="style_images/1/p_www.gif" border='0'  alt='Users Website' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=3','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=YAHOO&amp;MID=3','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_yim.gif" data-original-src="style_images/1/p_yim.gif" border='0' alt='Yahoo' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=MSN&amp;MID=3','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_msn.gif" data-original-src="style_images/1/p_msn.gif" border='0' alt='MSN' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 567-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry567'></a><span class='normalname'><a href='index__showuser-4.php.html'>Beamer</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(567); return false;" style="text-decoration:underline">Posted:</a></b> Oct 5 2004, 06:36 AM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-567" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=567"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post1'>
+<span class='postdetails'><br /><br />
+Admin<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Admins<br />
+Posts: 134<br />
+Member No.: 4<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post1'>
+<!-- THE POST 567 -->
+<div class='postcolor'> Hmmm... this is weird. Today, just about half an hour ago, I noticed it was working again. I have no idea why, either... then again, I have no idea why it went away in the first place.  :unsure: <br /><br />Oh well, thanks to everyone who tried to help, anyway.  :)   </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-4-php-html" data-original-href="index__act-Msg_CODE-04_MID-4.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-index-act-mail-code-00-mid-4-php-html" data-original-href="index__act-Mail_CODE-00_MID-4.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="../../../beamer-games-online/2004/index.html" target='_blank'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_www.gif" data-original-src="style_images/1/p_www.gif" border='0'  alt='Users Website' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=4','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=MSN&amp;MID=4','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_msn.gif" data-original-src="style_images/1/p_msn.gif" border='0' alt='MSN' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--Begin Msg Number 569-->
+<table width='100%' border='0' cellspacing='1' cellpadding='3'>
+<tr>
+<td valign='middle' class='row4' width="1%"><a name='entry569'></a><span class='normalname'><a href='index__showuser-7.php.html'>Wormmaster</a></span></td>
+<td class='row4' valign='top' width="99%">
+<!-- POSTED DATE DIV -->
+<div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(569); return false;" style="text-decoration:underline">Posted:</a></b> Oct 5 2004, 04:53 PM</span>
+</div>
+<!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+<div align='right'>
+<a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-06-f-8-t-48-p-569" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=06&amp;f=8&amp;t=48&amp;p=569"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_quote.gif" data-original-src="style_images/1/p_quote.gif" border='0'  alt='Quote Post' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+<tr>
+<td valign='top' class='post2'>
+<span class='postdetails'><br /><br />
+Professor Chaos<br />
+<img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><br /><br />
+Group: Members<br />
+Posts: 72<br />
+Member No.: 7<br />
+Joined: 10-August 04<br /><br />
+</span><br />
+<!--$ author[field_1]-->
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/spacer.gif" data-original-src="style_images/1/spacer.gif" alt='' width='160' height='1' data-spg-stock="" title="Standard picture from the same forum software" /><br />
+</td>
+<td width='100%' valign='top' class='post2'>
+<!-- THE POST 569 -->
+<div class='postcolor'> Good. I was just tired of thinking that problem sitting right in front of computer without any sleep. *looks over himself and notices that he&#39;s covered in spider&#39;s web* Great. :lol:<br /><br /><br /><br />P.S. The thing was joke, damn it.  </div>
+<!-- THE POST -->
+</td>
+</tr>
+<tr>
+<td class='darkrow3' align='left'><b></b></td>
+<td class='darkrow3' nowrap="nowrap" align='left'>
+<!-- PM / EMAIL / WWW / MSGR -->
+<div align='left' class='darkrow3' style='float:left;width:auto'>
+<a href="#broken-index-act-msg-code-04-mid-7-php-html" data-original-href="index__act-Msg_CODE-04_MID-7.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_pm.gif" data-original-src="style_images/1/p_pm.gif" border='0'  alt='PM' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-7" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=7"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="../../../wormmasters-chamber/2004-2005/index.htm" data-original-href="#external-www.freewebs.com" data-original-href="http://www.freewebs.com/wormie_eng" target='_blank' data-spg-linked=""><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_www.gif" data-original-src="style_images/1/p_www.gif" border='0'  alt='Users Website' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=7','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=MSN&amp;MID=7','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_msn.gif" data-original-src="style_images/1/p_msn.gif" border='0' alt='MSN' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+<!-- REPORT / UP -->
+<div align='right'>
+<a href='javascript:scroll(0,0);'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_up.gif" data-original-src="style_images/1/p_up.gif" alt='Top' border='0' data-spg-stock="" title="Standard picture from the same forum software" /></a>
+</div>
+</td>
+</tr>
+</table>
+<div class='darkrow1' style='height:5px'><!-- --></div>
+<!--IBF.TOPIC_ACTIVE-->
+<div class="activeuserstrip" align="center">&laquo; <a href="#broken-page" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=48&amp;view=old">Next Oldest</a> &#0124; <strong><a href='index__showforum-8.php.html'>Offtopic</a></strong> &#0124; <a href="#broken-page" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showtopic=48&amp;view=new">Next Newest</a> &raquo;</div>
+</div>
+<br />
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align='left' width="20%" nowrap="nowrap"><a href="javascript:ShowHide('topic_open','topic_closed')" title="Open Topic Options"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/t_options.gif" data-original-src="style_images/1/t_options.gif" border='0'  alt='Topic Options' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td align='right' width="80%"><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-02-f-8-t-48" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=02&amp;f=8&amp;t=48"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/t_reply.gif" data-original-src="style_images/1/t_reply.gif" border='0'  alt='Reply to this topic' data-spg-stock="" title="Standard picture from the same forum software" /></a><!--IBF.QUICK_REPLY_CLOSED--><a href="#broken-index-act-post-code-00-f-8-php" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=00&amp;f=8" title='Start a new topic'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/t_new.gif" data-original-src="style_images/1/t_new.gif" border='0'  alt='Start new topic' data-spg-stock="" title="Standard picture from the same forum software" /></a><a href="#broken-www-spgarchives-com-forums-index-php-act-post-code-10-f-8" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Post&amp;CODE=10&amp;f=8"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/t_poll.gif" data-original-src="style_images/1/t_poll.gif" border='0'  alt='Start Poll' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+</tr>
+</table>
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id='topic_open' style='display:none;z-index:2;'>
+<div class="tableborder">
+<div class='maintitle'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/nav_m.gif" data-original-src="style_images/1/nav_m.gif" border='0'  alt='&gt;' width='8' height='8' data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href="javascript:ShowHide('topic_open','topic_closed')">Close Topic Options</a></div>
+<div class='tablepad'>
+<b><a href="#broken-www-spgarchives-com-forums-index-php-act-track-f-8-t-48" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Track&amp;f=8&amp;t=48">Track this topic</a></b>
+<br />
+<span class='desc'>Receive email notification when a reply has been made to this topic and you are not active on the board.</span>
+<br /><br />
+<b><a href="#broken-www-spgarchives-com-forums-index-php-act-track-f-8-type-forum" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Track&amp;f=8&amp;type=forum">Subscribe to this forum</a></b>
+<br />
+<span class='desc'>Receive email notification when a new topic is posted in this forum and you are not active on the board.</span>
+<br /><br />
+<b><a href="#broken-www-spgarchives-com-forums-index-php-act-print-client-choose-f-8-t-48" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Print&amp;client=choose&amp;f=8&amp;t=48">Download / Print this Topic</a></b>
+<br />
+<span class='desc'>Download this topic in different formats or view a printer friendly version.</span>
+</div>
+</div>
+</div>
+<br />
+<div align='right'><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='index__act-SF.php.html' method='get' name='jumpmenu'>
+<input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='' />
+<select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='forminput'>
+<optgroup label="Site Jump">
+<option value='sj_home'>Forum Home</option>
+<option value='sj_search'>Search</option>
+<option value='sj_help'>Help</option>
+</optgroup>
+<optgroup label="Forum Jump"><option value='-1'>From the main site</option>
+<option value="12">&nbsp;&nbsp;- Forum Info and News </option><!--fx:12-->
+<option value="2">&nbsp;&nbsp;- News </option><!--fx:2-->
+<option value="3">&nbsp;&nbsp;- Reviews </option><!--fx:3-->
+<option value="4">&nbsp;&nbsp;- Previews </option><!--fx:4-->
+<option value='-1'>South Park Gaming</option>
+<option value="5">&nbsp;&nbsp;- General SPG </option><!--fx:5-->
+<option value="7">&nbsp;&nbsp;- Announcements </option><!--fx:7-->
+<option value="6">&nbsp;&nbsp;- Hints, Help and Cheats </option><!--fx:6-->
+<option value="13">&nbsp;&nbsp;- Game Making </option><!--fx:13-->
+<option value='-1'>Off-topic</option>
+<option value="8" selected="selected">&nbsp;&nbsp;- Offtopic </option><!--fx:8-->
+<option value="14">&nbsp;&nbsp;- Personal Announcements </option><!--fx:14-->
+<option value="9">&nbsp;&nbsp;- South Park </option><!--fx:9-->
+<option value="10">&nbsp;&nbsp;- General Gaming </option><!--fx:10-->
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='forminput' /></form></div>
+<br />
+<br clear='all' />
+<br />
+<div align='center'>[ Script Execution time: 0.0445 ] &nbsp; [ 10 queries used ] &nbsp; [ GZIP Enabled ] </div>
+<br />
+<!-- Copyright Information -->
+<div align='center' class='copyright'>Powered by <a href="#external-www-invisionboard-com" data-original-href="#external-www.invisionboard.com" data-original-href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a>(U) v1.3.1 Final &copy; 2003 &nbsp;<a href="#external-www-invisionpower-com" data-original-href="#external-www.invisionpower.com" data-original-href="http://www.invisionpower.com" target='_blank'>IPS, Inc.</a></div>
+</div>
+</body>
+</html>

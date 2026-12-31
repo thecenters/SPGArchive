@@ -1,0 +1,373 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../archive-page.js"></script>
+<title>Member List</title>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<style type='text/css'>
+/* FIX IE6 Scrollbars bug - Leave this in! */
+/* FIX IE6 Scrollbars bug - Leave this in! */
+html { overflow-x: auto; }
+/* Body entry, change forum page background colour, default font, font size, etc. Leave text-align:center to center board content
+#ipwrapper will set text-align back to left for the forum. Any other tables / divs you use must use text-align:left to re-align
+the content properly. This is a work around to a known Internet Explorer bug */
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #000; margin:0px;padding:0px;background-color:#FFF; text-align:center }
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 11px; color: #000; }
+/* MAIN WRAPPER: Adjust forum width here. Leave margins alone to auto-center content */
+#ipbwrapper { text-align:left; width:95%; margin-left:auto;margin-right:auto }
+a:link, a:visited, a:active { text-decoration: underline; color: #000 }
+a:hover { color: #465584; text-decoration:underline }
+fieldset.search { padding:6px; line-height:150% }
+label      { cursor:pointer; }
+form       { display:inline; }
+img        { vertical-align:middle; border:0px }
+img.attach { border:2px outset #EEF2F7;padding:2px }
+.googleroot  { padding:6px; line-height:130% }
+.googlechild { padding:6px; margin-left:30px; line-height:130% }
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size:11px; color: #3A4F6C; }
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size:14px; font-weight:bold; color:#00D; }
+.googlepagelinks { font-size:1.1em; letter-spacing:1px }
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size:10px; color:#434951 }
+li.helprow { padding:0px; margin:0px 0px 10px 0px }
+ul#help    { padding:0px 0px 0px 15px }
+option.cat { font-weight:bold; }
+option.sub { font-weight:bold;color:#555 }
+.caldate   { text-align:right;font-weight:bold;font-size:11px;color:#777;background-color:#DFE6EF;padding:4px;margin:0px }
+.warngood { color:green }
+.warnbad  { color:red }
+#padandcenter { margin-left:auto;margin-right:auto;text-align:center;padding:14px 0px 14px 0px }
+#profilename { font-size:28px; font-weight:bold; }
+#calendarname { font-size:22px; font-weight:bold; }
+#photowrap { padding:6px; }
+#phototitle { font-size:24px; border-bottom:1px solid black }
+#photoimg   { text-align:center; margin-top:15px }
+#ucpmenu    { line-height:150%;width:22%; border:1px solid #345487;background-color: #F5F9FD }
+#ucpmenu p  { padding:2px 5px 6px 9px;margin:0px; }
+#ucpcontent { background-color: #F5F9FD; border:1px solid #345487;line-height:150%; width:auto }
+#ucpcontent p  { padding:10px;margin:0px; }
+#ipsbanner { position:absolute;top:1px;right:5%; }
+#logostrip { border:1px solid #345487;background-color: #3860BB;background-image:url(../../forum/more-topics/forums/style_images/1/tile_back.gif);padding:0px;margin:0px; }
+#submenu   { border:1px solid #BCD0ED;background-color: #DFE6EF;font-size:10px;margin:3px 0px 3px 0px;color:#3A4F6C;font-weight:bold;}
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #3A4F6C; }
+#userlinks { border:1px solid #C2CFDF; background-color: #F0F5FA }
+#navstrip  { font-weight:bold;padding:6px 0px 6px 0px; }
+.activeuserstrip { background-color:#BCD0ED; padding:6px }
+/* Form stuff (post / profile / etc) */
+.pformstrip { background-color: #D1DCEB; color:#3A4F6C;font-weight:bold;padding:7px;margin-top:1px }
+.pformleft  { background-color: #F5F9FD; padding:6px; margin-top:1px;width:25%; border-top:1px solid #C2CFDF; border-right:1px solid #C2CFDF; }
+.pformleftw { background-color: #F5F9FD; padding:6px; margin-top:1px;width:40%; border-top:1px solid #C2CFDF; border-right:1px solid #C2CFDF; }
+.pformright { background-color: #F5F9FD; padding:6px; margin-top:1px;border-top:1px solid #C2CFDF; }
+/* Topic View elements */
+.signature   { font-size: 10px; color: #339; line-height:150% }
+.postdetails { font-size: 10px }
+.postcolor   { font-size: 12px; line-height: 160% }
+.normalname { font-size: 12px; font-weight: bold; color: #003 }
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+.unreg { font-size: 11px; font-weight: bold; color: #900 }
+.post1 { background-color: #F5F9FD }
+.post2 { background-color: #EEF2F7 }
+.postlinksbar { background-color:#D1DCEB;padding:7px;margin-top:1px;font-size:10px; background-image: url(../../forum/more-topics/forums/style_images/1/tile_sub.gif) }
+/* Common elements */
+.row1 { background-color: #F5F9FD }
+.row2 { background-color: #DFE6EF }
+.row3 { background-color: #EEF2F7 }
+.row4 { background-color: #E4EAF2 }
+.darkrow1 { background-color: #C2CFDF; color:#4C77B6; }
+.darkrow2 { background-color: #BCD0ED; color:#3A4F6C; }
+.darkrow3 { background-color: #D1DCEB; color:#3A4F6C; }
+.hlight { background-color: #DFE6EF }
+.dlight { background-color: #EEF2F7 }
+.titlemedium { font-weight:bold; color:#3A4F6C; padding:7px; margin:0px; background-image: url(../../forum/more-topics/forums/style_images/1/tile_sub.gif) }
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active  { text-decoration: underline; color: #3A4F6C }
+/* Main table top (dark blue gradient by default) */
+.maintitle { vertical-align:middle;font-weight:bold; color:#FFF; padding:8px 0px 8px 5px; background-image: url(../../forum/more-topics/forums/style_images/1/tile_back.gif) }
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none; color: #FFF }
+.maintitle a:hover { text-decoration: underline }
+/* tableborders gives the white column / row lines effect */
+.plainborder { border:1px solid #345487;background-color:#F5F9FD }
+.tableborder { border:1px solid #345487;background-color:#FFF; padding:0; margin:0 }
+.tablefill   { border:1px solid #345487;background-color:#F5F9FD;padding:6px;  }
+.tablepad    { background-color:#F5F9FD;padding:6px }
+.tablebasic  { width:100%; padding:0px 0px 0px 0px; margin:0px; border:0px }
+.wrapmini    { float:left;line-height:1.5em;width:25% }
+.pagelinks   { float:left;line-height:1.2em;width:35% }
+.desc { font-size:10px; color:#434951 }
+.edit { font-size: 9px }
+.searchlite { font-weight:bold; color:#F00; background-color:#FF0 }
+#QUOTE { white-space:normal; font-family: Verdana, Arial; font-size: 11px; color: #465584; background-color: #FAFCFE; border: 1px solid #000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+#CODE  { white-space:normal; font-family: Courier, Courier New, Verdana, Arial;  font-size: 11px; color: #465584; background-color: #FAFCFE; border: 1px solid #000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 9px; line-height: 12px }
+.codebuttons  { font-size: 10px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+.forminput, .textinput, .radiobutton, .checkbox  { font-size: 11px; font-family: verdana, helvetica, sans-serif; vertical-align: middle }
+.thin { padding:6px 0px 6px 0px;line-height:140%;margin:2px 0px 2px 0px;border-top:1px solid #FFF;border-bottom:1px solid #FFF }
+.purple { color:purple;font-weight:bold }
+.red    { color:red;font-weight:bold }
+.green  { color:green;font-weight:bold }
+.blue   { color:blue;font-weight:bold }
+.orange { color:#F90;font-weight:bold }
+</style>
+</head>
+<body>
+<div id="spg-archive-notice">Archived copy of spgarchives.com, 2003. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<div id="ipbwrapper">
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('#broken-index-php-act-buddy-s','BrowserBuddy','width=250,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop(cw,ch)  { window.open('index__act-chat_pop-1.php.html','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+//-->
+</script>
+<!--IBF.BANNER-->
+<div id='logostrip'>
+<a href='index.php.html' title='Board Home'><img src="../../forum/more-topics/forums/style_images/1/logo4.gif" data-spg-found="" data-original-src="style_images/1/logo4.gif" alt='Powered by Invision Power Board' border="0" /></a>
+</div>
+<!-- IE6/Win TABLE FIX -->
+<table  width="100%" cellspacing="6" id="submenu">
+<tr>
+<td><a href='../index.html'>Site Home</a><!--IBF.RULES--></td>
+<td align="right">
+<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_help.gif" data-original-src="style_images/1/atb_help.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-Help.php.html'>Help</a>
+&nbsp; &nbsp;&nbsp;<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_search.gif" data-original-src="style_images/1/atb_search.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href="#broken-index-act-search-f-php-html" data-original-href="index__act-Search_f-.php.html">Search</a>
+&nbsp; &nbsp;&nbsp;<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_members.gif" data-original-src="style_images/1/atb_members.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-Members.php.html'>Members</a>
+&nbsp; &nbsp;&nbsp;<img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/atb_calendar.gif" data-original-src="style_images/1/atb_calendar.gif" border="0" alt="" data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-calendar.php.html'>Calendar</a>
+<!--IBF.CHATLINK-->
+<!--IBF.TSLLINK-->
+</td>
+</tr>
+</table>
+<table width="100%" id="userlinks" cellspacing="6">
+<tr>
+<td>Welcome Guest ( <a href="#broken-index-act-login-code-00-php-html" data-original-href="index__act-Login_CODE-00.php.html">Log In</a> | <a href="#broken-index-act-reg-code-00-php-html" data-original-href="index__act-Reg_CODE-00.php.html">Register</a> )</td>
+<td align='right'><a href="#broken-www-spgarchives-com-forums-index-php-act-reg-code-reval" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Reg&amp;CODE=reval">Resend Validation Email</a></td>
+</tr>
+</table>
+<br />
+<div id='navstrip' align='left'><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/nav.gif" data-original-src="style_images/1/nav.gif" border='0'  alt='&gt;' data-spg-stock="" title="Standard picture from the same forum software" />&nbsp;<a href='index__act-idx.php.html'>SPG Forums</a>&nbsp;-&gt;&nbsp;Member List</div>
+<br />
+<!-- nothing here --><script language='Javascript' type='text/javascript'>
+<!--
+function PopUp(url, name, width,height,center,resize,scroll,posleft,postop) {
+	if (posleft != 0) { x = posleft }
+	if (postop  != 0) { y = postop  }
+
+	if (!scroll) { scroll = 1 }
+	if (!resize) { resize = 1 }
+
+	if ((parseInt (navigator.appVersion) >= 4 ) && (center)) {
+	  X = (screen.width  - width ) / 2;
+	  Y = (screen.height - height) / 2;
+	}
+	if (scroll != 0) { scroll = 1 }
+
+	var Win = window.open( url, name, 'width='+width+',height='+height+',top='+Y+',left='+X+',resizable='+resize+',scrollbars='+scroll+',location=no,directories=no,status=no,menubar=no,toolbar=no');
+ }
+//-->
+</script>
+<form action='index.php.html' method='post'>
+<input type='hidden' name='act' value='Members' />
+<input type='hidden' name='s'   value='' />
+<div align="left"><a title="Jump to page..." href="javascript:multi_page_jump('http://www.spgarchives.com/forums/index.php?&amp;act=Members&amp;photoonly=&amp;name=&amp;name_box=all&amp;max_results=10&amp;filter=ALL&amp;sort_order=asc&amp;sort_key=name',14,10);">Pages:</a> (2)&nbsp;<b>[1]</b>&nbsp;<a href="#broken-www-spgarchives-com-forums-index-php-act-members-photoonly-name-name-box-all-max-results-10-filter-all-sort-order-asc-so" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?&amp;act=Members&amp;photoonly=&amp;name=&amp;name_box=all&amp;max_results=10&amp;filter=ALL&amp;sort_order=asc&amp;sort_key=name&amp;st=10">2</a>&nbsp;</div>
+<br />
+<div class='tableborder'>
+<div class="maintitle">Member List</div>
+<table width="100%" border="0" cellspacing="1" cellpadding="4">
+<tr>
+<th class='pformstrip' width="30%">Name</th>
+<th class='pformstrip' align="center" width="10%">Level</th>
+<th class='pformstrip' align="center" width="10%">Group</th>
+<th class='pformstrip' align="center" width="20%">Joined</th>
+<th class='pformstrip' align="center" width="10%">Posts</th>
+<th class='pformstrip' align="center">Email</th>
+<th class='pformstrip' align="center">AOL</th>
+<th class='pformstrip' align="center">ICQ</th>
+<th class='pformstrip' width="5%" align="center">Photo</th>
+</tr>  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-12.php.html">Ali_G</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Validating</td>
+<td class='row4' align="center" width="20%">21-August 04</td>
+<td class='row4' align="center" width="10%">0</td>
+<td class='row2' align="center"><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-12" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=12"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-4.php.html">Beamer</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Admins</td>
+<td class='row4' align="center" width="20%">10-August 04</td>
+<td class='row4' align="center" width="10%">25</td>
+<td class='row2' align="center"><a href="#broken-index-act-mail-code-00-mid-4-php-html" data-original-href="index__act-Mail_CODE-00_MID-4.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center"><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=4','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-13.php.html">Guanaco_Pooh</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Members</td>
+<td class='row4' align="center" width="20%">22-August 04</td>
+<td class='row4' align="center" width="10%">0</td>
+<td class='row2' align="center"><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-13" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=13"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="#broken-www-spgarchives-com-forums-index-php-showuser-14" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?showuser=14">hajdesad</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Validating</td>
+<td class='row4' align="center" width="20%">26-August 04</td>
+<td class='row4' align="center" width="10%">0</td>
+<td class='row2' align="center"><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-14" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=14"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-3.php.html">Junkman</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Admins</td>
+<td class='row4' align="center" width="20%">10-August 04</td>
+<td class='row4' align="center" width="10%">21</td>
+<td class='row2' align="center"><a href="#broken-index-act-mail-code-00-mid-3-php-html" data-original-href="index__act-Mail_CODE-00_MID-3.php.html"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center"><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=3','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-6.php.html">Knuckles owns GC</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Members</td>
+<td class='row4' align="center" width="20%">10-August 04</td>
+<td class='row4' align="center" width="10%">7</td>
+<td class='row2' align="center"><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-6" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=6"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center"><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=6','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-10.php.html">Link</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Members</td>
+<td class='row4' align="center" width="20%">11-August 04</td>
+<td class='row4' align="center" width="10%">7</td>
+<td class='row2' align="center"><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-10" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=10"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-8.php.html">Lord Prism</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Moderators</td>
+<td class='row4' align="center" width="20%">10-August 04</td>
+<td class='row4' align="center" width="10%">25</td>
+<td class='row2' align="center"><a href="#broken-index-act-mail-code-00-mid-8-php" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=8"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-5.php.html">Richie</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Members</td>
+<td class='row4' align="center" width="20%">10-August 04</td>
+<td class='row4' align="center" width="10%">3</td>
+<td class='row2' align="center"><a href="#broken-index-act-mail-code-00-mid-5-php" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=5"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center"><a href="javascript:PopUp('http://www.spgarchives.com/forums/index.php?act=AOL&amp;MID=5','Pager','450','330','0','1','1','1')"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_aim.gif" data-original-src="style_images/1/p_aim.gif" border='0'  alt='AOL' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- Entry for  -->
+<tr>
+<td class='row4'><strong><a href="index__showuser-11.php.html">spgmike</a></strong></td>
+<td class='row4'><img src="../../forum/more-topics/forums/style_images/1/pip.gif" data-spg-found="" data-original-src="style_images/1/pip.gif" border='0'  alt='*' /></td>
+<td class='row2' align="center" width="20%">Members</td>
+<td class='row4' align="center" width="20%">15-August 04</td>
+<td class='row4' align="center" width="10%">4</td>
+<td class='row2' align="center"><a href="#broken-www-spgarchives-com-forums-index-php-act-mail-code-00-mid-11" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=11"><img src="../../../south-park-x/_Unrelated/forum/forum.southparkx.net/style_images/1/p_email.gif" data-original-src="style_images/1/p_email.gif" border='0'  alt='Email Poster' data-spg-stock="" title="Standard picture from the same forum software" /></a></td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center">&nbsp;</td>
+<td class='row2' align="center"></td>
+</tr>
+<!-- End of Entry -->  <!-- End content Table -->
+<tr>
+<td class='row3' colspan="9" align='center' valign='middle'>
+<strong>Show matches with photo only?&nbsp;<input type="checkbox" value="1" name="photoonly" class="forminput"  /></strong>
+</td>
+</tr>
+<tr>
+<td class='pformstrip' colspan="9" align='center' valign='middle'>
+<select class='forminput' name='name_box'>
+<option value='begins'>Name begins with</option>
+<option value='contains'>Name contains</option>
+<option value='all' selected="selected">Search All Available</option>
+</select>&nbsp;&nbsp;<input class='forminput' type='text' size='25' name='name' value='' />
+</td>
+</tr>
+<tr>
+<td class='darkrow1' colspan="9" align='center' valign='middle'>
+Showing <select name='filter' class='forminput'>
+<option value='ALL' selected>All Members</option>
+<option value='4'>Admins</option>
+<option value='3'>Members</option>
+<option value='6'>Moderators</option>
+<option value='1'>Validating</option>
+</select> by <select name='sort_key' class='forminput'>
+<option value='name' selected>Member Name</option>
+<option value='posts'>Total Posts</option>
+<option value='joined'>Join Date</option>
+</select> in <select name='sort_order' class='forminput'>
+<option value='desc'>Descending Order</option>
+<option value='asc' selected>Ascending Order</option>
+</select> with <select name='max_results' class='forminput'>
+<option value='10' selected>10</option>
+<option value='20'>20</option>
+<option value='30'>30</option>
+<option value='40'>40</option>
+<option value='50'>50</option>
+</select> results per page&nbsp;<input type='submit' value='Go!' class='forminput' />
+</td>
+</tr>
+</table>
+</div>
+</form><br />
+<div align="left"><a title="Jump to page..." href="javascript:multi_page_jump('http://www.spgarchives.com/forums/index.php?&amp;act=Members&amp;photoonly=&amp;name=&amp;name_box=all&amp;max_results=10&amp;filter=ALL&amp;sort_order=asc&amp;sort_key=name',14,10);">Pages:</a> (2)&nbsp;<b>[1]</b>&nbsp;<a href="#broken-www-spgarchives-com-forums-index-php-act-members-photoonly-name-name-box-all-max-results-10-filter-all-sort-order-asc-so" data-original-href="#external-www.spgarchives.com" data-original-href="http://www.spgarchives.com/forums/index.php?&amp;act=Members&amp;photoonly=&amp;name=&amp;name_box=all&amp;max_results=10&amp;filter=ALL&amp;sort_order=asc&amp;sort_key=name&amp;st=10">2</a>&nbsp;</div>
+<br clear='all' />
+<br />
+<div align='center'>[ Script Execution time: 0.0870 ] &nbsp; [ 9 queries used ] &nbsp; [ GZIP Enabled ] </div>
+<br />
+<!-- Copyright Information -->
+<div align='center' class='copyright'>Powered by <a href="#external-www-invisionboard-com" data-original-href="#external-www.invisionboard.com" data-original-href="http://www.invisionboard.com" target='_blank'>Invision Power Board</a>(U) v1.3.1 Final &copy; 2003 &nbsp;<a href="#external-www-invisionpower-com" data-original-href="#external-www.invisionpower.com" data-original-href="http://www.invisionpower.com" target='_blank'>IPS, Inc.</a></div>
+</div>
+</body>
+</html>

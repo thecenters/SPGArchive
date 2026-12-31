@@ -1,0 +1,2191 @@
+<br />
+<b>Warning</b>:  array_keys() [<a href="#broken-function-array-keys" data-original-href="function.array-keys">function.array-keys</a>]: The first argument should be an array in <b>/home2/spratt/public_html/spgarchives/forums/cache/skin_cache/cacheid_7/skin_profile.php</b> on line <b>1167</b><br />
+<br />
+<b>Warning</b>:  in_array() [<a href="#broken-function-in-array" data-original-href="function.in-array">function.in-array</a>]: Wrong datatype for second argument in <b>/home2/spratt/public_html/spgarchives/forums/cache/skin_cache/cacheid_7/skin_profile.php</b> on line <b>1167</b><br />
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../../../archive-page.js"></script>
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />
+<link rel="shortcut icon" href="favicon.ico" />
+<title>Ry4 - Viewing Profile</title>
+<style type="text/css">
+/*
+* Cascading Style Sheet(CSS 467), for Invision Power Board 2.2.0
+* Author: James A. Mathias, a***@leihu.com, http://www.1lotus.com
+* Copyright: 2005 Invision Power Services, all rights reserved
+*
+* All style attributes in alpha-numeric order starting from 0
+*
+*/
+/*
+* ========================================
+* global element styles
+* ========================================
+*/
+html{
+overflow-x: auto; /* fixes MSIE scrollbar bug DO NOT REMOVE, has no effect in Mozilla, or Opera */
+}
+body{
+background: #FFF;
+color: #222;
+font-family: Verdana, Tahoma, Arial, "Trebuchet MS", Sans-Serif, Georgia, Courier, "Times New Roman", Serif;
+font-size: 11px;
+line-height: 135%;
+margin: 0px;
+padding: 0px; /* required for Opera to have 0 margin */
+text-align: center; /* centers board in MSIE */
+}
+/*
+* ========================================
+* Set up IPB table
+* ========================================
+*/
+.ipbtable { width:100% }
+table.ipbtable,
+tr.ipbtable,
+td.ipbtable
+{ /* required for text in tables, because tables do not inherit from body */
+background: transparent;
+color: #222;
+font-size: 11px;
+line-height: 135%;
+}
+.ipbtable td,
+.divpad{ /* gives all tables faux cellpadding of 5px */
+padding: 5px;
+}
+td.nopad{ /* allows some tables to have no padding on the td */
+padding: 0;
+}
+/* Safari... */
+th
+{
+text-align: left;
+}
+form{
+display: inline;
+margin: 0; /* removes mystery form tag gapping */
+padding: 0; /* removes mystery form tag gapping */
+}
+img{
+border: 0; /* makes sure linked images do not have a border */
+vertical-align: middle;
+}
+/*
+* ========================================
+* global hyperlink styles
+* ========================================
+*/
+a:link,
+a:visited,
+a:active{
+background: transparent;
+color: #222;
+text-decoration: underline;
+}
+a:hover{
+background: transparent;
+color: #34498B;
+}
+/*
+* ========================================
+* Main wrapper, this controls the overall width of the board in you browser view window.
+* ========================================
+*/
+#ipbwrapper{
+margin: 20px auto 20px auto; /* centers the box, no matter the overall width, also applies a 20px gap at the top and bottom of the board */
+text-align: left; /* re_aligns text to left second part of two part MSIE centering workaround */
+/* EDIT THIS TO CHANGE THE WIDTH OF THE BOARD -> 960px is a common fixed resolution size */
+width: 98%;
+}
+/*
+* ========================================
+* styles for pagination links
+* ========================================
+*/
+.pagelink,
+.pagelinklast,
+.pagecurrent,
+.minipagelink,
+.minipagelinklast{
+background: #F0F5FA;
+border: 1px solid #072A66;
+padding: 1px 3px 1px 3px;
+}
+.pagelinklast,
+.minipagelinklast{
+background: #DFE6EF;
+}
+.pagecurrent{
+background: #FFC9A5;
+}
+.minipagelink,
+.minipagelinklast{
+border: 1px solid #C2CFDF;
+font-size: 10px;
+margin: 0 1px 0 0;
+}
+.pagelink a:active,
+.pagelink a:visited,
+.pagelink a:link,
+.pagelinklast a:active,
+.pagelinklast a:visited,
+.pagelinklast a:link,
+.pagecurrent a:active,
+.pagecurrent a:visited,
+.pagecurrent a:link,
+.minipagelink a:active,
+.minipagelink a:visited,
+.minipagelink a:link,
+.minipagelinklast a:active,
+.minipagelinklast a:visited,
+.minipagelinklast a:link{
+text-decoration: none;
+}
+/* fake button effect for some links */
+.fauxbutton{
+background: #BFCDE0;
+border: 1px solid #072A66;
+font-size: 11px;
+font-weight: bold;
+padding: 4px;
+}
+.fauxbutton a:link,
+.fauxbutton a:visited,
+.fauxbutton a:active{
+color: #222 !important;
+text-decoration: none;
+}
+.forumdesc,
+.forumdesc a:link,
+.forumdesc a:visited,
+.forumdesc a:active{
+background: transparent;
+font-size: 10px;
+color: #666;
+line-height: 135%;
+margin: 2px 0 0 0;
+padding: 0;
+}
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+.searchlite {
+background-color:yellow;
+font-weight:bold;
+color: red;
+}
+.activeusers{
+background: #FFF;
+border: 1px solid #072A66;
+color: #000;
+margin: 0px;
+padding: 1px;
+}
+.activeuserposting a:link,
+.activeuserposting a:visited,
+.activeuserposting a:active,
+.activeuserposting
+{
+font-style:italic;
+text-decoration: none;
+border-bottom:1px dotted black;
+}
+fieldset.search{
+line-height: 150%;
+padding: 6px;
+}
+label{
+cursor: pointer;
+}
+img.attach{
+background: #808080 url(../../../../shared/forums/style_images/1/click2enlarge.gif) no-repeat top right;
+border: 1px solid #808080;
+margin: 0 2px 0 0;
+padding: 11px 2px 2px 2px;
+}
+.thumbwrap,
+.thumbwrapp,
+.fullimagewrap
+{
+border: 1px solid #072A66;
+margin: 2px;
+}
+.thumbwrapp{
+border: 2px solid #660707;
+}
+.fullimagewrap{
+background: #F5F9FD;
+text-align: center;
+margin: 5px 0 5px 0;
+padding: 5px;
+}
+.thumbwrap h4,
+.thumbwrapp h4{
+background: #DDE6F2;
+border: 0 !important;
+border-bottom: 1px solid #5176B5 !important;
+color: #5176B5;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.thumbwrap p,
+.thumbwrapp p{
+background: #EEF2F7 !important;
+border: 0 !important;
+border-top: 1px solid #5176B5 !important;
+margin: 0 !important;
+padding: 5px !important;
+text-align: left;
+}
+.thumbwrap p.alt,
+.thumbwrapp p.alt{
+background: #DFE6EF !important;
+margin: 0 !important;
+padding: 5px !important;
+text-align: left;
+}
+.thumbwrapp p.pin{
+background: #EFDFDF !important;
+text-align: center !important;
+}
+.thumbwrap img.galattach,
+.thumbwrapp img.galattach{
+background: #FFF url(../../../../shared/forums/style_images/1/img_larger.gif) no-repeat bottom right;
+border: 1px solid #072A66;
+margin: 5px;
+padding: 2px 2px 10px 2px;
+}
+li.helprow{
+margin: 0 0 10px 0;
+padding: 0;
+}
+ul#help{
+padding: 0 0 0 15px;
+}
+.warngood,
+.warnbad{
+color: #0B9500;
+font-weight: bold;
+}
+.warnbad{
+color: #DD0000;
+}
+#padandcenter{
+margin: 0 auto 0 auto;
+padding: 14px 0 14px 0;
+text-align: center;
+}
+#profilename{
+font-size: 28px;
+font-weight: bold;
+}
+#photowrap{
+padding: 6px;
+}
+#phototitle{
+border-bottom: 1px solid #000;
+font-size: 24px;
+}
+#photoimg{
+margin: 15px 0 0 0;
+text-align: center;
+}
+#ucpmenu,
+#ucpcontent{
+background: #F5F9FD;
+border: 1px solid #345487;
+line-height: 150%;
+}
+#ucpmenu p{
+margin: 0;
+padding: 2px 5px 6px 9px;
+}
+#ucpmenu a:link,
+#ucpmenu a:active,
+#ucpmenu a:visited{
+text-decoration: none;
+}
+#ucpcontent{
+width: auto;
+}
+#ucpcontent p{
+margin: 0;
+padding: 10px;
+}
+.activeuserstrip{
+background: #BCD0ED;
+padding: 6px;
+}
+/* Topic View elements */
+.signature{
+background: transparent;
+color: #339;
+font-size: 10px;
+line-height: 150%;
+}
+.postdetails{
+font-size: 10px;
+line-height:140%;
+}
+.postcolor{
+font-size: 12px;
+line-height: 160%;
+}
+.normalname{
+color: #003;
+font-size: 12px;
+font-weight: bold;
+}
+.normalname a:link,
+.normalname a:visited,
+.normalname a:active{
+font-size: 12px;
+}
+.post1,
+.bg1{
+background: #F5F9FD;
+}
+.post2,
+.bg3{
+background: #EEF2F7;
+}
+.row2shaded,
+.post1shaded { background-color: #DEDBE4 }
+.row4shaded,
+.post2shaded { background-color: #E3DFE7 }
+.row1{
+background: #DFE6EF;
+}
+.row2{
+background: #E4EAF2;
+}
+.rowhighlight{
+background-color: #FFF9BA;
+}
+.darkrow1{
+background: #BCD0ED;
+color: #3A4F6C;
+}
+.darkrow3{
+background: #D1DCEB;
+color: #3A4F6C;
+}
+/* tableborders gives the white column / row lines effect */
+.plainborder,
+.tablefill,
+.tablepad{
+background: #F5F9FD;
+border: 1px solid #345487;
+}
+.tablefill,
+.tablepad{
+padding: 6px;
+}
+.tablepad{
+border: 0 !important;
+}
+.wrapmini{
+float: left;
+line-height: 1.5em;
+width: 25%;
+}
+.pagelinks{
+float: left;
+line-height: 1.2em;
+width: 35%;
+}
+.desc{
+font-size: 11px;
+color: #434951;
+}
+.lastaction
+{
+font-size: 10px;
+color: #434951;
+}
+.edit{
+font-size: 9px;
+}
+.thin{
+border: 1px solid #FFF;
+border-left: 0;
+border-right: 0;
+line-height: 150%;
+margin: 2px 0 2px 0;
+padding: 6px 0 6px 0;
+}
+/* =================================================================================== */
+/* =================================================================================== */
+/* =================================================================================== */
+/*
+* ========================================
+* calendar styles
+* ========================================
+*/
+.calmonths{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+font-size: 18px;
+font-weight: bold;
+margin: 5px 0 5px 0;
+padding: 8px;
+text-align: center;
+}
+.weekday{
+font-size: 14px;
+font-weight: bold;
+}
+.calmonths a{
+text-decoration: none;
+}
+.calday,
+.calweekday{
+background: #DFE6EF;
+color: #666;
+font-size: 11px;
+font-weight: bold;
+margin: 0;
+padding: 4px;
+text-align: right;
+}
+.calweekday{
+border-right: 1px solid #AAA;
+color: #222;
+font-size: 14px;
+padding: 6px;
+text-align: center;
+}
+.celltodayshaded,
+.celldateshaded,
+.cellblank,
+.celldate,
+.celltoday,
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+background: #EEF2F7;
+height: 100px;
+margin: 0;
+padding: 0;
+vertical-align: top;
+}
+.celltodayshaded,
+.celldateshaded
+{
+background: #E3DFE7;
+}
+.mcellblank,
+.mcelldate,
+.mcelltoday{
+height: auto;
+}
+.cellblank,
+.mcellblank{
+background: #C2CFDF;
+}
+.celltoday,
+.celltodayshaded,
+.mcelltoday{
+border: 2px solid #8B0000;
+}
+.calranged
+{
+border: 2px outset #C2CFDF;
+background: #C2CFDF;
+padding:4px;
+}
+.calitem
+{
+border-bottom: 1px dotted #C2CFDF;
+padding:4px;
+}
+/*
+* ========================================
+* form styles
+* ========================================
+*/
+.input-warn,
+.input-green,
+.input-checkbox,
+input,
+textarea,
+select{
+background: #FFF;
+border: 1px solid #4C77B6;
+color: #000;
+font-family: verdana, helvetica, sans-serif;
+font-size: 11px;
+margin: 5px;
+padding: 2px;
+vertical-align: middle;
+}
+select
+{
+margin: 0px;
+}
+.input-checkbox
+{
+border: none;
+}
+.input-warn,
+.input-warn-content
+{
+border: 1px solid #C00;
+}
+.input-ok,
+.input-ok-content
+{
+border: 1px solid #0C0;
+}
+.input-warn-content
+{
+padding: 4px;
+margin: 4px;
+background-color: #FCC;
+}
+.input-ok-content
+{
+padding: 4px;
+margin: 4px;
+background-color: #CFC;
+}
+.input-text
+{
+color: #900;
+}
+input.button{
+margin: 0;
+width: auto;
+cursor: pointer;
+}
+optgroup option{
+font-family: verdana, helvetica, sans-serif;
+font-size: 12px;
+}
+.codebuttons{
+font-family: Verdana, Helvetica, Sans-Serif;
+font-size: 10px;
+vertical-align: middle;
+margin:2px;
+}
+.textarea,
+.searchinput,
+.button,
+.gobutton{
+background: #FFF;
+border: 1px solid #4C77B6;
+color: #000;
+font-family: Verdana, Helvetica, Sans-Serif;
+font-size: 11px;
+padding: 2px;
+vertical-align: middle;
+}
+.button{
+background: #DFE6EF;
+}
+.gobutton{
+background: transparent;
+border: 0;
+color: #072A66;
+margin: 0;
+vertical-align: middle;
+}
+.radiobutton,
+.checkbox,
+.helpbox {
+border: 0;
+vertical-align: middle;
+background: transparent;
+}
+/*
+* class.formtable
+*
+* used for tabled forms
+* technically tables should not be used for form display
+* but, in the case of IPB a table is easier to work with
+* for the average webmaster, who has little to no CSS knowledge.
+*
+*/
+.formtable{
+background: transparent;
+}
+.formtable td,
+.pformleft,
+.pformleftw,
+.pformright{
+background:#F5F9FD;
+border: 1px solid #C2CFDF;
+border-bottom: 0;
+border-left: 0;
+font-weight: bold;
+margin: 1px 0 0 0;
+padding: 6px;
+width: 25%;
+}
+.formtable td.wider,
+.pformleftw,
+.pformright{
+width: 40%;
+}
+.formtable td.formright,
+.pformright{
+border-right: 0px;
+font-weight: normal;
+width: auto;
+}
+.formtable td.formtitle,
+.formsubtitle{
+background: #D1DCEB;
+border: 1px solid #9FB9D4;
+border-bottom: 0;
+border-left: 0;
+border-right: 0;
+font-weight: normal;
+}
+.formsubtitle{
+border: 0;
+color: #3A4F6C;
+font-weight: bold;
+padding: 5px;
+}
+.formtable td.formstrip{
+background: #DDE8F2;
+border: 1px solid #9FB9D4;
+border-left: 0;
+border-right: 0;
+font-weight: normal;
+}
+/*
+* ========================================
+* new style quote and code wrappers MATT's DESIGN
+* ========================================
+*/
+.quotetop{
+background: #E4EAF2 url(../../../../shared/forums/style_images/1/css_img_quote.gif) no-repeat right;
+border: 1px dotted #000;
+border-bottom: 0;
+border-left: 4px solid #8394B2;
+color: #000;
+font-weight: bold;
+font-size: 10px;
+margin: 2px auto 0 auto;
+padding: 3px;
+}
+.quotemain{
+background: #FAFCFE;
+border: 1px dotted #000;
+border-left: 4px solid #8394B2;
+border-top: 0;
+color: #465584;
+padding: 4px;
+margin: 0 auto 0 auto;
+}
+.codetop,
+.sqltop,
+.htmltop{
+background: #FDDBCC url(../../../../shared/forums/style_images/1/css_img_code.gif) no-repeat right;
+color: #000;
+font-weight: bold;
+margin: 0 auto 0 auto;
+padding: 3px;
+}
+.codemain,
+.sqlmain,
+.htmlmain{
+background: #FAFCFE;
+border: 1px dotted #000;
+color: #465584;
+font-family: Courier, "Courier New", Verdana, Arial;
+margin: 0 auto 0 auto;
+padding: 2px;
+}
+/*
+* ========================================
+* old school quote and code styles - backwards compatibility
+* ========================================
+*/
+#QUOTE,
+#CODE{
+background: #FAFCFE;
+border: 1px solid #000;
+color: #465584;
+font-family: Verdana, Arial;
+font-size: 11px;
+padding: 2px;
+white-space: normal;
+}
+#CODE{
+font-family: Courier, "Courier New", Verdana, Arial;
+}
+/*
+* ========================================
+* All New Styles
+* ========================================
+*/
+.cleared{
+clear: both;
+}
+.borderwrap,
+.borderwrapm{ /* this will affect the outlining border of all the tables and boxes through-out the skin. */
+background: #FFF;
+border: 1px solid #072A66;
+padding: 0px;
+margin: 0px;
+}
+.borderwrapm{
+margin: 5px;
+}
+.borderwrap h3,
+.maintitle,
+.maintitlecollapse{
+background: url(../../../../shared/forums/style_images/1/tile_cat.gif);
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+margin: 0px;
+padding: 8px;
+}
+.maintitle td {
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+}
+.maintitlecollapse{
+border: 1px solid #FFF;
+}
+.maintitle p,
+.maintitlecollapse p,
+.formsubtitle p{
+background: transparent !important;
+border: 0 !important;
+margin: 0 !important;
+padding: 0 !important;
+}
+.maintitle p.expand,
+.maintitle p.goto,
+.maintitlecollapse p.expand,
+.formsubtitle p.members{
+float: right;
+width: auto !important;
+}
+.maintitle a:link,
+.maintitle a:visited,
+.maintitlecollapse a:link,
+.maintitlecollapse a:visited{
+background: transparent;
+color: #FFF;
+text-decoration: none;
+}
+.maintitle a:hover,
+.maintitle a:active,
+.maintitlecollapse a:hover,
+.maintitlecollapse a:active{
+background: transparent;
+color: #F1F1F1;
+}
+table th,
+.borderwrap table th,
+.subtitle,
+.subtitlediv,
+.postlinksbar{
+background: transparent url(../../../../shared/forums/style_images/1/tile_sub.gif);
+border-bottom: 1px solid #5176B5;
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0;
+padding: 5px;
+}
+.subtitlediv{
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+text-align: right;
+}
+.borderwrap table th a:link,
+.subtitle a:link,
+.subtitlediv a:link,
+.borderwrap table th a:visited,
+.subtitle a:visited,
+.subtitlediv a:visited,
+.borderwrap table th a:active,
+.subtitle a:active,
+.subtitlediv a:active,
+.borderwrap table th a:hover,
+.subtitle a:hover,
+.subtitlediv a:hover{
+background: transparent;
+color: #3A4F6C;
+text-decoration: none;
+}
+.borderwrap h4{
+background: #DDE6F2;
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+border-top: 1px solid #5176B5;
+color: #5176B5;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.borderwrap p{
+background: #F9F9F9;
+border: 1px solid #CCC;
+margin: 5px;
+padding: 10px;
+text-align: left;
+}
+td.formbuttonrow,
+.pformstrip,
+.borderwrap p.formbuttonrow,
+.borderwrap p.formbuttonrow1{
+background: #D1DCEB !important;
+border: 1px solid #FFF;
+border-top: 1px solid #5176B5;
+margin: 0px !important;
+padding: 5px !important;
+text-align: center;
+}
+td.formbuttonrow{
+border-bottom: 0;
+border-left: 0;
+border-right: 0;
+}
+.borderwrap p.formbuttonrow1{
+background: #F9F9F9 !important;
+border: 0;
+border-top: 1px solid #CCC;
+}
+.bar,
+.barb,
+.barc{
+background: #DFE6EF;
+border: 1px solid #FFF;
+}
+.barc{
+border-bottom: 0;
+}
+.bar p,
+.barb p,
+.barc p{
+background: transparent;
+border: 0;
+color: #222;
+font-size: 11px;
+margin: 0;
+padding: 5px;
+text-align: left;
+}
+.barb p{
+text-align: right;
+}
+.bar p.over,
+.bar p.overs,
+.barc p.over,
+.barc p.overs{
+float: right;
+}
+.barb p.over,
+.barb p.overs{
+float: left;
+}
+.bar p.overs,
+.barb p.overs,
+.barc p.overs{
+position: relative;
+top: 5px;
+}
+.catend{
+background: #8394B2;
+color: #000;
+font-size: 1px;
+height: 5px;
+}
+.newslink{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 0;
+width: 100%;
+}
+.newslink td{
+color: #222;
+font-size: 10px;
+padding: 5px 5px 5px 10px;
+}
+.newslink span{
+background: transparent;
+color: #072A66;
+font-style: italic;
+font-weight: normal;
+}
+.newslink input{
+background: #FFF;
+border: 1px solid #999;
+color: #072A66;
+font-size: 10px;
+padding: 3px;
+vertical-align: middle;
+width: auto;
+}
+.newslink input.button{
+background: transparent;
+border: 0;
+color: #072A66;
+vertical-align: middle;
+}
+.fieldwrap{
+background: #F9F9F9;
+border: 1px solid #CCC;
+border-top: 0;
+margin: 5px;
+padding: 0;
+text-align: left;
+}
+.fieldwrap h4{
+background: #EEE;
+border: 1px solid #CCC;
+border-left: 0;
+border-right: 0;
+color: #444;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.errorwrap {
+background: #F2DDDD;
+border: 1px solid #992A2A;
+border-top: 0;
+margin: 5px;
+padding: 0;
+}
+.errorwrap h4 {
+background: #E3C0C0;
+border: 1px solid #992A2A;
+border-left: 0;
+border-right: 0;
+color: #992A2A;
+font-size: 12px;
+font-weight: bold;
+margin: 0;
+padding: 5px;
+}
+.errorwrap p {
+background: transparent;
+border: 0;
+color: #992A2A;
+margin: 0;
+padding: 8px;
+}
+.ruleswrap{
+background: #F2DDDD;
+border: 1px solid #992A2A;
+color: #992A2A;
+margin: 5px 0 5px 0;
+padding: 5px;
+}
+#redirectwrap{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 200px auto 0 auto;
+text-align: left;
+width: 500px;
+}
+#redirectwrap h4{
+background: #D0DDEA;
+border-bottom: 1px solid #C2CFDF;
+color: #3A4F6C;
+font-size: 14px;
+margin: 0;
+padding: 5px;
+}
+#redirectwrap p{
+margin: 0;
+padding: 5px;
+}
+#redirectwrap p.redirectfoot{
+background: #E3EBF4;
+border-top: 1px solid #C2CFDF;
+text-align: center;
+}
+#gfooter{
+background: #8394B2;
+margin: 5px 0 5px 0;
+padding: 0;
+width: 100%;
+}
+#gfooter td{
+color: #FFF;
+font-size: 10px;
+padding: 4px;
+}
+#gfooter a:link,
+#gfooter a:visited{
+color: #FFF;
+}
+#logostrip{
+background: #3860BB url(../../../../shared/forums/style_images/1/tile_back.gif);
+border: 1px solid #FFF;
+height: 68px;
+margin: 0;
+padding: 0;
+}
+#logographic{
+background: transparent url(../../../../shared/forums/style_images/1/logo4.gif) no-repeat left;
+height: 68px;
+margin: 0;
+padding: 0;
+}
+#submenu{
+background: transparent url(../../../../shared/forums/style_images/1/tile_sub.gif);
+border: 1px solid #FFF;
+border-top: 0;
+color: #3A4F6C;
+margin: 0;
+height: 29px;
+text-align: right;
+}
+.ipb-top-left-link,
+.ipb-top-right-link
+{
+background: transparent url(style_images/1/tile_sub-lite.gif);
+float: right;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 0.5px;
+margin: 0px;
+padding: 7px 0 7px 0;
+width: auto;
+border-left:  1px solid #dce3ee;
+}
+.ipb-top-left-link
+{
+float: left;
+border-left: 0px;
+border-right: 1px solid #dce3ee;
+}
+.ipb-top-left-link a:link,
+.ipb-top-left-link a:visited,
+.ipb-top-right-link a:link,
+.ipb-top-right-link a:visited
+{
+background: transparent;
+color: #3A4F6C;
+padding: 0 6px 0 6px;
+text-decoration: none;
+}
+.ipb-top-left-link a:hover,
+.ipb-top-left-link a:active,
+.ipb-top-right-link a:hover,
+.ipb-top-right-link a:active
+{
+background: transparent;
+color: #5176B5;
+}
+#userlinks,
+#userlinksguest{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 5px 0 5px 0;
+padding: 0 5px 0 5px;
+}
+#userlinksguest{
+background: #F4E7EA;
+border: 1px solid #986265;
+}
+#userlinks p,
+#userlinksguest p{
+background: transparent !important;
+border: 0 !important;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0 !important;
+padding: 7px 0 7px 0;
+text-align: right;
+}
+#userlinks p,
+#userlinksguest p{
+font-weight: normal;
+letter-spacing: 0;
+}
+#userlinksguest p.pcen{
+text-align: center;
+}
+#userlinks p.home,
+#userlinksguest p.home{
+float: left;
+}
+#navstrip{
+background: transparent;
+color: #999;
+font-size: 12px;
+font-weight: bold;
+margin: 0 0 5px 0;
+padding: 14px 0px 8px 0px;
+}
+#navstrip a:link,
+#navstrip  a:visited{
+background: transparent;
+color: #222;
+text-decoration: none;
+}
+#navstrip a:hover,
+#navstrip a:active{
+background: transparent;
+color: #5176B5;
+}
+.toplinks{
+background: transparent;
+color: #000;
+margin: 0;
+padding: 0 0 5px 0;
+text-align: right;
+}
+.toplinks span{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+border-bottom: 0;
+color: #000;
+font-size: 10px;
+font-weight: bold;
+margin: 0 10px 0 0;
+padding: 5px;
+}
+.copyright{
+background: #EEE;
+font-size: 11px;
+margin: 0 0 5px 0;
+padding: 8px;
+}
+/*
+* ========================================
+* print page styles
+* ========================================
+*/
+#print{
+margin: 20px auto 20px auto;
+padding: 0;
+text-align: left;
+width: 85%;
+}
+#print h1,
+#print h2,
+#print h3,
+#print h4,
+#print p{
+color: #036;
+font-size: 18px;
+font-weight: bold;
+margin: 0;
+padding: 8px;
+}
+#print h2,
+#print h3,
+#print p{
+border-bottom: 1px solid #999;
+font-size: 11px;
+font-weight: normal;
+}
+#print h3{
+background: #F5F5F5;
+font-size: 12px;
+font-weight: bold;
+margin: 0 0 10px 0;
+}
+#print h4{
+background: #F9F9F9;
+font-size: 11px;
+}
+#print p{
+margin: 0 0 5px 0;
+padding: 10px;
+}
+#print p.printcopy{
+border: 0;
+color: #000;
+text-align: center;
+}
+.dny-edit-title
+{
+border:0px;
+padding:3px;
+margin:0px;
+background: #D1DCEB;
+color: #3A4F6C;
+}
+/* ======================================== */
+/* TABS
+/* ======================================== */
+.tabon
+{
+border-top:1px solid #999;
+border-left:1px solid #999;
+border-right:1px solid #999;
+background-color:#FFF;
+padding:8px;
+padding-bottom:9px;
+font-size:10px;
+float:left;
+width:auto;
+margin-top:3px;
+}
+.taboff
+{
+border-top: 1px solid #777;
+border-left: 1px solid #777;
+border-right: 1px solid #777;
+background-color: #B5C3D9;
+color: #333;
+padding: 8px;
+font-size:10px;
+float: left;
+width: auto;
+margin-top:3px;
+}
+.tabon a:link,
+.tabon a:visited,
+.tabon a:active
+{
+text-decoration:none;
+color: #000;
+}
+.taboff a:link,
+.taboff a:visited,
+.taboff a:active
+{
+text-decoration:none;
+color: #333;
+}
+.mya-back
+{
+background: #072A66;
+margin:1px;
+padding: 1px;
+}
+.mya-content
+{
+background: #FFF;
+padding:8px;
+margin: 1px;
+border: 1px solid #777;
+}
+.mya-content-tbl
+{
+background: #F0F5FA;
+border: 1px solid #777;
+text-align:left;
+font-size:10px;
+white-space:nowrap;
+margin:1px;
+}
+.mya-fieldwrap
+{
+background: transparent;
+margin-top: 2px;
+margin-bottom: 2px;
+padding: 4px;
+border: 1px solid #C5C7CD;
+-moz-border-radius: 5px;
+width: auto;
+display: block;
+}
+/* -------------------------------- */
+/* Create PM box defaults           */
+/* -------------------------------- */
+.iframeshim
+{
+position:absolute;
+display:none;
+background: #FFF;
+border:0px;
+width:auto;
+height:auto;
+}
+/* -------------------------------- */
+/* Experimental                     */
+/* -------------------------------- */
+.popupmenu,
+.popupmenu-new
+{
+background: #F0F5FA;
+border: 1px solid #3A4F6C;
+text-align:left;
+font-size:10px;
+white-space:nowrap;
+/*padding:3px 5px 3px 3px;*/
+/*width:300px;*/
+}
+.popupmenu-item
+{
+padding: 5px;
+/*margin-top:4px;*/
+white-space: nowrap;
+border-bottom: 1px solid #C2CFDF;
+color:  #000000;
+font-weight: normal;
+}
+.popupmenu-item-last
+{
+padding: 5px;
+/*margin-top:4px;*/
+white-space: nowrap;
+color:  #000000;
+font-weight: normal;
+}
+.popmenubutton-new,
+.popmenubutton
+{
+width:120px;
+white-space:nowrap;
+background-color: #C2CFDF;
+border:1px solid #3A4F6C;
+color: #3A4F6C;
+font-weight:bold;
+float:right;
+height:18px;
+text-align:center;
+margin:0px;
+font-size:11px;
+padding:3px;
+}
+.popmenubutton-new
+{
+float:none;
+width:auto;
+text-align:left;
+height:auto;
+padding:3px;
+font-weight:normal;
+background-color:#EEF2F7;
+background-image: url(style_images/1/menu_action_down-padded.gif);
+background-repeat: no-repeat;
+background-position: right;
+}
+.popmenubutton-new-out
+{
+padding:4px;
+}
+.popupmenu-new
+{
+background-color: #DFE6EF;
+}
+.popmenubutton a:link,
+.popmenubutton a:visited,
+.popmenubutton-new a:link,
+.popmenubutton-new a:visited,
+.popupmenu-item a:link,
+.popupmenu-item a:visited,
+.popupmenu-item-last a:link,
+.popupmenu-item-last a:visited
+{
+color: #3A4F6C;
+text-decoration: none;
+}
+.popmenubutton a:hover,
+.popmenubutton-new a:hover,
+.popupmenu-item a:hover,
+.popupmenu-item-last a:hover
+{
+color: #5176B5;
+text-decoration: none;
+}
+.popupmenu-category
+{
+background: transparent url(../../../../shared/forums/style_images/1/tile_sub.gif);
+border-top: 1px solid #5176B5;
+border-bottom: 1px solid #5176B5;
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1px;
+margin: 0;
+padding: 5px;
+}
+/* -------------------------------- */
+/* Loading box
+/* -------------------------------- */
+#loading-layer-inner
+{
+width:220px;
+height:28px;
+padding:18px 10px 10px 10px;
+text-align:center;
+color: #000;
+border: 1px solid;
+border-color:#CCC #666 #666 #CCC;
+background-color: #FCF8C7;
+}
+/* -------------------------------- */
+/* Message in a bo(x|ttle)
+/* -------------------------------- */
+#ipd-msg-wrapper
+{
+display: none;
+width: 220px;
+}
+#ipd-msg-inner
+{
+width:100%;
+height:45px;
+padding: 6px 4px 4px 4px;
+margin: 0px;
+text-align:center;
+color: #000;
+border: 1px solid;
+border-color:#ccc #666 #666 #ccc;
+background-color: #FCF8C7;
+filter:alpha(opacity=75);
+opacity:.75
+}
+#ipd-msg-title
+{
+width: 100%;
+height:20px;
+margin: 0px;
+padding: 6px 4px 4px 4px;
+background: transparent url(style_images/1/css_pp_header.gif);
+border: 1px solid #3A4F6C;
+border-bottom: 0px;
+color: #FFF;
+}
+.linked-image
+{
+margin: 0px;
+padding: 0px;
+border: 0px;
+}
+.resized-linked-image
+{
+margin: 1px 0px 0px 0px;
+padding: 0px;
+background-color: #000;
+border: 0px;
+color: #FFF;
+font-size: 10px;
+width: auto;
+-moz-border-radius-topleft: 7px;
+-moz-border-radius-topright: 7px;
+}
+.resized-linked-image-zoom
+{
+width: 200px;
+height: 30px;
+filter:alpha(opacity=85);
+opacity:.85;
+background-color: #FFF;
+padding-top: 6px;
+padding-left: 5px;
+top: 0px;
+left: 0px;
+position: absolute;
+display: none;
+}
+/* -------------------------------- */
+/* Edit post reason
+/* -------------------------------- */
+.post-edit-reason
+{
+background: #E7EAEF;
+margin-top: 9px;
+margin-bottom: 0px;
+padding: 4px;
+color: #333;
+font-size: 10px;
+border: 1px solid #C5C7CD;
+-moz-border-radius: 5px;
+width: auto;
+display: block;
+}
+/* -------------------------------- */
+/* Personal Profile
+/* -------------------------------- */
+.pp-name
+{
+background: #F0F5FA;
+border: 1px solid #C2CFDF;
+margin: 0px;
+padding: 10px;
+}
+.pp-name h3
+{
+margin:0px;
+padding:0px 0px 5px 0px;
+font-size:24px;
+}
+.pp-header
+{
+background: transparent url(../../../../shared/forums/style_images/1/tile_sub.gif);
+color: #3A4F6C;
+font-size: 10px;
+font-weight: bold;
+margin: 0px 0px 1px 0px;
+padding: 5px;
+}
+.pp-title
+{
+background: url(style_images/1/css_pp_header.gif);
+border-bottom: 1px solid #5176B5;
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+margin: 0px;
+padding: 8px;
+}
+.pp-datebox
+{
+text-align: center;
+background: #FFFFFF;
+border: 1px solid #555555;
+padding: 4px;
+margin: 0px;
+font-size:18px;
+font-weight:bold;
+line-height: 100%;
+letter-spacing: -1px;
+float:right;
+width: auto;
+}
+.pp-datebox em
+{
+color: #AAA;
+font-weight: normal;
+font-style: normal;
+}
+.pp-contentbox-back
+{
+background-image: url(style_images/1/folder_profile_portal/pp-css-contentblock.gif);
+background-repeat: repeat-x;
+background-color: #ACBFD9;
+padding: 6px;
+}
+.pp-contentbox-entry,
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+background-color: #EEF2F7;
+border: 1px solid #888888;
+line-height: 140%;
+padding: 8px;
+margin-bottom: 6px;
+height: 200px;
+overflow: auto;
+overflow-x: auto;
+}
+.pp-contentbox-entry-noheight-sel
+{
+background-color:#FCECCD;
+}
+.pp-contentbox-entry-noheight-mod
+{
+background-color:#FDF1DA;
+}
+.pp-contentbox-entry-noheight,
+.pp-contentbox-entry-noheight-mod,
+.pp-contentbox-entry-noheight-sel
+{
+height: auto;
+margin-bottom: 1px;
+}
+.pp-image-thumb-wrap,
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+width: 52px;
+height: 52px;
+text-align: center;
+background: #FFFFFF;
+border: 1px solid #555555;
+padding: 4px;
+margin-top: auto;
+margin-bottom: auto;
+}
+.pp-image-mini-wrap,
+.pp-image-mini-wrap-floatright
+{
+width: 27px;
+height: 27px;
+margin-top: auto;
+margin-bottom: auto;
+}
+.pp-image-thumb-wrap-floatright,
+.pp-image-mini-wrap-floatright
+{
+float:right;
+}
+.pp-tiny-text
+{
+color: gray;
+font-size: 10px;
+}
+.pp-mini-content-entry,
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+background-color: #F5F9FD;
+padding: 6px;
+border-bottom: 1px dotted #555555;
+clear:both;
+width: auto;
+height: 60px;
+}
+.pp-mini-entry-noheight-shaded
+{
+background-color: #E3DFE7;
+}
+.pp-mini-content-entry-noheight,
+.pp-mini-entry-noheight-shaded
+{
+height: auto;
+}
+.pp-tabclear,
+.pp-maintitle
+{
+background: url(style_images/1/css_pp_header.gif);
+border: 1px solid #FFF;
+border-bottom: 1px solid #5176B5;
+color: #FFF;
+font-size: 12px;
+font-weight: bold;
+margin: 0px;
+padding: 8px;
+}
+.pp-tabclear
+{
+border:0px;
+border-right: 1px solid #072A66;
+border-left: 1px solid #072A66;
+}
+.pp-tabon
+{
+border-top:1px solid #3363A1;
+border-left:1px solid #072A66;
+border-right:1px solid #072A66;
+background-color:#6696D6;
+color:#FFFFFF;
+padding:8px;
+float:left;
+width:auto;
+background-image: url(style_images/1/css_pp_tab_on.gif);
+background-repeat: repeat-x;
+background-position: left bottom;
+margin-top:3px;
+font-size:10px;
+}
+.pp-taboff,
+.pp-tabshaded
+{
+border-top: 1px solid #759BC7;
+border-left: 1px solid #759BC7;
+border-right: 1px solid #759BC7;
+background-color: #3363A1;
+color: #3363A1;
+padding:8px;
+float: left;
+width: auto;
+background-image: url(style_images/1/css_pp_tab_off.gif);
+background-repeat: repeat-x;
+background-position: left bottom;
+margin-top:3px;
+font-size:10px;
+}
+.pp-tabshaded
+{
+background-image: url(style_images/1/css_pp_tab_shaded.gif);
+background-repeat: repeat-x;
+background-position: left bottom;
+color: #516795;
+border-top: 1px solid #7f9BBC;
+border-left: 1px solid #7f9BBC;
+border-right: 1px solid #7f9BBC;
+}
+.pp-tabon a:link,
+.pp-tabon a:visited,
+.pp-tabon a:active
+{
+text-decoration:none;
+color: #FFFFFF;
+}
+.pp-taboff a:link,
+.pp-taboff a:visited,
+.pp-taboff a:active,
+.pp-tabshaded a:link,
+.pp-tabshaded a:visited,
+.pp-tabshaded a:active
+{
+text-decoration:none;
+color: #3363A1;
+}
+.pp-tabwrap
+{
+height: 34px;
+margin:0px;
+padding:0px;
+}
+</style>
+</head>
+<body>
+<div id="ipbwrapper">
+<!--ipb.javascript.start-->
+<script type="text/javascript">
+ //<![CDATA[
+ var ipb_var_st            = "0";
+ var ipb_lang_tpl_q1       = "Please enter a page number to jump to between 1 and";
+ var ipb_var_s             = "";
+ var ipb_var_phpext        = "php";
+ var ipb_var_base_url      = "http://www.spgarchives.com/forums/index.php?s=&";
+ var ipb_var_image_url     = "style_images/1";
+ var ipb_input_f           = "0";
+ var ipb_input_t           = "0";
+ var ipb_input_p           = "0";
+ var ipb_var_cookieid      = "spg_";
+ var ipb_var_cookie_domain = ".spgarchives.com";
+ var ipb_var_cookie_path   = "/forums/";
+ var ipb_md5_check         = "880ea6a14ea49e853634fbdc5015a024";
+ var ipb_new_msgs          = 0;
+ var use_enhanced_js       = 0;
+ var use_charset           = "iso-8859-1";
+ var ipb_myass_chars_lang  = "Not enough characters";
+ var ajax_load_msg		   = "Loading Content...";
+ //]]>
+</script>
+<script type="text/javascript" src='jscripts/ips_ipsclass.js'></script>
+<script type="text/javascript" src='jscripts/ipb_global.js'></script>
+<script type="text/javascript" src='jscripts/ips_menu.js'></script>
+<script type="text/javascript" src='style_images/1/folder_js_skin/ips_menu_html.js'></script>
+<script type="text/javascript" src='cache/lang_cache/en/lang_javascript.js'></script>
+<script type="text/javascript">
+//<![CDATA[
+var ipsclass = new ipsclass();
+ipsclass.init();
+ipsclass.settings['do_linked_resize'] = parseInt( "1" );
+ipsclass.settings['resize_percent']   = parseInt( "50" );
+//]]>
+</script>
+<!--ipb.javascript.end-->
+<div class="borderwrap">
+<div id="logostrip"><a href='http://www.spgarchives.com/forums/index.php?'><!--ipb.logo.start--><img src='style_images/spgflogo.jpg' alt='IPB' style='vertical-align:top' border='0' /><!--ipb.logo.end--></a></div>
+<div id="submenu">
+<!--ipb.leftlinks.start-->
+<div class='ipb-top-left-link'><a href="http://www.spgarchives.com">SpgArchives.com</a></div>
+<div class='ipb-top-left-link'><a href="http://www.spgarchives.com/forums/index.php?act=boardrules">Forum rules! Read me or I'll bite you!</a></div>
+<!--ipb.leftlinks.end-->
+<!--ipb.rightlinks.start-->
+<div class='ipb-top-right-link'><a href="http://www.spgarchives.com/forums/index.php?act=Help">Help</a></div>
+<div class='ipb-top-right-link' id="ipb-tl-search"><a href="http://www.spgarchives.com/forums/index.php?act=Search&amp;f=0">Search</a></div>
+<div class='ipb-top-right-link'><a href="http://www.spgarchives.com/forums/index.php?act=Members">Members</a></div>
+<div class='ipb-top-right-link'><a href="http://www.spgarchives.com/forums/index.php?act=calendar">Calendar</a></div>
+<div class='popupmenu-new' id='ipb-tl-search_menu' style='display:none;width:210px'>
+<form action="http://www.spgarchives.com/forums/index.php?act=Search&amp;CODE=01" method="post">
+<input type='hidden' name='forums' id='gbl-search-forums' value='all' />
+<input type="text" size="20" name="keywords" id='ipb-tl-search-box' />
+<input class="button" type="image" style='border:0px' src="../../../../shared/forums/style_images/1/login-button.gif" data-original-src="style_images/1/login-button.gif" data-spg-found="" />
+</form>
+<div style='padding:4px'>
+<a href='http://www.spgarchives.com/forums/index.php?act=Search'>More Search Options</a>
+</div>
+</div>
+<script type="text/javascript">
+			ipsmenu.register( "ipb-tl-search", 'document.getElementById("ipb-tl-search-box").focus();' );
+			gbl_check_search_box();
+		</script>
+<!--ipb.rightlinks.end-->
+</div>
+</div>
+<!-- / End board header -->
+<div id="userlinksguest">
+<p class="pcen"><b>Welcome Guest</b> ( <a href="http://www.spgarchives.com/forums/index.php?act=Login&amp;CODE=00">Log In</a> | <a href="http://www.spgarchives.com/forums/index.php?act=Reg&amp;CODE=00">Register</a> )
+</p>
+</div>
+<div id="navstrip"><img src="../../../../shared/forums/style_images/1/nav.gif" data-original-src="style_images/1/nav.gif" border='0'  alt='&gt;' data-spg-found="" />&nbsp;<a href='http://www.spgarchives.com/forums/index.php?act=idx'>South Park Gaming Forums</a>&nbsp;>&nbsp;Viewing Profile</div>
+<!--IBF.NEWPMBOX-->
+<script type="text/javascript" src="http://www.spgarchives.com/forums/jscripts/ipb_profile.js"></script>
+<script type='text/javascript' src="http://www.spgarchives.com/forums/jscripts/ips_profile_portal.js"></script>
+<script type="text/javascript" src="http://www.spgarchives.com/forums/jscripts/ipb_topic.js"></script>
+<!--We (?:c|sh)ould use CSS for this.-->
+<table cellspacing='4' cellpadding='0' width='100%'  border='0'>
+<tr>
+<td style='width:210px' valign='top'>
+<!-- LEFT TABLE -->
+<div class="borderwrap" style='padding:1px'>
+<div class="pp-title">Profile</div>
+<div class='pp-header'>Personal Photo</div>
+<table cellpadding='1' cellspacing='0' width='100%'>
+<tr>
+<td width='60%' class='row1' style='padding:3px;margin-bottom:0px' valign='middle' align='center'>
+<!-- Personal Photo -->
+<img id='pp-main-photo' src='style_images/1/folder_profile_portal/pp-blank-large.png' width='150' height='150' alt='' />
+<!-- / Personal Photo -->
+<!-- Quick contact -->
+<!-- / Quick contact -->
+</td>
+</tr>
+</table>
+<!-- Rating -->
+<div class='pp-header'>Rating</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px; text-align: center' id='pp-rating-wrapper'>
+&nbsp;
+</div>
+<!-- / Rating -->
+<!-- Options -->
+<div class='pp-header'>Options</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px; text-align: center'>
+<div class='popmenubutton-new' id='profile-options'>Options</div>
+</div>
+<!-- / Options -->
+<!-- Personal Statement -->
+<div class='pp-header'>Personal Statement</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px' id='pp-personal_statement'>
+<em>Ry4 doesn't have a personal statement currently.</em>
+<div style='padding-top:5px'>
+<a href='http://www.[redacted].com' target='_blank'>http://www.[redacted].com</a>
+</div>
+</div>
+<!-- / Personal Statement -->
+<!-- Personal Info -->
+<div class='pp-header'>Personal Info</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>Ry4</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>Professor Chaos</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px' id='pp-entry-age-wrap'>
+<span id='pp-entry-age-text'>23</span> <span id='pp-entry-age-yearsold'>years old</span>
+</div>
+<div class='row2' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+<div id='pp-entry-gender-wrap'>
+<span id='pp-entry-gender-imgwrap'>
+<img src='style_images/1/folder_profile_portal/gender_male.png' id='pp-entry-gender-img-110' style='vertical-align:top' alt='' border='0' />
+</span> <span id='pp-entry-gender-text'>Male</span>
+</div>
+</div>
+<div class='row2' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+<div id='pp-entry-location-wrap'>
+<span id='pp-entry-location-text'>Louisville, Ky</span>
+</div>
+</div>
+<div class='row1' style='padding:6px; margin-bottom:0px; padding-left:10px'>
+<div id='pp-entry-born-wrap'>
+<span id='pp-entry-born-pretext'>Born</span> <span id='pp-entry-born-text'>Sep-8-1984</span>
+</div>
+</div>
+<!-- WARN -->
+<!-- / WARN -->
+<!-- / Personal Info -->
+<!-- Interests -->
+<div class='pp-header'>Interests</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px' id='pp-personal_statement'>
+<i>No Information</i>
+</div>
+<!-- / Interests -->
+<!-- Custom Fields -->
+<div class='pp-header'>Other Information</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>Gender: <i>No Information</i></div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>Points: <i>No Information</i></div>
+<!-- / Custom Fields -->
+<!-- Statistics -->
+<div class='pp-header'>Statistics</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>Joined: 3-April 05</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>Profile Views: 111<span class='pp-tiny-text'>*</span></div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+Last Seen: Yesterday, 04:41 PM
+</div>
+<div class='row2' style='padding:6px; margin-bottom:1px; padding-left:10px'>Local Time: Apr 30 2008, 12:34 AM</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>98 posts (0 per day)</div>
+<!-- / Statistics -->
+<!-- Contact Information -->
+<div class='pp-header'>Contact Information</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+<div id='pp-entry-contact-wrap-aim'>
+<img src="../../forums/style_images/1/profile_aim.gif" data-original-src="style_images/1/profile_aim.gif" border='0'  alt='AIM' data-spg-found="" /> <span id='pp-entry-contact-entry-aim'>arewhyfour</span>
+</div>
+</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+<div id='pp-entry-contact-wrap-yahoo'>
+<img src="../../forums/style_images/1/profile_yahoo.gif" data-original-src="style_images/1/profile_yahoo.gif" border='0'  alt='Yahoo' data-spg-found="" /> <span id='pp-entry-contact-entry-yahoo'>arewhyfour</span>
+</div>
+</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+<div id='pp-entry-contact-wrap-icq'>
+<img src="../../forums/style_images/1/profile_icq.gif" data-original-src="style_images/1/profile_icq.gif" border='0'  alt='ICQ' data-spg-found="" /> <span id='pp-entry-contact-entry-icq'><i>No Information</i></span>
+</div>
+</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+<div id='pp-entry-contact-wrap-msn'>
+<img src="../../forums/style_images/1/profile_msn.gif" data-original-src="style_images/1/profile_msn.gif" border='0'  alt='MSN' data-spg-found="" /> <span id='pp-entry-contact-entry-msn'>f***@hotmail.com</span>
+</div>
+</div>
+<div class='row1' style='padding:6px; margin-bottom:1px; padding-left:10px'>
+<img src="../../forums/style_images/1/icon_msg_nonew.gif" data-original-src="style_images/1/icon_msg_nonew.gif" border='0'  alt='Contact' data-spg-found="" /> <a href="http://www.spgarchives.com/forums/index.php?act=Msg&amp;CODE=4&amp;MID=110">Send Message</a>
+</div>
+<div class='row1' style='padding:6px; padding-left:10px'>
+<img src="../../forums/style_images/1/icon_msg_nonew.gif" data-original-src="style_images/1/icon_msg_nonew.gif" border='0'  alt='Contact' data-spg-found="" /> <a href='http://www.spgarchives.com/forums/index.php?act=Mail&amp;CODE=00&amp;MID=110'>Send an Email</a>
+</div>
+<!-- / Contact Information -->
+</div>
+<div class='pp-tiny-text'>* Profile views updated each hour</div>
+<!-- sssh.. ugly hack to stop IE collapsing this column under short widths -->
+<img src='style_images/1/blank.gif' width='210' height='1' alt='' />
+<!-- / LEFT TABLE -->
+</td>
+<td valign='top'>
+<!-- MAIN TABLE -->
+<div class='pp-name'>
+<table cellpadding='0' cellspacing='0' width='100%'>
+<tr>
+<td width='1%'></td>
+<td width='98%' style='padding-left:10px'>
+<h3 style='font-size:20px'>Ry4</h3>
+<strong>Members</strong>
+<p><img src="../../../../shared/forums/style_images/1/pip.gif" data-original-src="style_images/1/pip.gif" border='0'  alt='*' data-spg-found="" /><img src="../../../../shared/forums/style_images/1/pip.gif" data-original-src="style_images/1/pip.gif" border='0'  alt='*' data-spg-found="" /><img src="../../../../shared/forums/style_images/1/pip.gif" data-original-src="style_images/1/pip.gif" border='0'  alt='*' data-spg-found="" /><img src="../../../../shared/forums/style_images/1/pip.gif" data-original-src="style_images/1/pip.gif" border='0'  alt='*' data-spg-found="" /></p>
+</td>
+</tr>
+</table>
+</div>
+<br />
+<!-- My Stuff -->
+<div class='pp-tabwrap'>
+<div class='pp-taboff' id='pp-content-tab-topics'>Topics</div>
+<div class='pp-taboff' id='pp-content-tab-posts'>Posts</div>
+<div class='pp-taboff' id='pp-content-tab-comments'>Comments</div>
+<div class='pp-taboff' id='pp-content-tab-friends'>Friends</div>
+</div>
+<div class="pp-tabclear">My Content</div>
+<div class="borderwrap">
+<div id='pp-main-tab-content' class='pp-contentbox-back'>
+<div>
+<div class='pp-contentbox-entry'>
+<div class='pp-datebox'>
+28 Apr <em>2008</em>
+<div style='font-size:10px; font-weight:normal'><a href='http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21729'>Read Topic</a></div>
+</div>
+<div style='font-weight:bold;font-size:16px;border-bottom:1px solid #CCC; padding-bottom:5px;'>
+<a href="http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21729" style='text-decoration:none'>Hey guys..</a>
+</div>
+<div style='margin:5px'>This place is snoresville. What&#39;s new with everyone?
+<!--IBF.ATTACHMENT_21729--></div>
+</div>
+</div><div>
+<div class='pp-contentbox-entry'>
+<div class='pp-datebox'>
+31 Mar <em>2008</em>
+<div style='font-size:10px; font-weight:normal'><a href='http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21649'>Read Topic</a></div>
+</div>
+<div style='font-weight:bold;font-size:16px;border-bottom:1px solid #CCC; padding-bottom:5px;'>
+<a href="http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21649" style='text-decoration:none'>The Ry4 is Out There&#33;</a>
+</div>
+<div style='margin:5px'>(IMG:<a href='http://i29.tinypic.com/2iqk8c5.jpg' target='_blank'>http://i29.tinypic.com/2iqk8c5.jpg</a>) <br /><br />I never saw this until now. What a cheap blow&#33;<br /><br />Bah :-) All good, I never tried to get them out. I had strong ties to Nomad who highly disliked Dave. I even helped work on SPW and the CAW system until you-know-who (I&#39;ll never tell, but it wasn&#39;t me) turned him in.
+<!--IBF.ATTACHMENT_21649--></div>
+</div>
+</div><div>
+<div class='pp-contentbox-entry'>
+<div class='pp-datebox'>
+31 Mar <em>2008</em>
+<div style='font-size:10px; font-weight:normal'><a href='http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21647'>Read Topic</a></div>
+</div>
+<div style='font-weight:bold;font-size:16px;border-bottom:1px solid #CCC; padding-bottom:5px;'>
+<a href="http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21647" style='text-decoration:none'>South-Park-Games.com</a>
+</div>
+<div style='margin:5px'><a href="http://www.south-park-games.com/" target="_blank">http://www.south-park-games.com/</a><br /><br />Right off top: No forum, no content for: Creation, About, Contact.<br /><br />On every page, there is a section on the left side of the page. This displays random games and videos from the site, the sections are &quot;Flash Games&quot;, &quot;Games with Video Reviews&quot;, &quot;Games for Windows&quot;, &quot;South Park Gaming TV&quot;.<br /><br />First thing you&#39;ll notice, is something that SPGA is really lacking (minus the one they already have) and that&#39;s flash games. Sometimes, you don&#39;t want to download and install a game to play it. This section is mostly for the people who casually come to the site looking for games. Adding this feature will help bring in and keep those casual surfers. I made sure I brought focus to the Flash games in a big way, by featuring them on every page of the site.<br /><br />Games with Video Reviews is just that. Sometimes a little screen shot is not good enough for you to get the feel of a game. In the real world of gaming we have magazines, commercials, and even TV channels that help get games over. The most we have had is a screen shot and a little blurb about the game. I want this to change. I see a future where all our games have video reviews and previews.<br /><br />Games for Windows is the same, normal game list that we&#39;ve all know and love.<br /><br />South Park Gaming TV has been updated. This section has two sub-sections, with the first for the original SPGTV content that&#39;s now uploaded on YouTube. The second is something that&#39;s been on the web for a while, but never really been focused on. That&#39;s home-made South Park cartoons. People who animate and voice over their own South Park cartoon.<br /><br />We combine this with the normal search feature that&#39;s always been on the site, along &quot;search by genre&quot;, and &quot;browse by letter&quot;.<br /><br />Another new feature is that each game can be rated. When you click on a game (example:  <a href="http://www.south-park-games.com/games/94/American-Gladiators.html" target="_blank">http://www.south-park-games.com/games/94/A...Gladiators.html</a> ) you&#39;ll notice on the right hand side is an area where you can share or rate. Select a number 1-5 to determine how many stars you think it&#39;s worth.<br /><br />That&#39;s all I got now for an update. I&#39;d love to hear feedback and suggestions.
+<!--IBF.ATTACHMENT_21647--></div>
+</div>
+</div><div>
+<div class='pp-contentbox-entry'>
+<div class='pp-datebox'>
+8 Jan <em>2008</em>
+<div style='font-size:10px; font-weight:normal'><a href='http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21222'>Read Topic</a></div>
+</div>
+<div style='font-weight:bold;font-size:16px;border-bottom:1px solid #CCC; padding-bottom:5px;'>
+<a href="http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21222" style='text-decoration:none'>What I&#39;d like to do (Part 2)</a>
+</div>
+<div style='margin:5px'>I decided not to carry this on in the old thread, as this one will serve a different purpose.<br /><br />What I did is I setup a temporary site of what I would like SPG Archives to tentatively be. There is still tons of more development and ideas that I would like to put into this, but for now this is just a demo of what it would be like.<br /><br />Now on the layout of this page, I&#39;d still have some things I want changed, I&#39;d want to stretch out the page a little more and make the forums blend in better to the site, but this is just a demo site. I&#39;m not planning on running this site unless a purchase of SPG Archives is made. (Which would then turn into SPG Archive -- the singular form)<br /><br /><a href="http://www.spgarchive.com/index.php" target="_blank">http://www.spgarchive.com/index.php</a><br /><br />That&#39;s the link. On the home page you&#39;ll notice the main focus: Games. On the left you&#39;ll see a full list of games, on the right you&#39;ll see search box to search the games, and at the bottom you&#39;ll notice a area you can browse by Genre. This is a huge enhancement over how games are browsed right now.<br /><br />At the top of the page if you click on the Games link (http://www.spgarchive.com/games.php) you&#39;ll notice more options. You can browse games by the first letter of the title (Example, if you&#39;re looking for &quot;Commander Stand&quot; just click the &quot;C&quot;).<br /><br />If you click on the title of a game it takes you to a page with a description and a picture. However if you click on &quot;View Game Play Videos (NEW)&quot; (http://www.spgarchive.com/games.php?type=gameplay) you&#39;ll see a list of games that have had game play captured. This way you can view how a game is played before you download it.<br /><br />All games will have videos, screen shots, and descriptions. Period. I&#39;m going to hire someone part time to do that, possibly someone from the community who could use the money.<br /><br />So if you&#39;re on the video page, you can click on the title &quot;South Park Super Mario Bros 2&quot; (http://www.spgarchive.com/games.php?id=572) you&#39;ll see a screen shot, a description, and a video (with caption). This is an example game page. I&#39;d like to eventually expand it to something like Gamespot, but not that elaborate.<br /><br />Next if you click on the &quot;Download&quot; link for &quot;South Park Super Mario Bros 2&quot; (http://www.spgarchive.com/download.php?id=572) you&#39;ll see it&#39;s more enhanced than the plain regular download window. This page automatically starts your download, however it also suggests (at random) other games from the same genre that you may like.<br /><br />I&#39;d also like to introduce some type of star ranking system (like YouTube videos).<br /><br />Also, there is a page of 15 random recommended games (http://www.spgarchive.com/search.php?picks=top)<br /><br />SPG TV now has it&#39;s own section (http://www.spgarchive.com/spgtv.php). The big noticeable difference about this page is that EVERY episode from each SPG TV would be converted to video files and uploaded on YouTube. This enables the community to open up to a huge audience and can possibly bring in new traffic and visitors to the community.<br /><br />Each content page (video or game page) has a share link, where people can submit that link on social networking sites like Digg. Also increasing the chances newer people will pick up on the game or video.<br /><br />Finally the forums (http://www.spgarchive.com/forum/) would be integrated into the current layout to make it look exactly like the website. This is just a rough example. I would still use the same forum system that you guys are use to here.<br /><br />But the main focus of the site would be games, games, games. I really want to push the games really hard, because all it takes is one casual person to come by, watch a video of a game on YouTube, follow a link back to the website, and they are a community member for life.
+<!--IBF.ATTACHMENT_21222--></div>
+</div>
+</div><div>
+<div class='pp-contentbox-entry'>
+<div class='pp-datebox'>
+31 Dec <em>2007</em>
+<div style='font-size:10px; font-weight:normal'><a href='http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21131'>Read Topic</a></div>
+</div>
+<div style='font-weight:bold;font-size:16px;border-bottom:1px solid #CCC; padding-bottom:5px;'>
+<a href="http://www.spgarchives.com/forums/index.php?act=findpost&amp;pid=21131" style='text-decoration:none'>This is what I would like...</a>
+</div>
+<div style='margin:5px'>I have emailed Spratt_ through the SPGF and mentioned that I was interested in purchasing SPGArchives.com, all content, forums, etc..<br /><br />This would be a conditional agreement (I would get a contract, which would be signed by both parties and notarized through a notary public) meaning that I would retain all rights to the site and the right to interject non-obtrusive advertisements, market the website, redesign, add/edit/remove content while allowing the same people who have their hands in the site still doing what they do from day to day.<br /><br />Meaning the board admins won&#39;t change. Nor the people post to the main page.<br /><br />What benefits you guys would get would be from my end of the conditional agreement. By registering SPGArchives as a legal company in the united states as an LLC. Protecting myself and everyone involved in the SPG community free from being worried about getting sued because they made a game that may infringe on copyright. Also I would have to maintain the site and the hosting for a 5 year minimum, ensuring the site is always up.<br /><br />Among other things I&#39;d like to expand the content on the main page to try to bring in a broader audience and adding features that would retain users. Adding automatic uploading of games, better searching for games, reviews, and much more would be added.<br /><br />I&#39;m not sure if he would ever be interested in selling, I am just looking for a way to help the community that I took so much from. This community still holds a soft spot in my heart, even if I&#39;m not that involved in it right now.<br /><br />I figured that some of you may have some things you would want to say about this, that&#39;s why I&#39;m posting this to address whatever you think about this (good or bad).<br />
+<!--IBF.ATTACHMENT_21131--></div>
+</div>
+</div>
+</div>
+</div>
+<!-- / My Stuff -->
+<!-- / MAIN TABLE -->
+</td>
+<td style='width:210px;' valign='top'>
+<!-- RIGHT TABLE -->
+<!-- Recent Visitors -->
+<div class="borderwrap" style='padding:1px'>
+<div class="pp-title">Last Visitors</div>
+<div class='pp-mini-content-entry'>
+<div class='pp-image-thumb-wrap-floatright'><img src='style_images/1/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' /></div>
+<div style='position:absolute;z-index:2;'>
+<img src='style_images/1/folder_profile_portal/gender_mystery.png' id='pp-entry-gender-img-7' alt='' border='0' />
+<strong><a href="../../../forums/index__showuser-7.php.html" data-original-href="http://www.spgarchives.com/forums/index.php?showuser=7">Wormmaster</a></strong>
+</div>
+<br />
+<br />
+<div class='pp-tiny-text'>
+<img src='style_images/1/folder_profile_portal/user-offline.png' alt='' border='0' /> 28 Mar 2008 - 22:43</div>
+</div>
+<div class='pp-mini-content-entry'>
+<div class='pp-image-thumb-wrap-floatright'><img src='style_images/1/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' /></div>
+<div style='position:absolute;z-index:2;'>
+<img src='style_images/1/folder_profile_portal/gender_mystery.png' id='pp-entry-gender-img-1' alt='' border='0' />
+<strong><a href="../../../forums/index__showuser-1.php.html" data-original-href="http://www.spgarchives.com/forums/index.php?showuser=1">Spratt_</a></strong>
+</div>
+<br />
+<br />
+<div class='pp-tiny-text'>
+<img src='style_images/1/folder_profile_portal/user-offline.png' alt='' border='0' /> 23 Jan 2008 - 10:03</div>
+</div>
+<div class='pp-mini-content-entry'>
+<div class='pp-image-thumb-wrap-floatright'><img src='style_images/1/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' /></div>
+<div style='position:absolute;z-index:2;'>
+<img src='style_images/1/folder_profile_portal/gender_male.png' id='pp-entry-gender-img-79' style='vertical-align:top' alt='' border='0' />
+<strong><a href="../../../forums/index__showuser-79.php.html" data-original-href="http://www.spgarchives.com/forums/index.php?showuser=79">Marx Productions</a></strong>
+</div>
+<br />
+<br />
+<div class='pp-tiny-text'>
+<img src='style_images/1/folder_profile_portal/user-offline.png' alt='' border='0' /> 13 Jan 2008 - 17:05</div>
+</div>
+<div class='pp-mini-content-entry'>
+<div class='pp-image-thumb-wrap-floatright'><img src='style_images/1/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' /></div>
+<div style='position:absolute;z-index:2;'>
+<img src='style_images/1/folder_profile_portal/gender_mystery.png' id='pp-entry-gender-img-24' alt='' border='0' />
+<strong><a href="../../../forums/index__showuser-24.php.html" data-original-href="http://www.spgarchives.com/forums/index.php?showuser=24">King of Darkness</a></strong>
+</div>
+<br />
+<br />
+<div class='pp-tiny-text'>
+<img src='style_images/1/folder_profile_portal/user-offline.png' alt='' border='0' /> 8 Jan 2008 - 4:23</div>
+</div>
+<div class='pp-mini-content-entry'>
+<div class='pp-image-thumb-wrap-floatright'><img src='style_images/1/folder_profile_portal/pp-blank-thumb.png' width='50' height='50' alt='' /></div>
+<div style='position:absolute;z-index:2;'>
+<img src='style_images/1/folder_profile_portal/gender_mystery.png' id='pp-entry-gender-img-135' alt='' border='0' />
+<strong><a href="../../../forums/index__showuser-135.php.html" data-original-href="http://www.spgarchives.com/forums/index.php?showuser=135">jzayed</a></strong>
+</div>
+<br />
+<br />
+<div class='pp-tiny-text'>
+<img src='style_images/1/folder_profile_portal/user-offline.png' alt='' border='0' /> 5 Jan 2008 - 22:48</div>
+</div>
+</div>
+<!-- / Recent Visitors -->
+<br />
+<!-- Comments -->
+<div class="borderwrap" style='padding:1px'>
+<div class="pp-title">Comments</div>
+<div id='pp-comments-wrap'>
+<div class='post1' style='padding:6px'>
+<em>Other users have left no comments for Ry4.</em>
+</div>
+</div>
+</div>
+<!-- / Comments -->
+<br />
+<!-- Friends -->
+<div class="borderwrap" style='padding:1px'>
+<div class="pp-title">Friends</div>
+<div class='post1' style='padding:6px'>
+<em>There are no friends to display.</em>
+</div>
+</div>
+<!-- / Friends -->
+<!-- sssh.. ugly hack to stop IE collapsing this column under short widths -->
+<img src='style_images/1/blank.gif' width='210' height='1' alt='' />
+<!-- / RIGHT TABLE -->
+</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+// Settings
+ips_personal_portal.settings['allow_rating']      = parseInt("1");
+ips_personal_portal.settings['default_rating']    = parseInt("0");
+ips_personal_portal.settings['member_id']         = parseInt("110");
+ips_personal_portal.settings['is_super_mod']      = parseInt("0");
+ips_personal_portal.settings['viewer_id']         = parseInt("0");
+ips_personal_portal.settings['edit_allowed']	  = parseInt("0");
+ips_personal_portal.settings['img_base_url']      = ipb_var_image_url + '/folder_profile_portal';
+ips_personal_portal.settings['img_menu_icon']     = "style_images/1/menu_action_down.gif";
+ips_personal_portal.settings['img_friend_remove'] = "style_images/1/folder_profile_portal/friend_remove_small.png";
+ips_personal_portal.settings['img_friend_add']    = "style_images/1/folder_profile_portal/friend_add_small.png";
+ips_personal_portal.settings['default_tab']       = 'topics';
+// Languages
+ips_personal_portal.languages['rate_me']          = '<span class="desc">Rate me</span>';
+ips_personal_portal.languages['friend_add']       = 'Add as Friend';
+ips_personal_portal.languages['friend_remove']    = 'Remove Friend';
+ips_personal_portal.languages['img_alt_rate']     = 'Rate this member, click on desired star to send rating';
+ips_personal_portal.languages['gender_male']      = 'Male';
+ips_personal_portal.languages['gender_female']    = 'Female';
+ips_personal_portal.languages['gender_mystery']   = 'Gender Not Set';
+ips_personal_portal.languages['loading_tab']      = 'Loading Content...';
+ips_personal_portal.languages['deleting_comment'] = 'Deleting Comment...';
+ips_personal_portal.languages['saving_comment']   = 'Saving Comment...';
+ips_personal_portal.languages['age_unknown']   	  = 'Age Unknown';
+// INIT
+ips_personal_portal.init();
+
+menu_build_menu(
+"profile-options", new Array(
+							
+							
+							
+							'<img src="style_images/1/profile_item.gif" border="0" />' + " <a href='#' onclick='return profile_dname_history(110)'>Member's Display Name History</a>",
+							
+							
+ 							'<img src="style_images/1/profile_item.gif" border="0" />' + " <a href='http://www.spgarchives.com/forums/index.php?act=Search&amp;CODE=getalluser&amp;mid=110'>Find member's posts</a>",
+				 			'<img src="style_images/1/profile_item.gif" border="0" />' + " <a href='http://www.spgarchives.com/forums/index.php?act=Search&amp;CODE=gettopicsuser&amp;mid=110'>Find member's topics</a>"
+) );
+
+//]]>
+</script>
+<script type='text/javascript'>
+	//<![CDATA[
+		ips_personal_portal.show_friend_add_or_remove( 1 );
+	//]]>
+	</script>
+<table cellspacing="0" id="gfooter">
+<tr>
+<td width="45%"> </td>
+<td width="10%" align="center" nowrap="nowrap"><a href="#broken-index-php" data-original-href="lofiversion/index.php"><b>Lo-Fi Version</b></a></td>
+<td width="45%" align="right" nowrap="nowrap">Time is now: 30th April 2008 - 04:34 AM</td>
+</tr>
+</table>
+<script type='text/javascript'>
+//<![CDATA[
+menu_do_global_init();
+show_inline_messages();
+// Uncomment this to fix IE png images
+// causes page slowdown, and some missing images occasionally
+// if ( is_ie )
+// {
+//	 ie_fix_png();
+// }
+
+//]]>
+</script>
+<!-- Copyright Information -->
+<div align='center' class='copyright'>
+Powered By <a href='http://www.invisionboard.com' style='text-decoration:none' target='_blank'>IP.Board</a>
+2.3.1 &copy; 2008 &nbsp;<a href='http://www.invisionpower.com' style='text-decoration:none' target='_blank'>IPS, Inc</a>.
+</div>
+<!-- / Copyright -->
+</div>
+</body>
+</html>
