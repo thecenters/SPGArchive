@@ -1,0 +1,523 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head  profile="http://gmpg.org/xfn/11">
+	<title>South Park X | Watch, Discuss & Rate on South Park Episodes!</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="keywords" content="southpark, south park, south park episodes, watch south park, watch south park online, free south park, southparkx, south park tv, south park episode, spx, southpark movie, all south park, southparkx.net" />
+	<meta name="description" content="SPX is the largest South Park fansite on the internet with all working links to South Park episodes! Watch South Park online now! SouthParkX has all the links to South Park episodes and South Park stream." />
+	<meta http-equiv="imagetoolbar" content="no" />
+	<link href="/css_files/screen.css" media="screen,projection,tv" rel="stylesheet" type="text/css" />
+	
+<!-- ValueClick Media POP-UNDER CODE v1.8 for southparkx.net (8 hour) -->
+<script language="javascript"><!--                                 
+var dc=document; var date_ob=new Date();
+dc.cookie='h2=o; path=/;';var bust=date_ob.getSeconds();
+if(dc.cookie.indexOf('e=llo') <= 0 && dc.cookie.indexOf('2=o') > 0){
+dc.write('<scr'+'ipt language="javascript" src="http://media.fastclick.net');
+dc.write('/w/pop.cgi?sid=44689&m=2&tp=2&v=1.8&c='+bust+'"></scr'+'ipt>');
+date_ob.setTime(date_ob.getTime()+28800000);
+dc.cookie='he=llo; path=/; expires='+ date_ob.toGMTString();} // -->
+</script>                                                          
+<!-- ValueClick Media POP-UNDER CODE v1.8 for southparkx.net -->
+</head>
+<body>
+
+	<div id="page">
+		<div id="header">
+			<h1><a href="index.html">South Park</a></h1>
+
+			<ul id="top">
+				<li class="first"><a href="/register">Register</a></li>
+				<li><a href="#">Faq</a></li>
+				<li><a href="index.html" rel="sidebar" title="South Park X | Watch, Discuss & Rate on South Park Episodes!" id="bm"><!--[if IE]>
+<script type="text/javascript">
+tempf=function(){
+var blah=document.getElementById("bm");if(!blah)return false;
+var t=blah.getAttribute("title")
+var h=blah.getAttribute("href")
+var b="javascript:window.external.AddFavorite(\'"+h+"\',\'"+t+"\');"
+blah.href=b
+}
+tempf()
+</script>
+<![endif]-->
+
+Bookmark Us</a></li>
+				<li><a href="/tell_a_friend">Tell a Friend</a></li>
+				<li><a href="/contact">Contact Us</a></li>
+			</ul>
+
+			<ul id="menu">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="/episode/">Episodes</a></li>
+				<li><a href="/clips/">Clips</a></li>
+			</ul>
+
+			<ul id="submenu">
+				<li class="noborder"><a href="/season_1/">S1</a></li>
+				<li><a href="/season_2/">S2</a></li>
+				<li><a href="/season_3/">S3</a></li>
+				<li><a href="/season_4/">S4</a></li>
+				<li><a href="/season_5/">S5</a></li>
+				<li><a href="/season_6/">S6</a></li>
+				<li><a href="/season_7/">S7</a></li>
+				<li><a href="/season_8/">S8</a></li>
+				<li><a href="/season_9/">S9</a></li>
+				<li><a href="/season_10/">S10</a></li>
+				<li><a href="/season_11/">S11</a></li>
+				<li><a href="/season_12/">S12</a></li>
+				<li><a href="/season_13/">S13</a></li>
+				<li><a href="/season_14/">S14</a></li>
+			</ul>
+		</div>
+
+		<div id="login">
+			<form action="/process.php" method="post">
+				<fieldset>
+					<legend>Member Login:</legend>
+					<input type="text" name="user" value="Username" onfocus="if (this.value=='Username') this.value=''" onblur="if (this.value=='') this.value='Username'" />
+					<input type="password" name="pass" value="Password" onfocus="if (this.value=='Password') this.value=''" onblur="if (this.value=='') this.value='Password'"/>
+					<input type="checkbox" name="remember"  id="rememberme">
+<span style="font-size:10px;">Remember Me?</span>
+					<input type="hidden" name="sublogin" value="1">
+					<input type="image" src="/images/login.gif" id="login-button" />
+					<br /><br />
+					<p class="first"><a href="/forgotpass.php">Lost password?</a></p>
+					<p><a href="/register">Register Now!</a></p>
+				</fieldset>
+			</form>
+			<div class="largebanner">
+			<!-- Top Banner -->
+	<!-- ValueClick Media 468x60 and 728x90 Banner CODE for southparkx.net -->
+	
+	<noscript><span class="ad-removed" style="display:inline-block;width:728px;height:90px"></span></noscript>
+	<!-- ValueClick Media 468x60 and 728x90 Banner CODE for southparkx.net -->
+			</div>
+		</div>		<div id="index">
+			<div id="content">
+				<!-- Left Side -->
+								<div id="left">
+					<p align="center">
+						<a href="index.html" target="_blank"><img src="http://www.southparkx.net/images/spx_button.gif" alt="South Park"></a><br />
+						<a href="index.html" target="_blank"><strong>South Park Episodes</strong></a> <br /> <br />
+						
+						<a href="http://www.americandadx.com" target="_blank"><img src="http://www.americandadx.com/images/adx_link_logo.gif" alt="American Dad"></a><br />
+						<a href="http://www.americandadx.com" target="_blank"><strong>American Dad Episodes</strong></a>
+					</p>
+					<p align="center">
+					<a href="http://www.twitter.com/southparkx"><img src="http://twitter-badges.s3.amazonaws.com/follow_us-a.png" alt="Follow southparkx on Twitter"/></a>
+					<br /> <br />
+					<script type="text/javascript" src="http://static.ak.connect.facebook.com/connect.php/en_US"></script><script type="text/javascript">FB.init("f7ce5c7b11abe69b97b9c05266ce22a7");</script><fb:fan profile_id="10150150465100018" stream="0" connections="10" logobar="1" width="160"></fb:fan>
+					</p>
+					
+					<!-- Left Hand-Side Banner -->
+<!-- ValueClick Media 120x600 and 160x600 SkyScraper CODE for southparkx.net -->
+
+<noscript><span class="ad-removed" style="display:inline-block;width:160px;height:600px"></span></noscript>
+<!-- ValueClick Media 120x600 and 160x600 SkyScraper CODE for southparkx.net -->
+
+
+				</div>
+			
+				<!-- Middle Side -->
+				<div id="middle">
+										<div class="box episode">
+						<h2>Newest South Park Episode</h2>
+						<a href="/episode/crippled_summer/"><img src="/images/thumbnails/202.jpg" alt="Crippled Summer" /></a>
+
+						<dl>
+							<dt>Title:</dt>
+								<dd><a href="/episode/crippled_summer/">Crippled Summer</a></dd>
+
+							<dt class="double">Episode #:</dt>
+								<dd>Season 14</dd>
+								<dd>Episode 1407</dd>
+
+							<dt>Total Views:</dt>
+								<dd>41,980 Views</dd>
+
+							<dt>Air Date:</dt>
+								<dd>2010-04-28</dd>
+
+						</dl>
+
+						<p>Competition is the name of the game this summer. There is no time for Jimmy and his friends to slack off. They're working to be this year's champions at summer camp...</p>
+
+						<p class="more"><a href="/episode/crippled_summer/">Read more...</a></p>
+					</div>
+										<div class="box clip">
+						<h2>Random Clip</h2>
+						<a href="/clip/1311/south_park_mac_vs_pc/"><img src="/images/clips/1311.jpg" alt="" /></a>
+
+						<h3>Title:</h3>
+						<p><a href="/clip/1311/south_park_mac_vs_pc/">South Park Mac vs. PC</a></p>
+
+						<h3 class="length">Views:</h3>
+						<p class="length">13376</p>
+					</div>					
+										<!-- Middle Banner -->
+					<div class="mid-ad">
+						<!-- ValueClick Media 300x250 Medium Rectangle CODE for southparkx.net -->
+						
+						<noscript><span class="ad-removed" style="display:inline-block;width:300px;height:250px"></span></noscript>
+						<!-- ValueClick Media 300x250 Medium Rectangle CODE for southparkx.net -->
+
+					</div>
+										<div class="box episodes">
+						<h2>Past 5 South Park Episodes</h2>
+
+						<!-- Each episode has its own box -->
+						<div class="episode-box">
+							<h3><a href="http://www.southparkx.net/episode/crippled_summer/">Season 14 Episode 1407: Crippled Summer</a></h3>
+							<h4>Aired on Sunday, 04/28/2010 at 9:00pm on Comedy Central</h4>
+
+							<a href="http://www.southparkx.net/episode/crippled_summer/"><img src="/images/thumbnails/202.jpg" alt="Crippled Summer" /></a>
+
+							<p>Competition is the name of the game this summer. There is no time for Jimmy and his friends to slack off. They're working to be this year's champions at summer camp...</p>
+
+							<ul>
+							  <li><a href="http://digg.com/submit?phase=2&amp;url=http://www.southparkx.net/episode/crippled_summer/&amp;title=Crippled Summer" target="_blank"><img src="/images/digg.png" border="0" width="16" height="16" alt="Digg" title="Digg" /></a></li>
+							  <li><a href="http://del.icio.us/post" onclick="window.open('http://del.icio.us/post?v=4&noui&jump=close&url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title), 'delicious','toolbar=no,width=700,height=400'); return false;"><img src="/images/delicious.png" border="0" width="16" height="16" alt="del.icio.us" title="Post to del.icio.us" /></a></li>
+							  <li><a href="http://myweb2.search.yahoo.com/myresults/bookmarklet?t=Crippled Summer&u=http://www.southparkx.net/episode/crippled_summer/" target="_blank"><img src="/images/y.png" border="0" width="16" height="16" alt="Yahoo! MyWeb" title="Post to Yahoo! MyWeb" /></a></li>
+							  <li><a href="http://reddit.com/submit?url=http://www.southparkx.net/episode/crippled_summer/&title=Crippled Summer" target="_blank"><img src="/images/reddit.png" border="0" width="16" height="16" alt="reddit" title="reddit" /></a></li>
+							  <li><a href="http://furl.net/storeIt.jsp?t=Crippled Summer&u=http://www.southparkx.net/episode/crippled_summer/" target="_blank"><img src="/images/furl.png" border="0" width="16" height="16" alt="Furl" title="Furl" /></a></li>
+							  <li><a href="http://www.blinklist.com/index.php?Action=Blink/addblink.php&amp;Description=&amp;Url=http://www.southparkx.net/episode/crippled_summer/&amp;Title=Crippled Summer" target="_blank"><img src="/images/blinklist.png" border="0" width="16" height="16" alt="Blinklist" title="Blinklist" /></a></li>
+							  <li><a href="http://www.spurl.net/spurl.php?title=Crippled Summer&amp;url=http://www.southparkx.net/episode/crippled_summer/" target="_blank"><img src="/images/spurl.png" border="0" width="16" height="16" alt="Spurl" title="Spurl" /></a></li>
+							</ul>
+
+							<p class="discuss"><a href="http://www.southparkx.net/episode/crippled_summer/">Discuss, Rate, and Watch <strong>Crippled Summer</strong></a></p>
+						</div>
+						<!-- Each episode has its own box -->
+						<div class="episode-box">
+							<h3><a href="http://www.southparkx.net/episode/201/">Season 14 Episode 1320: 201</a></h3>
+							<h4>Aired on Sunday, 04/21/2010 at 9:00pm on Comedy Central</h4>
+
+							<a href="http://www.southparkx.net/episode/201/"><img src="/images/thumbnails/201.jpg" alt="201" /></a>
+
+							<p>The episode begins with a flashback of Mitch Connor in the Vietnam War, then it goes moves to the present where Cartman is questioning Mr...</p>
+
+							<ul>
+							  <li><a href="http://digg.com/submit?phase=2&amp;url=http://www.southparkx.net/episode/201/&amp;title=201" target="_blank"><img src="/images/digg.png" border="0" width="16" height="16" alt="Digg" title="Digg" /></a></li>
+							  <li><a href="http://del.icio.us/post" onclick="window.open('http://del.icio.us/post?v=4&noui&jump=close&url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title), 'delicious','toolbar=no,width=700,height=400'); return false;"><img src="/images/delicious.png" border="0" width="16" height="16" alt="del.icio.us" title="Post to del.icio.us" /></a></li>
+							  <li><a href="http://myweb2.search.yahoo.com/myresults/bookmarklet?t=201&u=http://www.southparkx.net/episode/201/" target="_blank"><img src="/images/y.png" border="0" width="16" height="16" alt="Yahoo! MyWeb" title="Post to Yahoo! MyWeb" /></a></li>
+							  <li><a href="http://reddit.com/submit?url=http://www.southparkx.net/episode/201/&title=201" target="_blank"><img src="/images/reddit.png" border="0" width="16" height="16" alt="reddit" title="reddit" /></a></li>
+							  <li><a href="http://furl.net/storeIt.jsp?t=201&u=http://www.southparkx.net/episode/201/" target="_blank"><img src="/images/furl.png" border="0" width="16" height="16" alt="Furl" title="Furl" /></a></li>
+							  <li><a href="http://www.blinklist.com/index.php?Action=Blink/addblink.php&amp;Description=&amp;Url=http://www.southparkx.net/episode/201/&amp;Title=201" target="_blank"><img src="/images/blinklist.png" border="0" width="16" height="16" alt="Blinklist" title="Blinklist" /></a></li>
+							  <li><a href="http://www.spurl.net/spurl.php?title=201&amp;url=http://www.southparkx.net/episode/201/" target="_blank"><img src="/images/spurl.png" border="0" width="16" height="16" alt="Spurl" title="Spurl" /></a></li>
+							</ul>
+
+							<p class="discuss"><a href="http://www.southparkx.net/episode/201/">Discuss, Rate, and Watch <strong>201</strong></a></p>
+						</div>
+						<!-- Each episode has its own box -->
+						<div class="episode-box">
+							<h3><a href="http://www.southparkx.net/episode/200/">Season 14 Episode 1319: 200</a></h3>
+							<h4>Aired on Sunday, 04/14/2010 at 9:00pm on Comedy Central</h4>
+
+							<a href="http://www.southparkx.net/episode/200/"><img src="images/thumbnails/200.jpg" alt="200" /></a>
+
+							<p>While on a school field trip to a fudge factory, Stan accidentally insults Tom Cruise again by calling him a "fudge packer" and sets off a chain reaction...</p>
+
+							<ul>
+							  <li><a href="http://digg.com/submit?phase=2&amp;url=http://www.southparkx.net/episode/200/&amp;title=200" target="_blank"><img src="/images/digg.png" border="0" width="16" height="16" alt="Digg" title="Digg" /></a></li>
+							  <li><a href="http://del.icio.us/post" onclick="window.open('http://del.icio.us/post?v=4&noui&jump=close&url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title), 'delicious','toolbar=no,width=700,height=400'); return false;"><img src="/images/delicious.png" border="0" width="16" height="16" alt="del.icio.us" title="Post to del.icio.us" /></a></li>
+							  <li><a href="http://myweb2.search.yahoo.com/myresults/bookmarklet?t=200&u=http://www.southparkx.net/episode/200/" target="_blank"><img src="/images/y.png" border="0" width="16" height="16" alt="Yahoo! MyWeb" title="Post to Yahoo! MyWeb" /></a></li>
+							  <li><a href="http://reddit.com/submit?url=http://www.southparkx.net/episode/200/&title=200" target="_blank"><img src="/images/reddit.png" border="0" width="16" height="16" alt="reddit" title="reddit" /></a></li>
+							  <li><a href="http://furl.net/storeIt.jsp?t=200&u=http://www.southparkx.net/episode/200/" target="_blank"><img src="/images/furl.png" border="0" width="16" height="16" alt="Furl" title="Furl" /></a></li>
+							  <li><a href="http://www.blinklist.com/index.php?Action=Blink/addblink.php&amp;Description=&amp;Url=http://www.southparkx.net/episode/200/&amp;Title=200" target="_blank"><img src="/images/blinklist.png" border="0" width="16" height="16" alt="Blinklist" title="Blinklist" /></a></li>
+							  <li><a href="http://www.spurl.net/spurl.php?title=200&amp;url=http://www.southparkx.net/episode/200/" target="_blank"><img src="/images/spurl.png" border="0" width="16" height="16" alt="Spurl" title="Spurl" /></a></li>
+							</ul>
+
+							<p class="discuss"><a href="http://www.southparkx.net/episode/200/">Discuss, Rate, and Watch <strong>200</strong></a></p>
+						</div>
+						<!-- Each episode has its own box -->
+						<div class="episode-box">
+							<h3><a href="http://www.southparkx.net/episode/you_have_0_friends/">Season 14 Episode 1318: You Have 0 Friends</a></h3>
+							<h4>Aired on Sunday, 04/07/2010 at 9:00pm on Comedy Central</h4>
+
+							<a href="http://www.southparkx.net/episode/you_have_0_friends/"><img src="/images/thumbnails/199.jpg" alt="You Have 0 Friends" /></a>
+
+							<p>Kyle "friends" the wrong person on Facebook and all of his old friends start deserting him.[2]. He turns to Stan for help and when he begs him to add him as a friend, Stan gets sucked into Facebook...</p>
+
+							<ul>
+							  <li><a href="http://digg.com/submit?phase=2&amp;url=http://www.southparkx.net/episode/you_have_0_friends/&amp;title=You Have 0 Friends" target="_blank"><img src="/images/digg.png" border="0" width="16" height="16" alt="Digg" title="Digg" /></a></li>
+							  <li><a href="http://del.icio.us/post" onclick="window.open('http://del.icio.us/post?v=4&noui&jump=close&url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title), 'delicious','toolbar=no,width=700,height=400'); return false;"><img src="/images/delicious.png" border="0" width="16" height="16" alt="del.icio.us" title="Post to del.icio.us" /></a></li>
+							  <li><a href="http://myweb2.search.yahoo.com/myresults/bookmarklet?t=You Have 0 Friends&u=http://www.southparkx.net/episode/you_have_0_friends/" target="_blank"><img src="/images/y.png" border="0" width="16" height="16" alt="Yahoo! MyWeb" title="Post to Yahoo! MyWeb" /></a></li>
+							  <li><a href="http://reddit.com/submit?url=http://www.southparkx.net/episode/you_have_0_friends/&title=You Have 0 Friends" target="_blank"><img src="/images/reddit.png" border="0" width="16" height="16" alt="reddit" title="reddit" /></a></li>
+							  <li><a href="http://furl.net/storeIt.jsp?t=You Have 0 Friends&u=http://www.southparkx.net/episode/you_have_0_friends/" target="_blank"><img src="/images/furl.png" border="0" width="16" height="16" alt="Furl" title="Furl" /></a></li>
+							  <li><a href="http://www.blinklist.com/index.php?Action=Blink/addblink.php&amp;Description=&amp;Url=http://www.southparkx.net/episode/you_have_0_friends/&amp;Title=You Have 0 Friends" target="_blank"><img src="/images/blinklist.png" border="0" width="16" height="16" alt="Blinklist" title="Blinklist" /></a></li>
+							  <li><a href="http://www.spurl.net/spurl.php?title=You Have 0 Friends&amp;url=http://www.southparkx.net/episode/you_have_0_friends/" target="_blank"><img src="/images/spurl.png" border="0" width="16" height="16" alt="Spurl" title="Spurl" /></a></li>
+							</ul>
+
+							<p class="discuss"><a href="http://www.southparkx.net/episode/you_have_0_friends/">Discuss, Rate, and Watch <strong>You Have 0 Friends</strong></a></p>
+						</div>
+						<!-- Each episode has its own box -->
+						<div class="episode-box">
+							<h3><a href="http://www.southparkx.net/episode/medicinal_fried_chicken/">Season 14 Episode 1317: Medicinal Fried Chicken</a></h3>
+							<h4>Aired on Sunday, 03/31/2010 at 9:00pm on Comedy Central</h4>
+
+							<a href="http://www.southparkx.net/episode/medicinal_fried_chicken/"><img src="/images/thumbnails/198.jpg" alt="Medicinal Fried Chicken" /></a>
+
+							<p>State Law in Colorado says it's legal to smoke pot if you have a physician's reference. Randy is the first-in-line to buy some but he's turned away because there's absolutely nothing wrong with him...</p>
+
+							<ul>
+							  <li><a href="http://digg.com/submit?phase=2&amp;url=http://www.southparkx.net/episode/medicinal_fried_chicken/&amp;title=Medicinal Fried Chicken" target="_blank"><img src="/images/digg.png" border="0" width="16" height="16" alt="Digg" title="Digg" /></a></li>
+							  <li><a href="http://del.icio.us/post" onclick="window.open('http://del.icio.us/post?v=4&noui&jump=close&url='+encodeURIComponent(location.href)+'&title='+encodeURIComponent(document.title), 'delicious','toolbar=no,width=700,height=400'); return false;"><img src="/images/delicious.png" border="0" width="16" height="16" alt="del.icio.us" title="Post to del.icio.us" /></a></li>
+							  <li><a href="http://myweb2.search.yahoo.com/myresults/bookmarklet?t=Medicinal Fried Chicken&u=http://www.southparkx.net/episode/medicinal_fried_chicken/" target="_blank"><img src="/images/y.png" border="0" width="16" height="16" alt="Yahoo! MyWeb" title="Post to Yahoo! MyWeb" /></a></li>
+							  <li><a href="http://reddit.com/submit?url=http://www.southparkx.net/episode/medicinal_fried_chicken/&title=Medicinal Fried Chicken" target="_blank"><img src="/images/reddit.png" border="0" width="16" height="16" alt="reddit" title="reddit" /></a></li>
+							  <li><a href="http://furl.net/storeIt.jsp?t=Medicinal Fried Chicken&u=http://www.southparkx.net/episode/medicinal_fried_chicken/" target="_blank"><img src="/images/furl.png" border="0" width="16" height="16" alt="Furl" title="Furl" /></a></li>
+							  <li><a href="http://www.blinklist.com/index.php?Action=Blink/addblink.php&amp;Description=&amp;Url=http://www.southparkx.net/episode/medicinal_fried_chicken/&amp;Title=Medicinal Fried Chicken" target="_blank"><img src="/images/blinklist.png" border="0" width="16" height="16" alt="Blinklist" title="Blinklist" /></a></li>
+							  <li><a href="http://www.spurl.net/spurl.php?title=Medicinal Fried Chicken&amp;url=http://www.southparkx.net/episode/medicinal_fried_chicken/" target="_blank"><img src="/images/spurl.png" border="0" width="16" height="16" alt="Spurl" title="Spurl" /></a></li>
+							</ul>
+
+							<p class="discuss"><a href="http://www.southparkx.net/episode/medicinal_fried_chicken/">Discuss, Rate, and Watch <strong>Medicinal Fried Chicken</strong></a></p>
+						</div>
+					</div>				</div>
+				
+				<!-- Right Side -->
+				<div id="right">
+										<div class="box popular">
+						<h2>Upcoming South Park Episode</h2>
+						<div class="upcoming-box">
+No upcoming episode information available.						</div>
+					</div>
+					
+												<br style="clear:both">
+					<div class="box news">
+						<h2>Recent News</h2>
+							<div class="first story">
+								<h3><a href="/news/hot_and_fresh_new_episode_added/">Hot and Fresh New Episode Added!</a></h3>
+								<h4>Posted on 04/02/2009</h4>
+								<p>Join us for the new season every Wednsday. New episode added called Eat,...</p>
+								<p class="more"><a href="/news/hot_and_fresh_new_episode_added/">Read more...</a></p>
+							</div>
+							<div class="story">
+								<h3><a href="/news/new_episode_added/">New Episode Added!</a></h3>
+								<h4>Posted on 03/26/2009</h4>
+								<p>The new episode is added entitled "Margaritaville". Enjoy!</p>
+								<p class="more"><a href="/news/new_episode_added/">Read more...</a></p>
+							</div>
+							<div class="story">
+								<h3><a href="/news/new_south_park_x/">New South Park X</a></h3>
+								<h4>Posted on 09/24/2008</h4>
+								<p>We lauched the new South Park X. Now South Park X will...</p>
+								<p class="more"><a href="/news/new_south_park_x/">Read more...</a></p>
+							</div>
+							<p class="more more-news"><a href="#">More News...</a></p>
+					</div>
+										<div class="box popular">
+						<h2>Random South Park Episodes</h2>
+						<div class="popular-box">
+							<a href="/episode/something_you_can_do_with_your_finger/"><img src="/images/thumbnails/57_small.jpg" alt="Something You Can Do with Your Finger " /></a>
+							<div class="info">
+								<h3><a href="/episode/something_you_can_do_with_your_finger/">Something You Can Do wi...</a></h3>
+								<h4>Season 4 Episode 409</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>07/12/2000</dd>
+
+									<dt>Total Views:</dt>
+										<dd>15,046</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/mr_garrison_s_fancy_new_vagina/"><img src="/images/thumbnails/126_small.jpg" alt="Mr. Garrison's Fancy New Vagina " /></a>
+							<div class="info">
+								<h3><a href="/episode/mr_garrison_s_fancy_new_vagina/">Mr. Garrison's Fancy Ne...</a></h3>
+								<h4>Season 9 Episode 901</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>03/09/2005</dd>
+
+									<dt>Total Views:</dt>
+										<dd>14,664</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/cartman_sucks/"><img src="images/thumbnails/155_small.jpg" alt="Cartman Sucks " /></a>
+							<div class="info">
+								<h3><a href="/episode/cartman_sucks/">Cartman Sucks </a></h3>
+								<h4>Season 11 Episode 1102</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>03/14/2007</dd>
+
+									<dt>Total Views:</dt>
+										<dd>23,972</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/cartman_gets_an_anal_probe/"><img src="images/thumbnails/1_small.jpg" alt="Cartman Gets an Anal Probe " /></a>
+							<div class="info">
+								<h3><a href="/episode/cartman_gets_an_anal_probe/">Cartman Gets an Anal Pr...</a></h3>
+								<h4>Season 1 Episode 101</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>08/13/1997</dd>
+
+									<dt>Total Views:</dt>
+										<dd>33,897</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/mecha_streisand/"><img src="/images/thumbnails/12_small.jpg" alt="Mecha-Streisand " /></a>
+							<div class="info">
+								<h3><a href="/episode/mecha_streisand/">Mecha-Streisand </a></h3>
+								<h4>Season 1 Episode 112</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>02/18/1998</dd>
+
+									<dt>Total Views:</dt>
+										<dd>7,969</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<p class="more more-newest"><a href="#">Refresh Random FG Episodes</a></p>
+					</div>					
+										<div class="box popular">
+						<h2>Popular South Park Episodes</h2>
+						<div class="popular-box">
+							<a href="/episode/the_china_probrem/"><img src="/images/thumbnails/175_small.jpg" alt="The China Probrem " /></a>
+							<div class="info">
+								<h3><a href="/episode/the_china_probrem/">The China Probrem </a></h3>
+								<h4>Season 12 Episode 1208</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>10/08/2008</dd>
+
+									<dt>Total Views:</dt>
+										<dd>127,796</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/the_ring/"><img src="/images/thumbnails/182_small.jpg" alt="The Ring " /></a>
+							<div class="info">
+								<h3><a href="/episode/the_ring/">The Ring </a></h3>
+								<h4>Season 13 Episode 1301</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>03/11/2009</dd>
+
+									<dt>Total Views:</dt>
+										<dd>127,236</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/elementary_school_musical/"><img src="/images/thumbnails/180_small.jpg" alt="Elementary School Musical " /></a>
+							<div class="info">
+								<h3><a href="/episode/elementary_school_musical/">Elementary School Musical </a></h3>
+								<h4>Season 12 Episode 1213</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>11/12/2008</dd>
+
+									<dt>Total Views:</dt>
+										<dd>101,874</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/about_last_night/"><img src="/images/thumbnails/179_small.jpg" alt="About Last Night" /></a>
+							<div class="info">
+								<h3><a href="/episode/about_last_night/">About Last Night</a></h3>
+								<h4>Season 12 Episode 1212</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>11/05/2008</dd>
+
+									<dt>Total Views:</dt>
+										<dd>97,327</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="popular-box">
+							<a href="/episode/fatbeard/"><img src="/images/thumbnails/188_small.jpg" alt="Fatbeard" /></a>
+							<div class="info">
+								<h3><a href="/episode/fatbeard/">Fatbeard</a></h3>
+								<h4>Season 13 Episode 1307</h4>
+								<dl>
+									<dt>Airdate:</dt>
+										<dd>04/22/2009</dd>
+
+									<dt>Total Views:</dt>
+										<dd>89,953</dd>
+
+									<dt>Rating:</dt>
+										<dd>8.5</dd>
+								</dl>
+							</div>
+						</div>
+						<p class="more more-newest"><a href="#">More Popular FG Episodes</a></p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="footer">
+			<p>Copyright &copy; 2008 - SouthParkX.net</p>
+			<ul id="bottom">
+				<li class="noborder"><a href="/contact">Contact Us</a></li>
+				<li><a href="/disclaimer">Disclaimer</a></li>
+				<li><a href="/privacy_policy">Privacy Policy</a></li>
+			</ul>
+
+			<ul id="seasons">
+				<li class="noborder"><strong>South Park Episodes:</strong></li>
+				<li class="noborder"><a href="/season_1/">Season 1</a></li>
+				<li><a href="/season_2/">Season 2</a></li>
+				<li><a href="/season_3/">Season 3</a></li>
+				<li><a href="/season_4/">Season 4</a></li>
+				<li><a href="/season_5/">Season 5</a></li>
+				<li><a href="/season_6/">Season 6</a></li>
+			</ul>
+			<br style="clear:both">
+			<ul id="seasons">
+				<li class="noborder"><strong>Other Animations:</strong></li>
+				<li class="noborder"><a href="index.html">South Park</a></li>
+				<li><a href="index.html">South Park</a></li>
+				<li><a href="http://www.americandadx.com">American Dad</a></li>
+			</ul>
+			<br style="clear:both">
+			<br />
+			South Park is a registered trademark of Twentieth Century Fox Film Corporation.. All related videos, clips, images etc. are copyrighted and owned by their respective owners.
+		</div>
+	</div>
+</body>
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+
+</html>

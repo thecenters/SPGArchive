@@ -1,0 +1,507 @@
+<!-- Copyright © South Park X Network | southparkx.net -->
+<html>
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><meta charset="utf-8"><script src="../../archive-page.js"></script>
+<meta name="title" content="South Park X">
+<meta name="keywords" content="southpark, south, park, x, episdoes, full, movie, movies, blu, bigger, longer, uncut, mp3, free, download, downloads, mp3s, cartman, stan, kyle, kenny, timmy, ike, pip, mr, cartoon, sp">
+<meta name="description" content="The biggest South Park site for downloads. We have the All of the Full Episodes, the Bigger, Longer & Uncut Movie available to download, MP3's, Icons, WinAmp Skins, 2D & 3D Images and MORE!">
+<title>South Park X Network | southparkx.net</title>
+<STYLE>
+A:link { COLOR: #FFFFFF; font-weight: bold; TEXT-DECORATION: none}
+A:visited { COLOR: #FFFFFF; font-weight: bold; TEXT-DECORATION: none}
+A:hover { COLOR: #a4aeb5; font-weight: bold; TEXT-DECORATION: underline}
+BODY {scrollbar-face-color: #40474F; scrollbar-shadow-color: #40474F;
+scrollbar-highlight-color: #40474F; scrollbar-3dlight-color: #000000;
+scrollbar-darkshadow-color: #000000; scrollbar-track-color: #000000;
+scrollbar-arrow-color: #C0C0C0}
+</STYLE>
+<script language="JavaScript" type="text/javascript"><!--
+function eps(){ 
+popup = window.open("#broken-downloads-episodes-html","","height=400,width=520,scrollbars=yes,left=20,top=20"); 
+} 
+function hosting(){
+popup = window.open("#broken-hosting-shtml","","height=400,width=520,scrollbars=yes,left=20,top=20");
+}
+var bookmarkurl="http://www.southparkx.net"
+var bookmarktitle="South Park X"
+function addbookmark(){
+window.external.AddFavorite(bookmarkurl,bookmarktitle)
+} 
+//--></script>
+</head>
+<body topmargin="0" leftmargin="0" bgcolor="#3E4649" text="#e3e3e3" background="../../_assets/missing-image.gif" data-original-src="images/back2.jpg">
+<div id="spg-archive-notice">Archived copy of southparkx.net, 2000. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<script language="JavaScript"><!--
+function hi(s)
+{
+if (document.all)
+s.style.backgroundColor = "#20272D";
+}
+function de(s)
+{
+if (document.all)
+s.style.backgroundColor = "";
+}
+//--></script>
+<script language="JavaScript">
+<!--
+function Item (url) {newWindow = window.open(url , "newWin", "width=520,height=400,left=20,top=20,resizable=no,menubar=no,directories=no,toolbar=no,scrollbars=1")}
+// -->
+</script>
+<table border="0" width="818" cellspacing="0" cellpadding="0">
+<tr>
+<td width="818">
+<table border="0" width="780" cellspacing="0" cellpadding="0">
+<tr>
+<td width="100%" valign="top"  background="#broken-page"">
+<table border="0" width="100%" cellspacing="0" cellpadding="0">
+<tr>
+<td width="312" valign="top"><font size="1" face="Verdana"><img border="0" src="../../_assets/missing-image.gif" data-original-src="images/logomain.jpg" width="312" height="75"></font></td>
+<td width="468" bgcolor="#20272D"><html>
+<head>
+<title>New Page 1</title>
+</head>
+<body>
+<p align="center"><font size="1" face="Verdana">Please Support Us By Visiting Our Sponsors</font>
+<!-- START SOUTHPARKX.NET IFRAME RICH MEDIA CODE -->
+<script language="javascript">
+<!-- /* © 2000 NETSHELTER.NET All Rights Reserved.*/ 
+var jar=new Date();
+var seconds=jar.getSeconds();
+var minutes=jar.getMinutes();
+var flash=seconds*minutes;
+var cgi='http://adserver.netshelter.net';
+var part1='<iframe src="'+cgi+'/serve.cgi?g=1&aid=SOUTHPARKX&m=1&id='+flash+'&d=iframe" ';
+var part2='height=60 width=468 border=0 marginheight=0 scrolling=no marginwidth=0 frameborder=no>';
+var part3='<a href="'+cgi+'/click.cgi?id='+flash+'" target="_top">';
+var part4='<img src="'+cgi+'/serve.cgi?g=1&aid=SOUTHPARKX&m=1&id='+flash+'" width=468 height=60 ';
+var part5='border=1 ALT="Click to Visit"></a></iframe>';
+document.write(part1+part2+part3+part4+part5);
+// -->
+</script>
+<noscript>
+<span class="ad-removed" style="display:inline-block;width:468px;height:60px"></span>
+</noscript>
+<!-- END SOUTHPARKX.NET IFRAME RICH MEDIA CODE -->
+</p>
+</body>
+</html></td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="0" cellpadding="0" height="604">
+<tr>
+<td width="150" background="../../_assets/missing-image.gif" data-original-src="images/back.jpg" valign="top" height="624">
+<table border="0" width="135" cellspacing="0" cellpadding="0">
+<tr>
+<td width="100%"><html>
+<head>
+<title>menu</title>
+</head>
+<body>
+<table border="0" width="100%" cellspacing="0" cellpadding="0">
+<tr>
+<td width="100%">
+<p align="center"></p>
+</td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%">
+<p align="center"><font size="1" face="Verdana">&nbsp;¤ <a href="index.shtml">HOME</a>&nbsp;¤&nbsp;</font></p>
+</td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤
+Vote For Us ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#external-http-www-sp50-net-rankem-cgi-id-sparkx" data-original-href="#external-www.sp50.net" data-original-href="http://www.sp50.net/rankem.cgi?id=sparkx" target="_blank">
+SP Top 50</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤ Forum ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#external-http-www-toonc-com-cgi-bin-ultimatebb-cgi" data-original-href="#external-www.toonc.com" data-original-href="http://www.toonc.com/cgi-bin/ultimatebb.cgi" target="_blank">ToonC Forum</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤
+Future ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="" onClick="this.style.behavior='url(#default#homepage)';this.setHomePage('http://www.southparkx.net');">
+Make Us Home</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="javascript:addbookmark()">
+Bookmark Us</a></font></td>
+</tr><tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;» <a href="#broken-page" data-original-href="emailfriend.shtml">E-mail
+a Friend</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤
+Originals ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#external-http-www-southparkx-net-cgi-bin-picture-frame-pl" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/cgi-bin/picture_frame.pl">2D Images</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="original_3d_images.shtml">3D Images</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="original_3d_series.shtml" data-spg-linked="">
+3D Series</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-original-animations-shtml" data-original-href="original_animations.shtml">Animations</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="original_calanders.shtml" data-spg-linked="">Calanders</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="ecards/cardcenter.shtml" data-spg-linked="">
+E-cards</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-merchandise-shtml" data-original-href="merchandise.shtml">Merchandise</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="ringtones.shtml" data-spg-linked="">Ringtones</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="sms.shtml" data-spg-linked="">SMS</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+Web Hosting</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="original_winamp_skins.shtml" data-spg-linked="">Winamp Skins</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤
+Downloads ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-episode-choose-shtml" data-original-href="episode_choose.shtml">
+Full Episodes</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-blu-shtml" data-original-href="downloads_blu.shtml">
+Full SP Movie</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-mp3s-shtml" data-original-href="downloads_mp3s.shtml">
+Full Albums</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-cursors-shtml" data-original-href="downloads_cursors.shtml">Cursors</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-flash-shtml" data-original-href="downloads_flash.shtml">Flash Anims</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-fonts-shtml" data-original-href="downloads_fonts.shtml">
+Fonts</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-games-shtml" data-original-href="downloads_games.shtml">
+Games</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-icons-shtml" data-original-href="downloads_icons.shtml">
+Icons</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-macstuff-shtml" data-original-href="downloads_macstuff.shtml">
+Mac Stuff</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-ssavers-shtml" data-original-href="downloads_ssavers.shtml">Screen Savers</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-specials-shtml" data-original-href="downloads_specials.shtml">
+Specials</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-downloads-themes-shtml" data-original-href="downloads_themes.shtml">
+Themes</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤ Information ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="episodeguide_1and2.shtml" data-spg-linked="">Episode Guide</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-episode-listing-shtml" data-original-href="episode_listing.shtml">Episode Listing</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="howkennydies.shtml" data-spg-linked="">Kenny Dies</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="whatkennysays.shtml" data-spg-linked=""> Kenny Says</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;» <a href="#broken-page" data-original-href="matt.shtml" data-spg-linked="">Matt
+Stone</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;» <a href="#broken-page" data-original-href="trey.shtml" data-spg-linked="">Trey
+Parker</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="show_information.shtml" data-spg-linked="">Show Info.</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤
+Links ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-links-shtml" data-original-href="links.shtml">Links</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-support-shtml" data-original-href="support.shtml">
+Support Us</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;</font></td>
+</tr>
+<tr>
+<td width="100%"><font size="1" face="Verdana">&nbsp;¤
+Other ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-contact-shtml" data-original-href="contact.shtml">
+Contact Us</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-disclaimer-shtml" data-original-href="disclaimer.shtml">
+Disclaimer</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-page" data-original-href="money.shtml" data-spg-linked="">
+Earn Money</a></font></td>
+</tr>
+<tr>
+<td onmouseover="hi(this)" onmouseout="de(this)" width="100%"><font size="1" face="Verdana">&nbsp;»
+<a href="#broken-privacypolicy-shtml" data-original-href="privacypolicy.shtml">
+Privacy State.</a></font></td>
+</tr>
+<tr>
+<td width="100%"><font face="Verdana" size="1">&nbsp;</font></td>
+</tr>
+</table>
+</body>
+</html></td>
+</tr>
+</table>
+<!-- START AFFILIATE TARGET POPUP CODE -->
+<IFRAME width="1" height="1" SCROLLING="no" FRAMEBORDER="0" FRAMESPACING="0" MARGINHEIGHT="0"
+MARGINWIDTH="0" BORDER="0" HSPACE="0" VSPACE="0"  src="../../_assets/missing-image.gif" data-original-src="http://server4.affiliatetarget.com/exitpop/pop.cgi?southparkx">
+</IFRAME>
+<Ilayer width="1" height="1" SCROLLING="no" FRAMEBORDER="0" FRAMESPACING="0" MARGINHEIGHT="0"
+MARGINWIDTH="0" BORDER="0" HSPACE="0" VSPACE="0"  src="../../_assets/missing-image.gif" data-original-src="http://server4.affiliatetarget.com/exitpop/pop.cgi?southparkx">
+</Ilayer>
+<!-- END AFFILIATE TARGET POPUP CODE -->
+</td>
+<td width="630" valign="top" bgcolor="#000000" height="624">
+<table border="0" width="100%" cellspacing="0" cellpadding="0">
+<tr>
+<td valign="top">
+<!-- NP v3.7.5 -->
+<a name="newsitem986806346,74468,"></a>
+<hr noshade size="1" color="#000000"><div align="center"><center><TABLE cellSpacing=1 cellPadding=1 width="95%" bgColor=#000000 border=0><TBODY><TR bgColor=#444c4f><TD width="58%"><B><FONT color=#ffffff size="1" face="Verdana">Full Episodes DOWN also a few sites too</FONT></B></TD><TD width="42%"><DIV align=right><B><FONT color=#ffffff size="1" face="Verdana">6:52 Monday, 9 April, 2001</FONT></B></DIV></TD></TR><TR bgColor=#565e61><TD colSpan=2 height=38><TABLE cellPadding=5 width="100%" border=0><TBODY><TR><TD vAlign=center width="65%" height=49><font size="1" face="Verdana">The South Park Full Episodes section is down! The mirrors are still online but none of the other links are working. This is due to the server that they were hosted on going down. I am working on getting the episodes back online real soon so don't worry about that!  Also, any e-mails you send to me about this will just be deleted from now on. Sorry.<br><br>Also, as you may have have seen or heard Kenny's Dead has been closed, temporarily of course, I think this is due to the fact that Alex has been pretty busy lately and hasn't had much time to keep the site up-to-date and basically there hasn't been much news around the South Park scene just now so the well acclaimed South Park News site: The South Park Source has also closed. Alex did a lot of the work for the site too.<br><br>Lastly, there hasn't been much updateing around here lately either, again this is due to the fact that there hasn't really been much news in the South Park area lately, I think everyone is just waiting for Season 5 to be aired which will be soon. Well.. thats all for just now, but check back in the next few days for 2 new Original 3D Images and also the Original 3D April Calander.</font></TD></TR></TBODY></TABLE></TD></TR></center><TR bgColor=#444c4f><TD colSpan=2><p align="right"><font face="Verdana" size="1"><b>-<a href="mailto:s***@southparkx.net">Sam</a></b></font></TD></TR></TBODY></TABLE></div>
+<a name="newsitem986123700,32890,"></a>
+<hr noshade size="1" color="#000000"><div align="center"><center><TABLE cellSpacing=1 cellPadding=1 width="95%" bgColor=#000000 border=0><TBODY><TR bgColor=#444c4f><TD width="58%"><B><FONT color=#ffffff size="1" face="Verdana">Merchandise and MP3 Mirrors</FONT></B></TD><TD width="42%"><DIV align=right><B><FONT color=#ffffff size="1" face="Verdana">9:15 Sunday, 1 April, 2001</FONT></B></DIV></TD></TR><TR bgColor=#565e61><TD colSpan=2 height=38><TABLE cellPadding=5 width="100%" border=0><TBODY><TR><TD vAlign=center width="65%" height=49><font size="1" face="Verdana">Hi everyone. At last we have the <a href="#broken-merchandise-shtml" data-original-href="merchandise.shtml">South Park Merchandise Section </a>online now.  Head on over to the <a href="#broken-merchandise-shtml" data-original-href="merchandise.shtml">Originals Section, Merchandise</a> where you buy your very own South Park Merch.  Everything and anything from, T-shirts, to Mugs, to Stickers and Posters, Caps and Hats too!  So, head on over to the <a href="#broken-merchandise-shtml" data-original-href="merchandise.shtml">South Park Merchandise Section</a> now.<br><br>Also, after a long time coming we have all of the <a href="#broken-downloads-mp3s-shtml" data-original-href="downloads_mp3s.shtml">South Park MP3's</a> online again.  Sorry for the delay here.  We have Mirrors for everysingle mp3 from all 3 albums.  Thanx to South Park Downloads (.com).  Head on over to the <a href="#broken-downloads-mp3s-shtml" data-original-href="downloads_mp3s.shtml">South Park Full MP3 Albums</a> now. That's all for just now.</font></TD></TR></TBODY></TABLE></TD></TR></center><TR bgColor=#444c4f><TD colSpan=2><p align="right"><font face="Verdana" size="1"><b>-<a href="mailto:s***@southparkx.net">Sam</a></b></font></TD></TR></TBODY></TABLE></div>
+<a name="newsitem985699264,11234,"></a>
+<hr noshade size="1" color="#000000"><div align="center"><center><TABLE cellSpacing=1 cellPadding=1 width="95%" bgColor=#000000 border=0><TBODY><TR bgColor=#444c4f><TD width="58%"><B><FONT color=#ffffff size="1" face="Verdana">Brand New Original 3D Image</FONT></B></TD><TD width="42%"><DIV align=right><B><FONT color=#ffffff size="1" face="Verdana">10:21 Tuesday, 27 March, 2001</FONT></B></DIV></TD></TR><TR bgColor=#565e61><TD colSpan=2 height=38><TABLE cellPadding=5 width="100%" border=0><TBODY><TR><TD vAlign=center width="65%" height=49><font size="1" face="Verdana">Yet again Brandon has created another amazing Original 3D Image. This one is from the latest of the Season 4 Episodes in which Stan and Kyle have some smokes!  Anyway, head on over to the <a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/original_3d_images.shtml" data-spg-linked="">Original 3D Image</a> section and check it out now!  Great work Brandon nice one.<br><br>Also, in the next week or so, South Park X will have its own Merchandise section online, in which you can buy original South Park merchandise at a very small price.  Check back soon for that!</font></TD></TR></TBODY></TABLE></TD></TR></center><TR bgColor=#444c4f><TD colSpan=2><p align="right"><font face="Verdana" size="1"><b>-<a href="mailto:s***@southparkx.net">Sam</a></b></font></TD></TR></TBODY></TABLE></div>
+<a name="newsitem985345416,14504,"></a>
+<hr noshade size="1" color="#000000"><div align="center"><center><TABLE cellSpacing=1 cellPadding=1 width="95%" bgColor=#000000 border=0><TBODY><TR bgColor=#444c4f><TD width="58%"><B><FONT color=#ffffff size="1" face="Verdana">New Section and New 3D Image</FONT></B></TD><TD width="42%"><DIV align=right><B><FONT color=#ffffff size="1" face="Verdana">8:03 Friday, 23 March, 2001</FONT></B></DIV></TD></TR><TR bgColor=#565e61><TD colSpan=2 height=38><TABLE cellPadding=5 width="100%" border=0><TBODY><TR><TD vAlign=center width="65%" height=49><font size="1" face="Verdana">That's right.  At last we have another new section and also a brand new <a href="#broken-page" data-original-href="original_3d_images.shtml" data-spg-linked="">Original 3D Image</a> created by our own Brandon!  Head on over to the <a href="#broken-page" data-original-href="original_3d_images.shtml" data-spg-linked="">Original 3D Images</a> section now and check it out.  It's a picture of Kenny as an Angel!<br><br>As for the new section, along the lines of introducing Free SMS messaging we have free South Park Ringertones for your mobile phone. Head on over to the <a href="#broken-page" data-original-href="ringtones.shtml" data-spg-linked="">Original Ringtones section</a> now and check them out!</font></TD></TR></TBODY></TABLE></TD></TR></center><TR bgColor=#444c4f><TD colSpan=2><p align="right"><font face="Verdana" size="1"><b>-<a href="mailto:s***@southparkx.net">Sam</a></b></font></TD></TR></TBODY></TABLE></div>
+<a name="newsitem985270737,19168,"></a>
+<hr noshade size="1" color="#000000"><div align="center"><center><TABLE cellSpacing=1 cellPadding=1 width="95%" bgColor=#000000 border=0><TBODY><TR bgColor=#444c4f><TD width="58%"><B><FONT color=#ffffff size="1" face="Verdana">Updated layout and Full Episodes</FONT></B></TD><TD width="42%"><DIV align=right><B><FONT color=#ffffff size="1" face="Verdana">11:18 Thursday, 22 March, 2001</FONT></B></DIV></TD></TR><TR bgColor=#565e61><TD colSpan=2 height=38><TABLE cellPadding=5 width="100%" border=0><TBODY><TR><TD vAlign=center width="65%" height=49><font size="1" face="Verdana">Hi again, at last the <b>Full Episodes</b> are back online!  Sorry for the downtime but they are ALL back online and are available for you to download.  Head on over to the <a href="#broken-episode-choose-shtml" data-original-href="episode_choose.shtml">Full Episodes Section</a> now and start downloading.<br><br>Secondly I have modified the layout slightly. Hope there are no problems with it and if there are please <a href="mailto:s***@southparkx.net">E-mail me</a>.<br><br>Lastly, I have two new sections online, <a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/sms.shtml" data-spg-linked="">SMS</a> and <a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/ecards/cardcenter.shtml" data-spg-linked="">E-cards</a>, please check them out and make sure they work ok.  Again if there are any problems please <a href="mailto:s***@southparkx.net">E-mail me</a>.</font></TD></TR></TBODY></TABLE></TD></TR></center><TR bgColor=#444c4f><TD colSpan=2><p align="right"><font face="Verdana" size="1"><b>-<a href="mailto:s***@southparkx.net">Sam</a></b></font></TD></TR></TBODY></TABLE></div>
+<a name="newsitem985054611,48577,"></a>
+<hr noshade size="1" color="#000000"><div align="center"><center><TABLE cellSpacing=1 cellPadding=1 width="95%" bgColor=#000000 border=0><TBODY><TR bgColor=#444c4f><TD width="58%"><B><FONT color=#ffffff size="1" face="Verdana">South Park Nominated Again</FONT></B></TD><TD width="42%"><DIV align=right><B><FONT color=#ffffff size="1" face="Verdana">23:16 Monday, 19 March, 2001</FONT></B></DIV></TD></TR><TR bgColor=#565e61><TD colSpan=2 height=38><TABLE cellPadding=5 width="100%" border=0><TBODY><TR><TD vAlign=center width="65%" height=49><font size="1" face="Verdana">Well it looks like South Park has been Nominated for yet another Award again.  This time at the "15th Annual American Comedy Awards" in Los Angeles.<br>South Park has been nominated along with 'The Simpsons' and 'King of The Hill' for Funniest Animated TV Series.<br>The 15th Annual American Comedy Awards will air on Comedy Central, Wednesday, April 25th at 8pm.<br>Check out the <a href="#external-http-tv-zap2it-com-news-tvnewsdaily-html-15986" data-original-href="#external-tv.zap2it.com" data-original-href="http://tv.zap2it.com/news/tvnewsdaily.html?15986" target="_blank">Full Article here</a>.  That's about all just now, check back soon.</font></TD></TR></TBODY></TABLE></TD></TR></center><TR bgColor=#444c4f><TD colSpan=2><p align="right"><font face="Verdana" size="1"><b>-<a href="mailto:s***@southparkx.net">Sam</a></b></font></TD></TR></TBODY></TABLE></div>
+<hr noshade size="1" color="#000000">
+<center>
+<TABLE cellSpacing=1 cellPadding=1 width="95%" bgColor=#000000 border=0>
+<TBODY>
+<TR bgColor=#444c4f>
+<TD width="50%" align="center">
+<font face="Verdana" size="1">&nbsp;¤
+Mailing List ¤&nbsp;</font>
+</TD>
+<TD width="50%" align="center">
+<font face="Verdana" size="1">&nbsp;¤
+Net Search ¤&nbsp;</font>
+</TD>
+</TR>
+<TR bgColor=#565e61>
+<TD>
+<!--MailingList-->
+<form method="POST" action="http://www.southparkx.net/cgi-bin/FormMail.pl" name="MailingList">
+<p align="center">
+<font face="Verdana" size="1">
+<input type="hidden" name="recipient" value="s***@southparkx.net">
+<input type="hidden" name="subject" value="MailingList">
+<input type="hidden" name="redirect" value="http://www.southparkx.net/thanx.shtml">
+Your E-mail:<br></font>
+<input type="text" name="Email_Address" size="25" STYLE="font-family: Verdana; font-size: 8pt; background-color: #444c4f; color: #FFFFFF; border: 1px solid #000000" onMouseOver="this.style.background='#808080'" onMouseOut="this.style.background='#444c4f'">
+<br>
+<input type="submit" value="  Join  " STYLE="border: 1px solid #000000; background-color: #444c4f; color: #FFFFFF; font-family: Verdana; font-weight: bold; cursor: hand; font-size: 8pt" onMouseOver="this.style.background='#808080'" onMouseOut="this.style.background='#444c4f'">
+</form>
+<!--/MailingList-->
+</TD>
+<TD>
+<!--Search-->
+<form action=http://www.searchtraffic.com/search.php3   method=GET>
+<p aligh="center" align="center">
+<font face="Verdana" size="1">
+Search Term:<br></font>
+<input TYPE=hidden VALUE="spxnet" NAME="l">
+<input type=”text” size="25" name="term" value="" STYLE="font-family: Verdana; font-size: 8pt; background-color: #444c4f; color: #FFFFFF; border: 1px solid #000000" onMouseOver="this.style.background='#808080'" onMouseOut="this.style.background='#444c4f'">
+<br>
+<input type=submit value="  Search  " STYLE="border: 1px solid #000000; background-color: #444c4f; color: #FFFFFF; font-family: Verdana; font-weight: bold; cursor: hand; font-size: 8pt" onMouseOver="this.style.background='#808080'" onMouseOut="this.style.background='#444c4f'">
+</form>
+<!--/Search-->
+</TD>
+</TR>
+</TBODY>
+</TABLE>
+</center>
+<hr noshade size="1" color="#000000"></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="0" cellpadding="0">
+<tr>
+<td width="134" valign="bottom"><!-- BEGIN WEBSIDESTORY CODE -->
+<p align="center"><script language="javascript"> var test=0;</script> <SCRIPT LANGUAGE="javascript">
+if (test==0) { var dt=0, sv=10, ss="na",sc="na",ln="",pl="",rf="",bn="",ja="",bv=0,x1="",x2="",x3="",arg="";
+rf=escape(document.referrer)+"";if((rf=="undefined")||(rf=="")){rf="bookmark";}
+bv=Math.round(parseFloat(navigator.appVersion)*100);bn=navigator.appName;
+if(bn!="Netscape"){dt=(new Date()).getHours();};if(bn.substring(0,9)=="Microsoft"){bn="MSIE";}
+if((bn=="MSIE")&&(parseInt(bv)==2)){bv=302;};ja="na";
+x1="<a href="#external-http-rd1-hitbox-com-rd-acct-wq500512bcdc55en0" data-original-href="#external-rd1.hitbox.com" data-original-href="http://rd1.hitbox.com/rd?acct=WQ500512BCDC55EN0" target='_top'>";
+x2="<span class="ad-removed" style="display:inline-block;width:88px;height:62px"></span></a>";
+arg="&bn="+bn+"&bv="+bv+"&ss="+ss+"&sc="+sc+"&dt="+dt+"&sv="+sv;
+arg+="&ja="+ja+"&rf="+rf+"&ln="+ln+"&pl="+escape(pl);document.write(x1+x2+arg+x3);}</SCRIPT>
+<script language="javascript1.2">document.write("<");document.write("!--  ");</script>
+<noscript><span class="ad-removed" style="display:inline-block;width:88px;height:62px"></span></noscript>
+<script language="javascript1.2"> document.write("  --");document.write(">");</script></p>
+<!-- END WEBSIDESTORY CODE  --></td>
+<td width="646" valign="bottom"><html>
+<head>
+<title>bottom</title>
+</head>
+<body>
+<div align="center">
+<center>
+<table border="0" width="95%" cellspacing="1" cellpadding="3">
+<tr>
+<td width="100%" align="center" colspan="5"><font size="1" face="Verdana">&nbsp;&nbsp;¤
+Affiliates ¤&nbsp;</font></td>
+</tr>
+<tr>
+<td width="20%" align="center"><font size="1" face="Verdana"><a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/cgi-bin/clickcount.cgi?action=jump&amp;amp;URL=http://www.stanzhouse.com" target="_blank"><img border="0" src="../../_assets/missing-image.gif" data-original-src="images/sh.jpg" width="88" height="31"></a></font></td>
+<td width="20%" align="center"><font size="1" face="Verdana"><a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/cgi-bin/clickcount.cgi?action=jump&amp;amp;URL=http://www.southparkhell.com" target="_blank"><img border="0" src="../../_assets/missing-image.gif" data-original-src="images/sphell.gif" width="88" height="31"></a></font></td>
+<td width="20%" align="center"><font size="1" face="Verdana"><a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/cgi-bin/clickcount.cgi?action=jump&amp;amp;URL=http://www.totallysouthpark.co.uk" target="_blank"><img border="0" src="../../_assets/missing-image.gif" data-original-src="images/tsp.gif" width="88" height="33"></a></font></td>
+<td width="20%" align="center"><font size="1" face="Verdana"><a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/cgi-bin/clickcount.cgi?action=jump&amp;amp;URL=http://source.starkspond.com" target="_blank"><img border="0" src="../../_assets/missing-image.gif" data-original-src="images/sps.gif" width="88" height="31"></a></font></td>
+<td width="20%" align="center" rowspan="2"><font size="1" face="Verdana"><a href="#broken-page" data-original-href="support.shtml"><img border="0" src="../../south-park-games-portal/2001-2003/images/spx.gif" data-original-src="images/spx.gif" width="88" height="31" data-spg-stock="" title="Same picture, saved from spgames.southparkx.net"><br>
+Link To Us</a></font></td>
+</tr>
+<tr>
+<td width="20%" align="center"><!-- Begin The Pingaling Exchange Code -->
+<P><CENTER><NOSCRIPT><A href="#broken-page" data-original-href="#external-exchange.pingaling.com" data-original-href="http://exchange.pingaling.com/cgi-bin/button.pl?member=spx;banner=NonSSI;page=01" TARGET="_blank"><IMG src="../../_assets/missing-image.gif" data-original-src="http://exchange.pingaling.com/cgi-bin/button.pl?member=spx;page=01" WIDTH=88 HEIGHT=31 ALT="The Pingaling Exchange" BORDER=0></A></NOSCRIPT></CENTER><!-- End The Pingaling Exchange Code --> </td>
+<td width="20%" align="center"><a href="#broken-page" data-original-href="#external-www.sp50.net" data-original-href="http://www.sp50.net/rankem.cgi?id=sparkx" target="_blank"><img border="0" src="../_Unrelated/shared/images/sp50.gif" data-spg-found="" data-original-src="images/sp50.gif" width="88" height="31"></a></td>
+<td width="20%" align="center"><a href="#broken-page" data-original-href="#external-www.southparkx.net" data-original-href="http://www.southparkx.net/cgi-bin/clickcount.cgi?action=jump&amp;amp;URL=http://www.spdownloads.com" target="_blank"><img border="0" src="../../_assets/missing-image.gif" data-original-src="http://www.spdownloads.com/affiliates/spdownloadsbutton.gif" alt="South Park Downloads" width="88" height="31"></a></td>
+<td width="20%" align="center"><a href="mailto:s***@southparkx.net"><font size="1" face="Verdana">Your
+Site Here</font></a></td>
+</tr>
+</table>
+</center>
+</div>
+<div align="center">
+<center>
+<table border="0" width="96%" cellspacing="0" cellpadding="0">
+<tr>
+<td width="60"><a href="#broken-page" data-original-href="#external-www.netshelter.net" data-original-href="http://www.netshelter.net" target="_blank"><img border="0" src="../../_assets/missing-image.gif" data-original-src="images/ns.gif" width="50" height="60"></a></td>
+<td width="100%" align="center"><font face="Verdana" size="1"><b>Welcome
+to the Disclaimer</b>: This website was created by
+Sam Brown and everything is copyright of their
+respective owners. Credit is given where it's due.
+South Park X Network is not affiliated in any way with
+Comedy Partners / Comedy Central and is in no way
+associated with the creators of South Park.</font></td>
+<td width="88"><img border="0" src="../../_assets/missing-image.gif" data-original-src="images/chef.jpg" width="80" height="79"></td>
+</tr>
+</table>
+</center>
+</div></body>
+</html>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+<!-- Copyright © South Park X Network | southparkx.net -->
