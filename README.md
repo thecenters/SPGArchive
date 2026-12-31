@@ -125,13 +125,11 @@ To browse, download the whole project and open `index.html` in a web browser. It
 
 Email and IP addresses in the saved pages are partly hidden, like `j***@example.com`. Ads and trackers were removed.
 
-If a page shows something about you that you want hidden or taken down, [open an issue](https://github.com/thecenters/SPGArchive/issues) with a link to the page. Please don't repeat the private details in the issue, because issues are public.
+If a page shows something about you that you want hidden or taken down, tell us on [Discord](https://discord.gg/7CwxyThpJ6) which page it is. Please don't repeat the private details in a public channel.
 
 ## You can help
 
-**Join us on [Discord](https://discord.gg/7CwxyThpJ6)** to talk about the old games and sites, or to share what you have.
-
-Do you have old files, screenshots, backups or memories from the SPG days? [Open an issue](https://github.com/thecenters/SPGArchive/issues) and say what you have. It also helps to report a wrong picture, a wrong date, or a link that should work.
+Do you have old files, screenshots, backups or memories from the SPG days? **Join us on [Discord](https://discord.gg/7CwxyThpJ6)** and say what you have. It also helps to report a wrong picture, a wrong date, or a link that should work.
 
 ## Where it came from
 
