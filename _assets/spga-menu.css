@@ -1,0 +1,158 @@
+/* The saved rectangular areas set the position and size of every link. */
+#spga-menu {
+  display: inline-block;
+  position: relative;
+  isolation: isolate;
+  vertical-align: top;
+  width: 110px;
+  height: 469px;
+  background: black;
+  color: #c4cbd3;
+  text-align: center;
+}
+#spga-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  box-sizing: border-box;
+  color: white;
+  font: bold italic 15px/1 "Arial Narrow", Arial, sans-serif;
+  text-decoration: none;
+  text-shadow: 1px 2px 1px #000, 0 0 3px #000;
+}
+#spga-menu a:focus-visible { outline: 2px dotted yellow; outline-offset: -3px; }
+#spga-menu a:hover, #spga-menu a:focus-visible { color: #62ff3a; }
+#spga-menu a[data-spg-quiet] { font-size: 13px; }
+#spga-menu a[data-spg-quiet]:hover { color: #fff !important; }
+
+/* The two sizes of the old side menu. The nine-link version left an
+   opening between Reviews and Requests where the other one had two links. */
+#spga-menu:not(.spga-8) {
+  background:
+    linear-gradient(90deg, #000, #41454b 7%, #101010 12%, #101010 88%, #474c53 93%, #000);
+}
+#spga-menu:not(.spga-8) a::before,
+#spga-menu:not(.spga-8) a::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  clip-path: polygon(0 7px, 7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%);
+}
+#spga-menu:not(.spga-8) a::before {
+  left: calc(0px - var(--x));
+  width: 110px;
+  height: 38px;
+  background: linear-gradient(#f5f6ff, #747d86 10%, #222633 40%, #050509 55%, #778796 92%, #0d111a);
+}
+#spga-menu:not(.spga-8) a::after {
+  left: calc(3px - var(--x));
+  width: 104px;
+  height: 32px;
+  background:
+    linear-gradient(100deg, #fff3 5%, transparent 9%, transparent 93%, #8dff44 94% 95%, #000 96%),
+    linear-gradient(#101820 1%, #526577b3 4%, #253441d9 43%, #000d 51%, #0f141dcc 88%, #647281 98%),
+    url("../beamer-games-online/other-copies/beamer.spgarchives.com-2004-2005/pics/other/spgalogoshots.jpg") var(--y) 50%;
+}
+#spga-menu.spga-9::before {
+  content: "";
+  position: absolute;
+  top: 166px;
+  left: 5px;
+  width: 98px;
+  height: 55px;
+  border: 1px solid #767a80;
+  background: #000 url("../spg-archives/other-copies/logos-and-game-pictures/Logos/Buttons/SPGAButtonStan-Large.png") center/98px auto no-repeat;
+  box-shadow: 0 0 0 2px #000, inset 0 0 4px #888;
+}
+#spga-menu.spga-10 { width: 97px; height: 400px; }
+#spga-menu.spga-10 a::before {
+  width: 97px;
+  height: 35px;
+  background: linear-gradient(#ccc, #888 8%, #111 46%, #555 92%, #999);
+}
+#spga-menu.spga-10 a::after {
+  width: 91px;
+  height: 30px;
+  background: linear-gradient(90deg, #000, #191919 16%, #000 86%, #252525 90%, #09ef00 91%, #035006 94%, #111 95%);
+}
+#spga-menu:not(.spga-8) a:hover::after,
+#spga-menu:not(.spga-8) a:focus-visible::after { filter: brightness(1.6); }
+
+/* The 2003 header survives as a thumbnail in South Park X's links page.
+   The pictures here come from the SPX gallery and Beamer's site. */
+#spga-menu.spga-8 {
+  width: 719px;
+  height: 250px;
+  color: #d7dfff;
+  background: #000;
+}
+#spga-menu.spga-8::before {
+  content: "";
+  position: absolute;
+  inset: 166px 0 0;
+  background: linear-gradient(#4d5ed3, #111974 7%, #080d4c 22%, #142268 42%, #000643 100%);
+  clip-path: polygon(0 0, 21% 0, 27% 16%, 54% 16%, 60% 0, 82% 0, 86% 18%, 100% 18%, 100% 100%, 0 100%);
+}
+#spga-menu.spga-8 strong {
+  display: block;
+  position: relative;
+  height: 181px;
+  padding-left: 32px;
+  font: bold 53px/1.25 "Comic Sans MS", "Trebuchet MS", sans-serif;
+  letter-spacing: 1px;
+  color: #223881;
+  text-shadow: -2px -2px 1px #c3d6ff, -1px -1px 1px #809edf, 2px 2px 1px #060b32, 3px 3px 2px #999;
+}
+#spga-menu.spga-8::after {
+  content: "Gaming at the Extreme!";
+  position: absolute;
+  left: 5px;
+  top: 141px;
+  font: bold italic 18px/1.1 "Trebuchet MS", Arial, sans-serif;
+  color: #f7e7a8;
+  text-shadow: 1px 2px #000, 0 0 4px #000;
+}
+#spga-menu.spga-8 strong::before,
+#spga-menu.spga-8 strong::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+}
+#spga-menu.spga-8 strong::before {
+  top: 3px;
+  left: 24px;
+  width: 178px;
+  height: 166px;
+  background: url("../south-park-x/_Unrelated/shared/gallery/3D_Images/cartman.jpg") -88px -42px / 355px 266px;
+  clip-path: path("M78 6Q91 -4 105 6Q133 10 147 35Q158 48 152 58Q152 77 142 89Q161 98 171 109Q185 132 163 133Q161 145 155 149L155 162H29L27 150Q17 145 15 130Q-6 133 5 111Q19 96 38 87Q29 72 30 57Q23 51 35 36Q49 11 78 6Z");
+  filter: brightness(.8);
+}
+#spga-menu.spga-8 strong::after {
+  top: 1px;
+  right: 25px;
+  width: 157px;
+  height: 189px;
+  background: url("../beamer-games-online/other-copies/beamer.spgarchives.com-2004-2005/pics/site/bgologo.jpg") -700px -214px / 882px 419px;
+  clip-path: path("M5 15Q14 6 40 7L49 3L48 0L80 0L84 5Q119 8 137 22L135 31L135 60L139 89L122 110L135 139L130 142L123 138L115 151L121 165L99 165L23 164L22 155L3 154L1 135L16 110L3 92L4 29Z");
+  filter: brightness(.9);
+}
+#spga-menu.spga-8 a {
+  text-transform: uppercase;
+  color: #c7d4ff;
+  font: bold 21px/1 "Trebuchet MS", Arial, sans-serif;
+  letter-spacing: 1px;
+  text-shadow: 1px 2px 1px #00001c, 0 0 4px #627ff1;
+}
+#spga-menu.spga-8 a[data-spg-quiet] { font-size: 18px; }
+#spga-menu.spga-8 a:last-of-type {
+  color: #ff6159;
+  font: bold italic 12px/1 Arial, sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+}
+#spga-menu.spga-8 a:hover, #spga-menu.spga-8 a:focus-visible {
+  text-decoration: underline;
+  color: #fff;
+}

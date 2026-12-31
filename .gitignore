@@ -1,0 +1,40 @@
+# This folder is built by a script, which picks every file by name.
+# These rules are a second check, so private or stray files never get uploaded.
+
+# Notes for agents, private records and lists
+/AGENTS.md
+/CLAUDE.md
+/.claude/
+/spgarchive-private/
+privacy_review*
+MOVED-TO-D.txt
+*.csv
+*.sql
+*.xlsx
+
+# Passwords and keys
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Games and downloads
+*.zip
+*.rar
+*.7z
+*.exe
+*.ccn
+*.mp3
+# (one saved page is in a folder called shtml.exe)
+!*.exe/
+
+# Files that Windows, macOS and editors leave behind
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.tmp
+*.bak
+~$*
