@@ -1,0 +1,234 @@
+<HTML><HEAD><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../archive-page.js"></script><TITLE>Brandon's South Park Games</TITLE>
+<META http-equiv=Content-Type content="text/html; charset=utf-8">
+<META http-equiv=Content-Language content=en-us>
+<STYLE type=text/css>A:link {
+COLOR: #4263b5; FONT-FAMILY: Verdana; TEXT-DECORATION: none
+}
+A:visited {
+COLOR: #4263b5; FONT-FAMILY: Verdana; TEXT-DECORATION: none
+}
+A:active {
+COLOR: #4263b5; FONT-FAMILY: Verdana; TEXT-DECORATION: none
+}
+A:hover {
+COLOR: #000000; FONT-FAMILY: Verdana; TEXT-DECORATION: none; 8pt:
+}
+</STYLE>
+<script language="JavaScript1.2">
+<!--
+
+/*
+Contractible Headers Script- © Dynamic Drive (www.dynamicdrive.com)
+For full source code, 100's more DHTML scripts, and TOS, 
+Visit http://www.dynamicdrive.com
+*/
+
+var ns6=document.getElementById&&!document.all?1:0
+
+var head="display:''"
+var folder=''
+
+function expandit(curobj){
+folder=ns6?curobj.nextSibling.nextSibling.style:document.all[curobj.sourceIndex+1].style
+if (folder.display=="none")
+folder.display=""
+else
+folder.display="none"
+}
+
+//-->
+</script>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Gilbert Davis -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+function loadImages() {
+if (document.getElementById) {  // DOM3 = IE5, NS6
+document.getElementById('hidepage').style.visibility = 'hidden';
+}
+else {
+if (document.layers) {  // Netscape 4
+document.hidepage.visibility = 'hidden';
+}
+else {  // IE 4
+document.all.hidepage.style.visibility = 'hidden';
+      }
+   }
+}
+//  End -->
+</script>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Ronnie T. Moore, Editor -->
+<!-- Web Site:  The JavaScript Source -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+timeout =0; // Close window after __ number of seconds?
+// 0 = do not close, anything else = number of seconds
+
+function Start(URL, WIDTH, HEIGHT) {
+windowprops = "left=50,top=50,width=" + (WIDTH+50) + ",height=" + (HEIGHT+50);
+
+text = "<html><head><title>South Park Pong Attack Screenshot</title></head><body bgcolor='white'";
+
+if (timeout != 0) text +=" onLoad=\"setTimeout('window.close()', " + timeout*1000 + ");\"";
+
+text += ">
+<div id="spg-archive-notice">Archived copy of bspgames.com, 2004. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<center><img src='" + URL + "'>";
+
+if (timeout != 0) text +="<br><font face='arial, helvetica' size='-1'>Preview closes after " + timeout + " seconds.</font>";
+
+text += "</center></body></html>";
+
+preview = window.open("", "preview", windowprops);
+preview.document.open();
+preview.document.write(text);
+preview.document.close();
+}
+//  End -->
+</script>
+<META content="MSHTML 6.00.2722.900" name=GENERATOR></HEAD>
+<BODY style="FONT-SIZE: 8pt; FONT-FAMILY: Verdana" text=#000000 OnLoad="loadImages()">
+<DIV align=center>
+<CENTER>
+<TABLE id=AutoNumber4 style="BORDER-COLLAPSE: collapse" borderColor=#111111
+height=1 cellSpacing=0 cellPadding=0 width=580 border=0>
+<TBODY>
+<TR>
+<TD width=6 height=1><IMG height=6 src="images/top_left.png" width=6
+border=0></TD>
+<TD width=668 background=images/top_extend.png height=1><IMG height=6
+src="images/top_extend.png" width=1 border=0></TD>
+<TD width=6 height=1><IMG height=6 src="images/top_right.png" width=6
+border=0></TD></TR>
+<TR>
+<TD width=6 background=images/left_extend.png height=49>&nbsp;</TD>
+<TD width=668 bgColor=#d1dceb height=49>
+<P align=center>
+<font size=6>Brandon's South Park Games
+</P></TD>
+<TD width=6 background="#broken-right-extend-png" height=49 data-original-href="http://bspgames.com:80/images/right_extend.png">&nbsp;</TD>
+</TR>
+<TR>
+<TD width=6 background="images/bottom_left.png" height=1><IMG height=6
+src="images/bottom_left.png" width=6 border=0></TD>
+<TD width=668 background="images/bottom_extend.png" height=1><IMG
+height=6 src="images/bottom_extend.png" width=1 border=0></TD>
+<TD width=6 background="images/bottom_right.png" height=1><IMG height=6
+src="images/bottom_right.png" width=6
+border=0></TD></TR></TBODY></TABLE></CENTER></DIV>
+<DIV align=center>
+<CENTER>
+<TABLE id=AutoNumber20 style="BORDER-COLLAPSE: collapse" borderColor=#111111
+height=208 cellSpacing=0 cellPadding=0 width=580 border=0>
+<TBODY>
+<TR>
+<TD width=6 height=16><IMG height=16 src="images/topm_left.png"
+width=6 border=0></TD>
+<TD width=190 background="images/topm_extend.png" height=16><IMG
+height=16 src="images/topm_extend.png" width=1 border=0></TD>
+<TD width=8 height=16><IMG height=16 src="images/topm_right.png"
+width=6 border=0></TD>
+<TD width=548 background="images/topm_extend.png" colSpan=2
+height=16><IMG height=16 src="images/empty.png" width=75 border=0></TD>
+<TD width=6 height=16><IMG height=16 src="images/topm_right.png"
+width=6 border=0></TD>
+</TR>
+<TR>
+<TD width=6 background="#broken-left-extend-png" height=339 data-original-href="http://bspgames.com:80/images/left_extend.png">&nbsp;</TD>
+<TD style="FONT-SIZE: 8pt; FONT-FAMILY: Verdana" vAlign=top width=230
+bgColor=#d1dceb height=339>
+<DIV align=center>
+<CENTER>
+<TABLE id=AutoNumber1 style="BORDER-COLLAPSE: collapse"
+borderColor=#4263b5 cellSpacing=0 cellPadding=0 width="100%" align=left border=1
+collapse>
+<TR>
+<TD vAlign=top align=left width="100%"
+background="#broken-top-title-png" data-original-href="http://bspgames.com/images/top_title.png">
+<P align=center><B><FONT face=Verdana size=1>.:: Menu
+::.</FONT></B></P></TD></TR></TABLE></CENTER></DIV>
+<BR><FONT size=1>
+<META http-equiv=Content-Language content=en-us>
+<META content="Microsoft FrontPage 5.0" name=GENERATOR>
+<META content=FrontPage.Editor.Document name=ProgId>
+<br>
+<table border=0 width=100% align=left>
+<tr><td><font size=1 face=verdana>&nbsp <a href="index.shtml">Home</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp <a href="history.shtml">History</a></font></td></tr>
+<tr><td><font size=1 style="cursor:hand" onClick="expandit(this)" face=verdana>&nbsp Games</font><span style="display:none" style=&{head};><br><table width=100% align=left><tr><td><font size=1 face=verdana>&nbsp &nbsp &nbsp <a href="pongattack.shtml">South Park Pong Attack!</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp &nbsp &nbsp <a href="fgchallenge.shtml">Chefs Field Goal Challenge</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp &nbsp &nbsp <a href="eggscramble.shtml">South Park Egg Scramble</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp &nbsp &nbsp <a href="snowboarder.shtml">Snowboarder Stan</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp &nbsp &nbsp <a href="snake.shtml">South Park Snake</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp &nbsp &nbsp <a href="puzzle.shtml">South Park Puzzler</a></font></td></tr>
+</table></span></td></tr>
+<tr><td><font size=1 style="cursor:hand" onClick="expandit(this)" face=verdana>&nbsp Previews</font><span style="display:none" style=&{head};><br><table width=100% align=left>
+</table></span></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp <a href="cheats.shtml">Cheats</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp <a href="link.shtml">Link to Me</a></font></td></tr>
+<tr><td><font size=1 face=verdana>&nbsp <a href="contact.shtml">Contact</a></font></td></tr>
+<tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr>
+<tr><td align=center><font size=1 face=verdana>&nbsp <a href="../../spg-archives/2004/index.html" data-original-href="http://www.spgarchives.com" data-spg-linked=""><img src="#broken-spgarchives-jpg" border=no data-original-href="http://bspgames.com:80/images/spgarchives.jpg"></a></font></td></tr>
+<tr><td align=center><font size=1 face=verdana>&nbsp <a href="#broken-www-beamergamesonline-cjb-net" data-original-href="http://www.beamergamesonline.cjb.net"><img src="#broken-beamer-gif" border=no data-original-href="http://bspgames.com:80/images/beamer.gif"></a></font></td></tr>
+<tr><td align=center><font size=1 face=verdana>&nbsp <a href="#broken-saywhat" data-original-href="http://www.southparkaddict.com/saywhat"><img src="#broken-saywhat-gif" border=no data-original-href="http://bspgames.com:80/images/saywhat.gif"></a></font></td></tr>
+<tr><td align=center><font size=1 face=verdana>&nbsp <a href="../../smiley-town-arcade/other-copies/restored-front-page-2004/index.htm" data-original-href="http://games.lambtron.com" data-spg-linked=""><img src="#broken-smiley-gif" border=no data-original-href="http://bspgames.com:80/images/smiley.gif"></a></font></td></tr>
+</table>
+</TD>
+<TD width=8 background="#broken-right-extend-png" height=339 data-original-href="http://bspgames.com:80/images/right_extend.png">&nbsp;</TD>
+<TD width=7 background="#broken-left-extend-png" height=339 data-original-href="http://bspgames.com:80/images/left_extend.png">&nbsp;</TD>
+<TD vAlign=top width=541 bgColor=#d1dceb height=339>
+<P align=center>&nbsp;
+<DIV align=center>
+<TABLE id=AutoNumber21 style="BORDER-COLLAPSE: collapse"
+borderColor=#111111 cellSpacing=0 cellPadding=0 width="95%" border=0>
+<TBODY>
+<TR>
+<TD width="100%"><P align=left><FONT size=1>
+<center>
+<font size=4><strong>Games: South Park Pong Attack!</strong></font>
+</center>
+<p>
+<font size=1>
+<b>Release Date</b>: July 22nd, 2002
+<p>
+<b>About The Game</b>:  You and the computer battle it out in old school Pong, but with a twist.  Each of you have a set of characters behind your paddle that you need to 'protect'.  The scores at the bottom are the number of characters each of you have left.  At the end of the minute, if you have more characters left then the computer, the difference will be the amount of points you earn.  If the computer has more characters left than you, then the game is over.  This game was supposed to be apart of my South Park Gaming Arcade that I lost interest in (Surprise! Surprise!).  This game would have been pretty boring without something to spice it up a little.  That is why I created an online high scores table, using Moo2 and a Mos server.  The servers are slow, so it freezes the game for about a minute, but other then that they run fairly smooth.  You will also need to be connected to the internet to view the high scores.
+<p>
+<b>Features</b>: Online High Scores Table
+<p>
+<b>Screenshots</b>:
+<a href="#broken-js"; data-original-href="javascript:Start(&#x27;images/pongattack1.jpg&#x27;, 328, 246)">Screenshot #1</a> |
+<a href="#broken-js"; data-original-href="javascript:Start(&#x27;images/pongattack2.jpg&#x27;, 328, 246)">Screenshot #2</a>
+<p>
+<b>Download</b>: <a href="#broken-countdown-cgi" data-original-href="http://bspgames.com:80/downloads/countdown.cgi?pongattack.zip">South Park Pong Attack!</a> (approx 296kb)
+<p>
+</font>
+</P></TD></TR></TBODY></TABLE></CENTER></DIV>
+<DIV align=center>
+<CENTER>
+</CENTER></DIV></TD>
+<TD width=6 background="#broken-right-extend-png"
+height=339 data-original-href="http://bspgames.com:80/images/right_extend.png">&nbsp;</TD>
+</TR>
+<TR>
+<TD width=6 height=1><IMG height=6 src="images/bottom_left.png"
+width=6 border=0></TD>
+<TD width=190 background="images/bottom_extend.png" height=1><IMG
+height=6 src="images/bottom_extend.png" width=1 border=0></TD>
+<TD width=8 height=1><IMG height=6 src="images/bottom_right.png"
+width=6 border=0></TD>
+<TD width=7 height=1><IMG height=6 src="images/bottom_left.png"
+width=6 border=0></TD>
+<TD width=541 background="images/bottom_extend.png" height=1><IMG
+height=6 src="images/bottom_extend.png" width=1 border=0></TD>
+<TD width=6 height=1><IMG height=6 src="images/bottom_right.png"
+width=6 border=0></TD></TR></TBODY></TABLE></CENTER></DIV>
+<div id="hidepage" style="position: absolute; left:3px; top:3px; height: 100%; width: 100%;">
+<table width=100% align=center><tr><td><font size=1>Page loading ... Please wait.</font></td></tr></table></div>
+</BODY></HTML>

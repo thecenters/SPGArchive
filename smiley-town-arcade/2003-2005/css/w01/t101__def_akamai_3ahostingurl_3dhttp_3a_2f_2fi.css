@@ -1,0 +1,78 @@
+/*-----------------------------------------------------------------------
+Template101_Standard
+-----------------------------------------------------------------------*/
+
+* {padding:0;margin:0}
+body {background:#fff;font:12px arial,sans-serif;color:#0e5fd8;text-align:center}
+h1,h2,h3,h4,h5,h6 {100%}
+.clear {clear:both}
+
+/* GRID */
+#container {width:754px;text-align:left;margin:10px auto 20px}
+.col1,.col3 {display:none}
+#twoColLayout {width:100%;background:#f6f6f6 url('http://i.nuseek.com/Images/Misc/relLinkBkg.gif') repeat-x bottom;border:1px solid #fff}
+.twoColL {background:#ddd;vertical-align:top}
+.twoColR {background:#fff;vertical-align:top}
+.pg1 .twoColL {width:100%}
+
+/* HEADER */
+.hdr {width:100%;background:#68d055;color:#fff;padding:0;border-bottom:26px solid #eee}
+.hdrL {width:100%;border-bottom:1px solid #fff}
+.header h1 {font:400 18px Verdana,sans-serif;margin:5px 10px}
+
+/* TWO_COL pg1 */
+.ldrRelLinks ul {list-style-type:none;border-top:1px solid white /*fix for IE6/7 gap */}
+.ldrRelLinks a:link,.ldrRelLinks a:visited {display:block;width:100%;background:#f6f6f6 url('http://i.nuseek.com/images/misc/bullets/0002.gif') no-repeat 25px center;font:700 14px arial,sans-serif;color:#0a7acd;text-decoration:none;padding:5px 5px 4px 50px;border-top:1px solid #fff;border-bottom:1px solid #fff;margin-bottom:1px}
+.ldrRelLinks a.first:link,.ldrRelLinks a.first:visited {margin-top:1px}
+.ldrRelLinks a.last:link,.ldrRelLinks a.last:visited {border-bottom:none}
+.ldrRelLinks a:hover {background:#fff url('http://i.nuseek.com/images/misc/bullets/0002.gif') no-repeat 30px center;color:#FF8000}
+.mainImg {width:360px;height:308px;overflow:hidden;border-left:1px solid #fff;float:right}
+
+/* TWO_COL pg2 */
+.resMain {width:500px;padding:10px;margin:0;background:#fff}
+.resMain h2 {color:#000;font:400 12px arial,sans-serif;margin:0;/* UPDATE SKINS => color:#000 */}
+.resMain ul {list-style-type:none}
+.resMain li {background:transparent url('http://i.nuseek.com/images/misc/bullets/0002.gif') no-repeat 0 3px;padding:0 0 0 25px;margin:15px 0;cursor:pointer}
+.resMain .title {font:700 16px arial,sans-serif;color:#00c;display:inline-block}
+.resMain .titleJS {font:700 16px arial,sans-serif;color:#00c;display:inline-block;border-bottom:1px solid #00c} /* JS version */
+.resMain .abstract {font:400 12px arial,sans-serif;color:#000;text-decoration:none}
+.resMain .url {font:400 12px arial,sans-serif;color:#008000;text-decoration:none}
+.prev {display:block;float:left;padding-left:15px;background:transparent url('http://i.nuseek.com/Images/Misc/prev.gif') no-repeat 0 50%;text-transform:capitalize}
+.next {display:block;text-align:right;margin-bottom:10px;padding-right:15px;/* */background:transparent url('http://i.nuseek.com/Images/Misc/next.gif') no-repeat right 50%;text-transform:capitalize}
+.prevDisable {float:left;padding-left:15px;background:transparent url('http://i.nuseek.com/Images/Misc/prev.gif') no-repeat 0 50%;color:#ccc;text-transform:capitalize}
+.nextDisable {float:right;padding-right:15px;color:#ccc;text-transform:capitalize}
+.pg2 .twoColL {background:#fff}
+
+.resRelLinks {padding-top:10px}
+.resRelLinks,.demandGadget {/*width:215px*/}
+.resRelLinks_Hdr,.demandGadget_Header {background:#ccc;color:#0a7acd;font-weight:700;padding:5px 10px;margin-right:10px}
+.resRelLinks ul,.demandGadget ul {border:1px solid #ccc;padding:5px 10px;margin:0 10px 10px 0;background:#f3f3f3;list-style:none}
+.resRelLinks li,.demandGadget li {margin:5px 0}
+.resRelLinks a:link,.resRelLinks a:visited,.demandGadget a:link,.demandGadget a:visited {color:#0a7acd;text-decoration:none;font-weight:400}
+.resRelLinks a:hover,.demandGadget a:hover {text-decoration:underline;font-weight:400}
+
+/* SEARCH */
+.searchBox {width:100%;height:28px;background:#eee;padding-top:3px;border-bottom:1px solid #fff} 
+.searchBox table {float:right;margin:0 10px 0 25px;display:inline}
+.searchBox .SearchBoxText {font-size:16px;width:200px;border:1px inset #999}
+.searchBox .sb_btn {width:60px;height:22px;margin-left:1px;background:transparent url('http://i.nuseek.com/images/misc/buttons/0002.gif') no-repeat}
+
+/* BOT NAV */
+.searchLinkGroup {background:#68d055;padding:5px 10px;font:400 11px verdana,sans-serif}
+.searchLinkGroup h4 {color:#fff;font:700 100% Tahoma;text-transform:uppercase;display:inline}
+.searchLinkGroup ul {list-style-type:none;display:inline}
+.searchLinkGroup li {display:inline;border-left:1px solid #fff}
+.searchLinkGroup li.first {border-left:none}
+.searchLinkGroup a:link,.searchLinkGroup a:visited {color:#fff;text-decoration:none;text-transform:uppercase;padding:0 7px/* */;background:#68d055}
+.searchLinkGroup a.first:link,.searchLinkGroup a.first:visited {padding:0 7px 0 0}
+.searchLinkGroup a:hover {text-decoration:underline;color:#ff9}
+.searchLinkGroup_Hdr {text-transform:uppercase;color:#fff;float:left;padding-right:5px;font-weight:700}
+
+/* FOOTER */
+.ftr {text-align:center;margin-top:10px;text-transform:uppercase}
+.ftr a:link,.ftr a:visited {color:#0e5fd8}
+.userCustom {color:#666;font:400 10px verdana,sans-serif}
+
+/* Ad 300x250 */
+.banner {margin:10px 10px 10px 0}
+

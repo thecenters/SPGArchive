@@ -1,0 +1,187 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+"http://www.w3.org/TR/REC-html40/loose.dtd">
+<HTML>
+<HEAD><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../archive-page.js"></script>
+<title>Legions of South Park</title>
+<META http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+<!--
+#fadeMe01 { position: absolute; visibility: visible; width: 410px }
+#fadeMe02 { position: absolute; visibility: visible; width: 400px }
+.content { font: 16pt Verdana, Arial, Helvetica; width: 400px; text-align: center }
+.content1 { font: 16pt Verdana, Arial, Helvetica; width: 400px; text-align: center }
+.small { font: 6pt Verdana, Arial, Helvetica; width: 400px; text-align: center }
+b { font-weight: bold }
+a { text-decoration : none }
+// -->
+</style>
+<script type="text/javascript" language="javascript">
+	<!--
+
+/* Begin HIGHLIGHT */
+	var idme=908601;
+	var convert = new Array();
+	var hexbase = new Array("0", "1", "2", "3", "4", "5", "6", "7", 
+				  "8", "9", "A", "B", "C", "D", "E", "F");
+	var value=0;
+	var rgb;
+
+	for (x=0; x<16; x++) 
+		for (y=0; y<16; y++) {
+			convert[value] = hexbase[x] + hexbase[y];
+			value++;
+		}
+
+	var timerID = null, timerRunning = true;
+
+	function stopClock(){
+	  if(timerRunning)
+		clearTimeout(timerID)
+	  timerRunning = true
+	}
+
+	var layers = document.layers;
+	var style = document.all;
+	var both = layers || style;
+	if (layers) { layerRef = 'document.layers'; styleRef = ''; }
+	if (style) { layerRef = 'document.all'; styleRef = '.style'; }
+
+	function moveLayer(obj, topx, leftx) {
+	  if (both) {
+		eval(layerRef + '["'+obj+'"]' + styleRef + '.top = topx');
+		eval(layerRef + '["'+obj+'"]' + styleRef + '.left = leftx');
+	  }
+	}
+
+
+	var s1, s2, s3, s2r, s2g, s2b, smallest;
+
+	function hexToDec(hex) { var value=0; while (true) { if (convert[value] == hex) break; value++; } return value; }
+
+	function writeOn(obj, str) {
+	    if (layers) with (document[obj]) { 
+		document.open(); 
+		document.write(str);
+		document.close(); 
+	    }
+
+	    if (style) {
+		eval(obj+'.innerHTML= str');
+	    }
+	}
+
+
+	function changeColor(obj, str, rgb1, speed, counter) {
+	  if (counter < smallest) {
+	    stopClock();
+
+	    if (layers) with (document[obj]) { document.open(); document.linkColor = rgb1; document.fgColor = rgb1; document.write(str); document.close(); }
+	    if (style) { eval(obj+'.document.linkColor= rgb1'); 
+		eval(obj+'.innerHTML= "<font color="+rgb1+">"+str+"<\/font>"'); 
+//		eval(layerRef + '["'+obj+'"]' + styleRef + '.color= rgb1'); 
+		}
+
+	    s2r+=s1; s2g+=s2;  s2b+=s3;
+	    tempR = Math.round(s2r); tempG = Math.round(s2g); tempB = Math.round(s2b);
+	    if (tempR <= 0) tempR = 0; if (tempG <= 0) tempG = 0; if (tempB <= 0) tempB = 0;
+	    if (tempR >= 255) tempR = 255; if (tempG >= 255) tempG = 255; if (tempB >= 255) tempB = 255;
+
+	    rgb1 = convert[tempR] + convert[tempG] + convert[tempB];
+	    counter++;
+	    timerID = setTimeout('changeColor("'+obj+'", "'+str+'", "'+rgb1+'", '+speed+', '+counter+')', speed);
+	    timerRunning = true;
+	  }
+	}
+
+	function fadeText(obj, str, rgb1, rgb2, speed, step) {
+	var r1, g1, b1, r2, g2, b2;
+	  for (cnt=1; cnt<=2; cnt++) {
+	    eval('r'+cnt+' = hexToDec(rgb'+cnt+'.slice(0,2));');
+	    eval('g'+cnt+' = hexToDec(rgb'+cnt+'.slice(2,4));');
+	    eval('b'+cnt+' = hexToDec(rgb'+cnt+'.slice(4,6));');
+	  }
+	  with (Math) {
+		s2r = r1; s2g = g1; s2b = b1;
+		s1 = abs(r1 - r2); s2 = abs(g1 - g2); s3 = abs(b1 - b2);
+		if (s1 > s2 && s1 > s3) { smallest = s1; } else if (s2 > s1 && s2 > s3) { smallest = s2; } else { smallest = s3; }
+		s1 = (s1 == 0) ? 0 : s1/smallest; s2 = (s2 == 0) ? 0 : s2/smallest; s3 = (s3 == 0) ? 0 : s3/smallest;
+		s1*=step; s2*=step; s3*=step;
+		if (r1 > r2) { s1 = -s1; } if (g1 > g2) { s2 = -s2; } if (b1 > b2) { s3 = -s3; }
+
+		smallest= Math.round(smallest/step);
+	  }
+	  if (both) { changeColor(obj, str, rgb1, speed, 0); } else { document.write("Err. for some reason you tried viewing this page with a browser that doesn`t support javascript/CSS block support"); }
+	}
+/* END HIGHLIGHT */
+
+	function getMid() { tvAgent = navigator.userAgent; if (layers) { maxX = innerWidth; maxY = innerHeight; } if (style) { maxX = document.body.clientWidth; maxY = document.body.clientHeight; } if (tvAgent.indexOf("WebTV") != -1) { maxX = 544; maxY = 378; } midX = maxX/2; midY = maxY/2; }
+
+	function layout() { getMid(); moveLayer('fadeMe01', midY-50, midX-200);
+
+/* fadeText SYNTAX	
+ *
+ *	fadeText(layerName, message, startFade(RRGGBB), endFade(RRGGBB), speed, step);
+ *
+ */
+		fadeText("fadeMe01", "<span class=content><b><a href="mailto:s***@aol.com?subject=The" Gaming Realm>Scott Holmes</a></b> </span><div class=small>presents</div>", "000000", "CCCCCC", 10, 2);
+		setTimeout('fadeText("fadeMe01", "<span class=content><b>Scott Holmes</b> </span><div class=small>presents</div>", "CCCCCC", "000000", 10, 4)',8000);
+		setTimeout('fadeText("fadeMe01", "<span class=content><H1>Legions of South Park</H1></span>", "000000", "CCCCFF", 10, 2)',12000);
+		setTimeout('fadeText("fadeMe01", "<span class=content><H1>Legions of South Park</H1></span>", "CCCCFF", "000000", 10, 4)',20000);
+		setTimeout('moveLayer("fadeMe01", midY-100, midX-200)',24000);
+		setTimeout('moveLayer("fadeMe02", midY-60, midX-200)',24000);
+		setTimeout('fadeText("fadeMe01", "<span class=content><H1><b>Legions of South Park</b></H1></span>", "000000", "CCCCFF", 10, 4)',26000);
+		setTimeout('fadeText("fadeMe02", "<span class=content>South Park with twice the Style</span>", "000000", "9999FF", 10, 4)',32000);
+		setTimeout('fadeText("fadeMe01", "<span class=content><H1><b>Legions of South Park</b></H1></span>", "CCCCFF", "FF0000", 10, 4)',36000);
+		setTimeout('fadeText("fadeMe02", "<span class=content>South Park with twice the Style</span>", "9999FF", "99FF33", 10, 4)',40000);
+		setTimeout('fadeText("fadeMe02", "<span class=content>South Park with twice the Style</span>", "99FF33", "CCCCCC", 10, 4)',44000);
+		setTimeout('fadeText("fadeMe02", "<span class=content>South Park with twice the Style</span>", "CCCCCC", "000000", 10, 4)',48000);
+		setTimeout('fadeText("fadeMe02", "<span class=small>By entering this site, you agree that you will not reuse, claim, or duplicate any of this material without permission from Scott Holmes.</span>", "000000", "CCCCCC", 10, 4)',52000);
+		setTimeout('fadeText("fadeMe01", "<span class=content><b>Loading...</b>!!!</div>", "000000", "FF0000", 10, 4)',57500);
+
+	}
+
+	// -->
+startday = new Date();
+clockStart = startday.getTime();
+
+function initStopwatch() 
+{ 
+ var myTime = new Date(); 
+        var timeNow = myTime.getTime();  
+        var timeDiff = timeNow - clockStart; 
+        this.diffSecs = timeDiff/1000; 
+        return(this.diffSecs); 
+} 
+
+function getSecs() 
+{ 
+        var mySecs = initStopwatch(); 
+        var mySecs1 = ""+mySecs; 
+        mySecs1= mySecs1.substring(0,mySecs1.indexOf(".")) + " secs."; 
+        document.form1.timespent.value = mySecs1 
+        window.setTimeout('getSecs()',1000); 
+}
+	
+
+	</script>
+</HEAD>
+<BODY BGCOLOR="#000000" text="#CCCCCC" link="#FFFFFF" vlink="#FFFFFF" onload="layout()" onLoad="window.setTimeout('getSecs()',1)">
+<div id="spg-archive-notice">Archived copy of south-park.simplenet.com, 1999. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<div id=fadeMe01></div>
+<div id=fadeMe02></div>
+<noscript>
+You need to have javascript enabled and
+you must have <a href="#external-microsoft-com" data-original-href="http://www.microsoft.com/">internet explorer 4</a> or <a href="#external-developer-netscape-com" data-original-href="http://developer.netscape.com">netscape navagitor 4</a>
+or <a href="#external-developer-webtv-net" data-original-href="http://developer.webtv.net">webTV</a>(?) for this script to work.
+</noscript>
+<script language="JavaScript">
+<!--
+function click() {
+if (event.button==2) {
+alert('Legions of South Park!')
+}
+}
+document.onmousedown=click
+// --> </script>
+</BODY>
+</HTML>

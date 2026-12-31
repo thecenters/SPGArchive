@@ -1,0 +1,61 @@
+body {
+	background-color: #000066;
+	color: #CCCCCC;
+
+}
+.table {
+	border: 1px solid #000000;
+}
+.valikkotausta {
+	background-color: #000099;
+	border: 2px solid #000000;
+	color: #CCCCCC;
+
+
+}
+.topic {
+	background-color: #000066;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+a:link {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #FFFFFF;
+	text-decoration: none;
+	background-color: transparent;
+
+}
+.tabletext {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #CCCCCC;
+	background-color: #000000;
+
+}
+a:visited {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #FFFFFF;
+	text-decoration: none;
+	background-color: transparent;
+
+}
+a:hover {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #FFFFFF;
+	text-decoration: underline;
+	background-color: transparent;
+
+}
+a:active {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #FFFFFF;
+	text-decoration: none;
+	background-color: transparent;
+
+}

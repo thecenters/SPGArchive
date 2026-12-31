@@ -1,0 +1,133 @@
+body {
+	background-color: #666666;
+	color: #FFFFFF;
+	background-image: url(gfx/bg.gif);
+}
+a:link {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	text-decoration: underline;
+	color: #0066CC;
+}
+a:visited {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	text-decoration: underline;
+	color: #0066CC;
+}
+a:active {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	text-decoration: underline;
+	color: #0066CC;
+}
+.otsikko {
+	background-color: #000080;
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	color: #DDDDDD;
+	line-height: normal;
+	font-variant: normal;
+	font-style: normal;
+	border-top: 1px #000000;
+	border-right: 1px solid #000000;
+	border-bottom: 1px solid #000000;
+	border-left: 1px solid #000000;
+	padding-top: 2px;
+	padding-right: 5px;
+	padding-left: 8px;
+	padding-bottom: 3px;
+}
+.keskusta {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	color: #000000;
+	background-color: #E5E5E5;
+	border-right-width: 1px;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-right-color: #000000;
+	border-left-color: #000000;
+	padding: 4px 8px;
+}
+.logo {
+	background-color: #000080;
+	border-right-width: 1px;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-right-color: #000000;
+	border-left-color: #000000;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+	padding-bottom: 5px;
+}
+.copyright {
+	background-color: #000080;
+	border-right-width: 1px;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-right-color: #000000;
+	border-left-color: #000000;
+	border-top-width: 1px;
+	border-top-style: solid;
+	border-top-color: #000000;
+	padding-top: 3px;
+	padding-right: 5px;
+	padding-bottom: 2px;
+	padding-left: 8px;
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	color: #DDDDDD;
+}
+.menu {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	color: #000000;
+	background-color: #E5E5E5;
+	border-right-width: 1px;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-right-color: #000000;
+	border-left-color: #000000;
+	padding-right: 2px;
+	padding-left: 2px;
+	padding-top: 4px;
+	padding-bottom: 4px;
+}
+.vali {
+	padding-bottom: 3px;
+}
+.teksti {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	color: #000000;
+}
+.vastaus {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	color: #000000;
+	padding-left: 8px;
+	border-top: 1px dotted #000000;
+	background-color: #BED1E7;
+	border-right-width: 1px;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-right-color: #000000;
+	border-left-color: #000000;
+	padding-top: 4px;
+	padding-right: 8px;
+	padding-bottom: 4px;
+	font-style: italic;
+}
+a:hover {
+	font-family: Tahoma, Arial, sans-serif, Verdana;
+	font-size: 10pt;
+	text-decoration: underline;
+	color: #000000;
+}

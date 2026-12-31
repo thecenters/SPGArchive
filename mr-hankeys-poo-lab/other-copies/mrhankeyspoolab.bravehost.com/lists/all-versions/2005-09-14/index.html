@@ -1,0 +1,86 @@
+<html>
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../../../../../archive-page.js"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="keywords" content="">
+<meta name="description" content="">
+<meta name="author" content="Mr.Hankey"><title>Mr.Hankey's Poo Lab - A Bravenet.com Hosted Site</title>
+<link rel="stylesheet" type="text/css" href="../../../style.css"><!-- Kerio Popup Killer - script has been inserted by KPF -->
+<script type="text/javascript">
+<!--
+var NoPopupsDone = 0;var CurrWindowOpen = window.open;var CurrWindowOpen2 = window.open;var orig_setTimeout = window.setTimeout;var orig_setInterval = window.setInterval;if ( window.showModelessDialog ) { var orig_showModelessDialog = window.showModelessDialog;} if ( window.showModalDialog ) { var orig_showModalDialog = window.showModalDialog;} 
+var cnt = 0;var popupType = "direct";var KPF_LOG_URL = "http://127.0.x.x:44501/pl.html?";var KPF_TIMEOUT = 100;var onUnloadFlag = false;var KPF_CompleteLoaded = false;
+function nullMethod() {}function nullWindow() {	 this.window = new Object(); this.document = new Object(); this.document.open=this.document.close=this.document.write=this.document.writeln=nullMethod; this.alert=this.back=this.blur=this.captureEvents=this.clearInterval=this.clearTimeout=this.close=this.confirm=this.dump=this.escape=this.focus=this.forward=this.GetAttention=this.getSelection=this.home=this.moveBy=this.moveTo=this.open=this.print=this.prompt=this.releaseEvents=this.resizeBy=this.resizeTo=this.scroll=this.scrollBy=this.scrollByLines=this.scrollByPages=this.scrollTo=this.setCursor=this.setInterval=this.setTimeout=this.sizeToContent=this.stop=this.unescape=this.updateCommands=nullMethod;}
+function destroyIframe(ifr){ if (ifr != document.getElementById("kpfLogFrame"))   { var x = ifr.parentNode.removeChild(ifr);    delete x;  };}
+function sendStream(s, idx, kpf_pt){ try {        var ifr = document.getElementById("kpfLogFrame");   var tmp = ifr.cloneNode(true);   tmp.id  = "ifr_" + idx;   var s2 = "srv=" + document.location + "&url=" + s + "&pty=" + kpf_pt;   tmp.src = KPF_LOG_URL + escape(s2);   document.body.appendChild(tmp); } catch (e) {   orig_setTimeout("sendStream('" + s + "', " + idx + ",'" + kpf_pt + "')", KPF_TIMEOUT); }}
+function sendUrl(url){ if (onUnloadFlag)   sendStream(url, cnt++, popupType); else  {  try {   orig_setTimeout("sendStream('" + url + "', cnt++,'" + popupType + "')", KPF_TIMEOUT);  }   catch (e)   {}	  }}
+function newOpen(url, name, atr) {wnd = new nullWindow();wnd.focus = nullWindow;wnd.opener = this.window;sendUrl(url);return(wnd); }
+function newOpen2(url, name, atr) { sendUrl(url); return(new nullWindow());}
+function stopPopups(kpf_pt) { popupType = kpf_pt; CurrWindowOpen = window.open; window.open = newOpen2; }
+function startPopups(kpf_pt) { window.open = CurrWindowOpen;  popupType = kpf_pt;}
+function my_setTimeout(one, two) { try {  return orig_setTimeout("stopPopups('ontimer');"+one+";startPopups('direct');", two); }  catch (e)  {}}
+function my_setInterval(one, two) { try {  return orig_setInterval("stopPopups('ontimer');"+one+";startPopups('direct');", two); }  catch (e)  { }}
+function my_onload() { var my_retcode = true; stopPopups("onload"); if(orig_onload)  my_retcode = orig_onload(); startPopups("direct"); KPF_CompleteLoaded = true; return my_retcode; }
+function my_unload() {  var my_retcode = true; var cnt = 0; stopPopups("onunload"); onUnloadFlag = true; if(orig_onunload)   my_retcode = orig_onunload(); startPopups("direct"); return my_retcode;}
+function my_windowopen(url, name, atr){ if ( (! KPF_CompleteLoaded) || (document.all && event != null && event.type == "mouseover") )  {  if ( ! KPF_CompleteLoaded) {   popupType = "direct";  }  else {   popupType = "mouseover";  }  sendUrl(url);  popupType = "direct"; } else {   try {   return CurrWindowOpen2(url, name, atr);  }   catch (e)   {}  }}
+function my_showModelessDialog (url , arguments , features) { if (!NoPopupsDone) {   var wnd = new nullWindow();  popupType = "direct_dialog";  sendUrl(url);  popupType = "direct";  return wnd; } if (popupType!="direct" | (event && event.type == "mouseover") ) {   var curr_popup = popupType;  if (event && event.type == "mouseover") {   popupType = "mouseover";  }    popupType = popupType+"_dialog";  sendUrl(url);  popupType = curr_popup;  return ( new nullWindow() ); } else {   return ( orig_showModelessDialog(url , arguments , features) );  } }
+function my_showModalDialog (url , arguments , features) { if (!NoPopupsDone) {   popupType = "direct_dialog";  sendUrl(url);  popupType = "direct";  return ""; } if (popupType!="direct" | (event && event.type == "mouseover") ) {   var curr_popup = popupType;  if (event && event.type == "mouseover") {   popupType = "mouseover";  }    popupType = popupType+"_dialog";  sendUrl(url);  popupType = curr_popup;  return ""; } else {   return ( orig_showModalDialog(url , arguments , features) );  } }
+function nopopups() { if(!NoPopupsDone)   {  NoPopupsDone = 1;  orig_onload = window.onload;  orig_onunload = window.onunload;  window.onload = my_onload;  window.onunload = my_unload;  window.open = my_windowopen;  }}
+window.setTimeout = my_setTimeout;window.setInterval = my_setInterval;window.open = newOpen;if ( orig_showModelessDialog ) { window.showModelessDialog = my_showModelessDialog;}if ( orig_showModalDialog ) { window.showModalDialog = my_showModalDialog;}
+//-->
+</script><!-- Kerio Popup Killer - end of the script inserted by KPF --></head>
+<body>
+<div id="spg-archive-notice">Archived copy of mrhankeyspoolab.bravehost.com, 2005. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html><head>
+</head><body>
+<script language="javascript" type="text/javascript" src="#external-mercury-bravenet-com-a" data-original-href="http://mercury.bravenet.com/rover/a?dbfile=HOSTING_MINIBAR_DB&amp;dm=1&amp;serv=hosting-sites"></script><noscript><img src="../../../../../../_assets/missing-image.gif" alt="" border="0" data-original-src="http://mercury.bravenet.com/rover/d?dbfile=HOSTING_MINIBAR_DB&amp;dm=1&amp;serv=hosting-sites"></noscript>
+<div align="center" style="z-index: 9000; margin-bottom: 10px;">
+<script language="javascript" type="text/javascript" src="#external-mercury-bravenet-com-a" data-original-href="http://mercury.bravenet.com/rover/a?dbfile=SPONSORBAR_DB&amp;serv=hosting-sites"></script><noscript></iframe></noscript><div style="clear: both;"></div></div>
+<div id="pageWrapper">
+<div id="pageHeader">
+<h1><p align="center"><font face="Cursive" size="7"><strong><em>Mr.Hankey's Poo Lab</em></strong></font></p></h1>
+</div>
+<div id="subPageWrapper">
+<div id="siteNavigation">
+<h1>Navigation</h1>
+<ul>
+<li><span style="font-weight: bold; color: rgb(136, 0, 170);">BWAHAHAA!!!</span><br>
+</li>
+</ul></div><br>
+<div id="subPageBreaker"></div>
+</div>
+<div id="pageFooter">
+<h6><div align="center">  <hr>  <span><table border="0" cellpadding="2" cellspacing="2" width="200">
+<tbody><tr>
+<td style="border: 1px solid rgb(187, 187, 187);" valign="top">&nbsp; HOW DOES IT FEEL, ASSHOLE?<br>
+</td>
+<td style="border: 1px solid rgb(187, 187, 187);" valign="top"> &nbsp; </td>
+</tr>
+<tr>
+<td style="border: 1px solid rgb(187, 187, 187);" valign="top">YOU
+THOUGHT THAT YOU CAN DO EVERYTHING WITHOUT LETTING US NOW, MR.HANKEY.
+THIS IS THE END OF YOUR REIGN OF TERROR! YOU CAN GO FUCK YOUR MOM FOR
+ALL I CARE!<br>
+<br>
+Yours Sincerly, The Wormmaster.<br>
+</td>
+<td style="border: 1px solid rgb(187, 187, 187);" valign="top"> &nbsp; </td>
+</tr>
+</tbody></table>
+</span>Copyright © 2005 Poo. All Rights Reserved</div></h6>
+</div>
+<div id="bntag">
+This Crappy Website WAS Built for Free at <a href="#external-bravenet-com" data-original-href="http://www.bravenet.com">Bravenet.com</a>
+</div>
+</div>
+<!-- Kerio Popup Killer - script has been appended by KPF -->
+<iframe id="kpfLogFrame" src="#external-127-0-0-1-pl-html" onload="destroyIframe(this)" style="display: none;" data-original-href="http://127.0.x.x:44501/pl.html?START_LOG">
+</iframe>
+<script type="text/javascript">
+<!--
+	nopopups();
+//-->
+</script>
+<!-- Kerio Popup Killer - end of the script appended by KPF-->
+</body>
+</html>

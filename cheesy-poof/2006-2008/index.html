@@ -1,0 +1,275 @@
+<HTML>
+<HEAD><meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob: 'unsafe-inline' 'unsafe-eval'; form-action 'self' file:"><meta name="robots" content="noindex"><script src="../../archive-page.js"></script>
+<TITLE>Cheesy Poof | The Home of South Park : Since 2000</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<style type="text/css">
+#dropmenudiv{
+position:absolute;
+border:1px solid white;
+border-bottom-width: 0;
+font:normal 12px Verdana;
+line-height:18px;
+z-index:100;
+}
+#dropmenudiv a{
+width: 100%;
+display: block;
+text-indent: 3px;
+border-bottom: 1px solid white;
+padding: 1px 0;
+text-decoration: none;
+font-weight: bold;
+}
+#dropmenudiv a:hover{ /*hover background color*/
+background-color: 353333;
+}
+</style>
+<script type="text/javascript">
+
+/***********************************************
+* AnyLink Drop Down Menu- © Dynamic Drive (www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit http://www.dynamicdrive.com/ for full source code
+***********************************************/
+
+var menu1=new Array()
+menu1[0]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=creators">Creators</a>'
+menu1[1]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=epguide">Episode Guide</a>'
+menu1[2]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=characters">Characters</a>'
+menu1[3]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=faq">FAQ</a>'
+menu1[4]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=movie">The Movie</a>'
+menu1[5]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=history">History</a>'
+
+var menu2=new Array()
+menu2[0]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=audio">Audio</a>'
+menu2[1]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=video">Video</a>'
+menu2[2]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=wallpapers">Wallpapers</a>'
+menu2[3]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=pspwallpapers">PSP Wallpapers</a>'
+menu2[4]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=fanart">Fan Art</a>'
+menu2[5]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=epvault">Episode Vault</a>'
+menu2[6]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=gallery">Gallery</a>'
+menu2[7]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=icons">Icons</a>'
+
+var menu3=new Array()
+menu3[0]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=about">About</a>'
+menu3[1]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=support">Support Us</a>'
+menu3[2]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=forum/index">Forum</a>'
+menu3[3]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=othersites">Other Sites</a>'
+menu3[4]='<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?page=staff">Staff</a>'
+		
+var menuwidth='165px' //default menu width
+var menubgcolor='black'  //menu bgcolor
+var disappeardelay=250  //menu disappear speed onMouseout (in miliseconds)
+var hidemenu_onclick="yes" //hide menu when user clicks within menu?
+
+/////No further editting needed
+
+var ie4=document.all
+var ns6=document.getElementById&&!document.all
+
+if (ie4||ns6)
+document.write('<div id="dropmenudiv" style="visibility:hidden;width:'+menuwidth+';background-color:'+menubgcolor+'" onMouseover="clearhidemenu()" onMouseout="dynamichide(event)"></div>')
+
+function getposOffset(what, offsettype){
+var totaloffset=(offsettype=="left")? what.offsetLeft : what.offsetTop;
+var parentEl=what.offsetParent;
+while (parentEl!=null){
+totaloffset=(offsettype=="left")? totaloffset+parentEl.offsetLeft : totaloffset+parentEl.offsetTop;
+parentEl=parentEl.offsetParent;
+}
+return totaloffset;
+}
+
+
+function showhide(obj, e, visible, hidden, menuwidth){
+if (ie4||ns6)
+dropmenuobj.style.left=dropmenuobj.style.top="-500px"
+if (menuwidth!=""){
+dropmenuobj.widthobj=dropmenuobj.style
+dropmenuobj.widthobj.width=menuwidth
+}
+if (e.type=="click" && obj.visibility==hidden || e.type=="mouseover")
+obj.visibility=visible
+else if (e.type=="click")
+obj.visibility=hidden
+}
+
+function iecompattest(){
+return (document.compatMode && document.compatMode!="BackCompat")? document.documentElement : document.body
+}
+
+function clearbrowseredge(obj, whichedge){
+var edgeoffset=0
+if (whichedge=="rightedge"){
+var windowedge=ie4 && !window.opera? iecompattest().scrollLeft+iecompattest().clientWidth-15 : window.pageXOffset+window.innerWidth-15
+dropmenuobj.contentmeasure=dropmenuobj.offsetWidth
+if (windowedge-dropmenuobj.x < dropmenuobj.contentmeasure)
+edgeoffset=dropmenuobj.contentmeasure-obj.offsetWidth
+}
+else{
+var topedge=ie4 && !window.opera? iecompattest().scrollTop : window.pageYOffset
+var windowedge=ie4 && !window.opera? iecompattest().scrollTop+iecompattest().clientHeight-15 : window.pageYOffset+window.innerHeight-18
+dropmenuobj.contentmeasure=dropmenuobj.offsetHeight
+if (windowedge-dropmenuobj.y < dropmenuobj.contentmeasure){ //move up?
+edgeoffset=dropmenuobj.contentmeasure+obj.offsetHeight
+if ((dropmenuobj.y-topedge)<dropmenuobj.contentmeasure) //up no good either?
+edgeoffset=dropmenuobj.y+obj.offsetHeight-topedge
+}
+}
+return edgeoffset
+}
+
+function populatemenu(what){
+if (ie4||ns6)
+dropmenuobj.innerHTML=what.join("")
+}
+
+
+function dropdownmenu(obj, e, menucontents, menuwidth){
+if (window.event) event.cancelBubble=true
+else if (e.stopPropagation) e.stopPropagation()
+clearhidemenu()
+dropmenuobj=document.getElementById? document.getElementById("dropmenudiv") : dropmenudiv
+populatemenu(menucontents)
+
+if (ie4||ns6){
+showhide(dropmenuobj.style, e, "visible", "hidden", menuwidth)
+dropmenuobj.x=getposOffset(obj, "left")
+dropmenuobj.y=getposOffset(obj, "top")
+dropmenuobj.style.left=dropmenuobj.x-clearbrowseredge(obj, "rightedge")+"px"
+dropmenuobj.style.top=dropmenuobj.y-clearbrowseredge(obj, "bottomedge")+obj.offsetHeight+"px"
+}
+
+return clickreturnvalue()
+}
+
+function clickreturnvalue(){
+if (ie4||ns6) return false
+else return true
+}
+
+function contains_ns6(a, b) {
+while (b.parentNode)
+if ((b = b.parentNode) == a)
+return true;
+return false;
+}
+
+function dynamichide(e){
+if (ie4&&!dropmenuobj.contains(e.toElement))
+delayhidemenu()
+else if (ns6&&e.currentTarget!= e.relatedTarget&& !contains_ns6(e.currentTarget, e.relatedTarget))
+delayhidemenu()
+}
+
+function hidemenu(e){
+if (typeof dropmenuobj!="undefined"){
+if (ie4||ns6)
+dropmenuobj.style.visibility="hidden"
+}
+}
+
+function delayhidemenu(){
+if (ie4||ns6)
+delayhide=setTimeout("hidemenu()",disappeardelay)
+}
+
+function clearhidemenu(){
+if (typeof delayhide!="undefined")
+clearTimeout(delayhide)
+}
+
+if (hidemenu_onclick=="yes")
+document.onclick=hidemenu
+
+</script>
+</HEAD>
+<Body bgcolor="353333" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" link="FFFFFF" alink="FFFFFF" vlink="FFFFFF">
+<div id="spg-archive-notice">Archived copy of cheesy-poof.badcase.net (Cheesy Poof), 2006 to 2008. [<a href="#broken-page" target="_top" style="color:#dddddd;text-decoration:underline;">SPG Archive home</a>]</div>
+<!-- ImageReady Slices (CP.png) -->
+<TABLE WIDTH=900 BORDER=0 CELLPADDING=0 CELLSPACING=0 ALIGN=CENTER>
+<TR>
+<TD COLSPAN=7>
+<a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php"><IMG SRC="../shared/images/index_01.gif" WIDTH=900 HEIGHT=202 ALT="" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/index_01.gif" data-spg-found=""></a></TD>
+</TR>
+<TR>
+<TD COLSPAN=2>
+<IMG SRC="../shared/images/index_02.gif" WIDTH=85 HEIGHT=49 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/index_02.gif" data-spg-found=""></TD>
+<TD>
+<a href="" onMouseover="dropdownmenu(this, event, menu1, '150px')" onMouseout="delayhidemenu()"><IMG SRC="../shared/images/index_03.gif" WIDTH=89 HEIGHT=49 ALT="" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/index_03.gif" data-spg-found=""></a></TD>
+<TD>
+<a href="" onMouseover="dropdownmenu(this, event, menu2, '150px')" onMouseout="delayhidemenu()"><IMG SRC="../shared/images/index_04.gif" WIDTH=120 HEIGHT=49 ALT="" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/index_04.gif" data-spg-found=""></a></TD>
+<TD>
+<a href="" onMouseover="dropdownmenu(this, event, menu3, '150px')" onMouseout="delayhidemenu()"><IMG SRC="../shared/images/index_05.gif" WIDTH=115 HEIGHT=49 ALT="" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/index_05.gif" data-spg-found=""></a></TD>
+<TD COLSPAN=2>
+<IMG SRC="#broken-index-06-gif" WIDTH=491 HEIGHT=49 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/index_06.gif"></TD>
+</TR>
+<TR>
+<TD background="#broken-index-07-gif" width="49" height="305" data-original-href="http://cheesy-poof.badcase.net:80/images/index_07.gif">&nbsp;
+</TD>
+<TD COLSPAN=5 background="#broken-index-08-gif" width="792" height="305" valign="top" data-original-href="http://cheesy-poof.badcase.net:80/images/index_08.gif">
+<font face="Verdana" size="2" color="FFFFFF"><blockquote>
+<p><font face="Verdana" size="2" color="FFFFFF">
+<p><div style="width:620px; margin-bottom:30px;">
+<div><strong>Vote For Us</strong></div>
+<div style="text-align:justify; padding:3px; margin-top:3px; margin-bottom:5px; border-top:1px solid #FFFFFF;">http://cgi.top-25.com/top-25.cgi?southpark&cheesypoof<br /><br />Please, Your Vote counts  <img style="border: none;" alt="wink" src="#broken-wink-gif"  data-original-href="http://badcase.net/hosted/SITES/cheesy-poof/www/news145/data/emoticons/wink.gif"/></div>
+<div style="float: right;"><!-- no full story-->  <a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?subaction=showcomments&amp;id=1149158390&amp;archive=&amp;start_from=&amp;ucat=&amp;">11 Comments</a></div>
+<div><em>Posted on 01 Jun 2006 by <a href="mailto:e***@hotmail.com">kanichiwa</a></em></div>
+</div><div style="width:620px; margin-bottom:30px;">
+<div><strong>New Affiliates</strong></div>
+<div style="text-align:justify; padding:3px; margin-top:3px; margin-bottom:5px; border-top:1px solid #FFFFFF;"> <img border="0" align="none" alt="" src="../shared/images/support/cfbutton.gif" data-original-href="http://badcase.net/hosted/SITES/cheesy-poof/www/news145/data/upimages/cfbutton.gif" data-spg-found=""> <img border="0" align="none" alt="" src="../shared/images/support/17.gif" data-original-href="http://badcase.net/hosted/SITES/cheesy-poof/www/news145/data/upimages/17.gif" data-spg-found=""> <img border="0" align="none" alt="" src="../shared/images/support/spe2.jpeg" data-original-href="http://badcase.net/hosted/SITES/cheesy-poof/www/news145/data/upimages/spe2.jpeg" data-spg-found=""><br /><br />We now are New Friends with these websites  <img style="border: none;" alt="wink" src="#broken-wink-gif"  data-original-href="http://badcase.net/hosted/SITES/cheesy-poof/www/news145/data/emoticons/wink.gif"/></div>
+<div style="float: right;"><!-- no full story-->  <a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?subaction=showcomments&amp;id=1148984757&amp;archive=&amp;start_from=&amp;ucat=&amp;">9 Comments</a></div>
+<div><em>Posted on 30 May 2006 by <a href="mailto:e***@hotmail.com">kanichiwa</a></em></div>
+</div><div style="width:620px; margin-bottom:30px;">
+<div><strong>All done.</strong></div>
+<div style="text-align:justify; padding:3px; margin-top:3px; margin-bottom:5px; border-top:1px solid #FFFFFF;"> <img border="0" align="left" alt="" src="#broken-002000-jpeg" data-original-href="http://badcase.net/hosted/SITES/cheesy-poof/www/news145/data/upimages/002000.jpeg">Well we at Cheesy Poof have done it. We have been Successful on this new project. All the pages have been added and soon there will be alot more stuff added on them. But since we do not have any episode downloads up uet since we have been open for a short time im gonna give you this.<br />Just use to to get 1007 Tsst. <br />If all you guys have mIRC, you can hop over to:<br /><br /><br />                      irc.tveps.net<br />                      #southpark-episodes<br /><br />                      then type !NewEpHTTPDownLoad  <br /><br /><br /><br />and you'll get a link posted for the latest episode. <img style="border: none;" alt="smile" src="#broken-smile-gif"  data-original-href="http://badcase.net/hosted/SITES/cheesy-poof/www/news145/data/emoticons/smile.gif"/></div>
+<div style="float: right;"><!-- no full story-->  <a href="index.html" data-original-href="http://cheesy-poof.badcase.net:80/index.php?subaction=showcomments&amp;id=1148757959&amp;archive=&amp;start_from=&amp;ucat=&amp;">5 Comments</a></div>
+<div><em>Posted on 27 May 2006 by <a href="mailto:e***@hotmail.com">kanichiwa</a></em></div>
+</div><div style="margin-top:15px;width:100%;text-align:center;font:9px Verdana;">Content Management Powered by <a href="#broken-cutephp-com" title="CuteNews - PHP News Management System" data-original-href="http://cutephp.com/">CuteNews</a></div><!-- News Powered by CuteNews: http://cutephp.com/ --></p></font></p>
+</blockquote></font></TD>
+<TD background="#broken-index-09-gif" width="59" height="305" data-original-href="http://cheesy-poof.badcase.net:80/images/index_09.gif">&nbsp;
+</TD>
+</TR>
+<TR>
+<TD COLSPAN=4>
+<IMG SRC="#broken-index-10-gif" WIDTH=294 HEIGHT=167 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/index_10.gif"></TD>
+<TD COLSPAN=2 background="#broken-index-11-gif" width="547" height="167" data-original-href="http://cheesy-poof.badcase.net:80/images/index_11.gif"> <p><a href="#broken-www-isimpsonlive-com" data-original-href="http://www.isimpsonlive.com"><img src="../shared/images/support/isimpson.gif" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/isimpson.gif" data-spg-found=""></a>
+<a href="#broken-cripplefight-badcase-net" data-original-href="http://cripplefight.badcase.net"><img src="../shared/images/support/cfbutton.gif" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/cfbutton.gif" data-spg-found=""></a>
+<a href="#broken-www-kampkrusty-net" data-original-href="http://www.kampkrusty.net"><img src="../shared/images/support/17.gif" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/17.gif" data-spg-found=""></a>
+<a href="#broken-www-spelementary-net" data-original-href="http://www.spelementary.net/"><img src="../shared/images/support/spe2.jpeg" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/spe2.jpeg" data-spg-found=""></a>
+<a href="../../spg-archives/2006/index.html" data-original-href="http://www.spgarchives.com/" data-spg-linked=""><img src="../shared/images/support/SPGA.gif" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/SPGA.gif" data-spg-found=""></a>
+</p>
+<p> <a href="#broken-www-krustylu-net" data-original-href="http://www.krustylu.net"><img src="#broken-kls-gif" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/kls.gif"></a>
+<a href="#broken-www-casadecartman-com" data-original-href="http://cheesy-poof.badcase.net:80/www.casadecartman.com"><img src="../shared/images/support/cdc.bmp" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/cdc.bmp" data-spg-found=""></a>
+<a href="#broken-www-ezyrewards-com" data-original-href="http://www.ezyrewards.com/?id=80918"><img src="../shared/images/support/88x31_domains.gif" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/88x31_domains.gif" data-spg-found=""></a>
+<a href="#broken-top-25-cgi" data-original-href="http://cgi.top-25.com/top-25.cgi?southpark&amp;cheesypoof"><img src="../shared/images/support/top25.gif" border="0" data-original-href="http://cheesy-poof.badcase.net:80/images/support/top25.gif" data-spg-found=""></a>
+</p>
+<p>&nbsp;</p>
+</TD>
+<TD>
+<IMG SRC="../shared/images/index_12.gif" WIDTH=59 HEIGHT=167 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/index_12.gif" data-spg-found=""></TD>
+</TR>
+<TR>
+<TD COLSPAN=7>
+<IMG SRC="../shared/images/index_13.gif" WIDTH=900 HEIGHT=277 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/index_13.gif" data-spg-found=""></TD>
+</TR>
+<TR>
+<TD>
+<IMG SRC="#broken-spacer-gif" WIDTH=49 HEIGHT=1 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/spacer.gif"></TD>
+<TD>
+<IMG SRC="#broken-spacer-gif" WIDTH=36 HEIGHT=1 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/spacer.gif"></TD>
+<TD>
+<IMG SRC="#broken-spacer-gif" WIDTH=89 HEIGHT=1 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/spacer.gif"></TD>
+<TD>
+<IMG SRC="#broken-spacer-gif" WIDTH=120 HEIGHT=1 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/spacer.gif"></TD>
+<TD>
+<IMG SRC="#broken-spacer-gif" WIDTH=115 HEIGHT=1 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/spacer.gif"></TD>
+<TD>
+<IMG SRC="#broken-spacer-gif" WIDTH=432 HEIGHT=1 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/spacer.gif"></TD>
+<TD>
+<IMG SRC="#broken-spacer-gif" WIDTH=59 HEIGHT=1 ALT="" data-original-href="http://cheesy-poof.badcase.net:80/images/spacer.gif"></TD>
+</TR>
+</TABLE>
+<!-- End ImageReady Slices -->
+</BODY>
+</HTML>
