@@ -65,7 +65,7 @@ To browse, download the whole project and open `index.html` in a web browser. It
 | [South Park Gaming Directory](south-park-gaming-directory/) | 2001 |
 | [South Park Smackdown](south-park-smackdown/) | 2001 to 2003 |
 | [South Park Wrestling](south-park-wrestling/) | 2000 |
-| [South Park X](south-park-x/shared/refreshed/downloads_games.shtml) | Games page |
+| [South Park X](south-park-x/) | 2000 to 2001 |
 | [SP Gamer magazine](sp-gamer-magazine/) | 2000 |
 | [SP Games UK](sp-games-uk/) | 2000 to 2001 |
 | [Space Cows Production](space-cows-production/) | 2000 |
