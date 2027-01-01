@@ -110,7 +110,7 @@ To browse, download the whole project and open `index.html` in a web browser. It
 | [Nomad's Forum](nomad-south-park-games/forum/) | 2000 |
 | [Smiley Town Arcade Forum](smiley-town-arcade/forum/) | 2003 |
 | [South Park Gaming Message Board](south-park-games/2008/forum/) | 2008 to 2010 |
-| [SPG Archives Forum](spg-archives/2003/forums/) | 2003 to 2007 |
+| [SPG Archives Forum](spg-archives/2007/forums/) | 2003 to 2007 |
 | [SPG Trading Market](spg-trading-market/) | 2002 |
 | [SPGMB](spgmb/) | 2000 to 2002 |
 | [Wormmaster's Chamber Forum](wormmasters-chamber/forum/) | 2004 |
