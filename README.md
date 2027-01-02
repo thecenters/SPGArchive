@@ -38,6 +38,7 @@ To browse, download the whole project and open `index.html` in a web browser. It
 | [Eminem_2001's Website](eminem-2001/) | 2000 to 2001 |
 | [Firststar Interactive](firststar-interactive/) | 2001 to 2004 |
 | [Fleming's South Park Downloads](flemings-south-park-downloads/) | 1999 |
+| [JK Games](poopkins/jk-games/2005/index.html) | 2005 to 2009 |
 | [Joolsa GameZ](joolsa-gamez/) | 2000 |
 | [Junkman's Games](junkmans-games/) | 2002 to 2006 |
 | [Kenny's Box](kennys-box/) | 1999 |
@@ -50,6 +51,8 @@ To browse, download the whole project and open `index.html` in a web browser. It
 | [Mr. Hankey's Poo Lab](mr-hankeys-poo-lab/) | 2006 |
 | [The New Gringo Games](new-gringo-games/) | 2001 |
 | [Nomad South Park Games](nomad-south-park-games/) | 1999 to 2000 |
+| [PerfectStorm Games](perfectstorm-games/2001/index.html) | 2001 |
+| [PlanetSPG](south-park-games-portal/other-copies/spgames.southparkx.net/pspg/index.html) | 2001 |
 | [Poopkins](poopkins/) | 2004 |
 | [RD Games](rd-games/) | 2001 |
 | [Rodrinator's South Park Gaming Site](rodrinators-south-park-gaming-site/) | 2007 |
